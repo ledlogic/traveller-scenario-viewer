@@ -5,14 +5,14 @@
 **Era:** Imperial Year **1116**
 **Players:** 6 (fixed pregen roster) | **Duration:** 4 hours | **Structure:** Three Acts
 **Player Roles:** The crew of the free trader *Marginalia*, hired as code-forensics couriers
-**Inspiration:** Arturo Pérez-Reverte's *The Club Dumas* (1993) and the silicon lifeform of Classic Traveller Adventure 13, *Signal GK*
+**Inspiration:** *Signal GK* (1985), Arturo Pérez-Reverte's *The Club Dumas* (1993)
 
 ---
 
 > *"There is nothing so reliable as a crew whose loyalty has been properly invoiced."*
 > — Dr. Anselm Baltic, on signing the charter
 
-Three copies of one old program. A patron who pays too well and asks too often. Custodians who die a day after the travellers leave. And at the end of the route, a dry, poisoned world where the thing the program was copied from has been waiting, and remembering, for a quarter of a century.
+Three copies of one old program. A patron who pays well but stay "hands on." Custodians who die a day after the travellers leave. And at the end of the route, a dry, poisoned world where the thing the program was copied from has been waiting, and remembering, for a quarter of a century.
 
 ---
 
@@ -25,7 +25,7 @@ Three copies of one old program. A patron who pays too well and asks too often. 
 
 ---
 
-## 1.2 — THE SETUP (WHAT THE PLAYERS KNOW)
+## 1.2 — THE SETUP
 
 It is **1116**. On **Pankow** (2518), the one first-class starport in this corner of Magyar, the crew of the *Marginalia* is hired by **Dr. Anselm Baltic**, a celebrated specialist in legacy computing.
 
