@@ -37,7 +37,7 @@ Before the attack the table should be working toward **two of these three** piec
 |---|---|---|
 | The cook | Chapter 4, §4.3 | Four off-worlder-looking hikers ate breakfast at 10:30, asked the road to "the Gut," left a large tip. |
 | The washboy | Chapter 4, §4.3 | Saw the four walk the spur road toward the Reserve at 11:30. One woman gave him a coin: **a silver Solomani "Terran" coin** (TL tell). |
-| The jammed jukebox | Chapter 2, §2.12 | A service panel opens on a jammed music cylinder with **coordinates** pencilled under the label: the dry wash where the *Soft Landing* sits. Dabney's topographic maps plot them. |
+| The jammed jukebox | Chapter 2, §2.12 | A service panel opens on a swapped-in music cylinder, *"Saddle Up for the Park"* by Waylon Jo Ferris & the Salt Flat Ramblers, with **coordinates** pencilled under the label: the dry wash where the *Soft Landing* sits. The song's verses give the same route (fence-line, dry creek, eleven, number thirteen). Dabney's topographic maps plot the coordinates. |
 | Del's CB | Chapter 4, §4.2 | Heard on the CB: the Reserve "closed up tight" at five o'clock; **shots, then a bang** around four-twenty; areas 12 through 14 are shut. |
 
 If the table is slow, have Del or the cook volunteer it. If fast, add the Reserve's own signage on the highway. The gutwing attack is the catch-all: even a table that found none of these cannot miss it.
@@ -139,3 +139,7 @@ Act I is where the PC sheets shine. Use this table to make sure every player get
 | Holding a cover under pressure | Deception, opposed by the questioner's Investigate | Opposed | Dex, Corvin | Cover holds, or a fellow guest now doubts it. |
 
 **Rule of thumb:** every PC should make at least two meaningful rolls in Act I, and at least one of them should come from a skill that is not Persuade or Deception.
+
+---
+
+*Last updated: 2026-11-03*

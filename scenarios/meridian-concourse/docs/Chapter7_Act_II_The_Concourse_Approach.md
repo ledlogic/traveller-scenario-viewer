@@ -91,3 +91,5 @@ Once infected, the Traveller must resist the disease with a series of END checks
 - **Natural recovery.** A healthy Traveller who rests and keeps drinking will often get through on their own, which is why the first check (Average, 8+) is not harsh. The danger is the Traveller who cannot rest, who is under pressure to keep working in the dust, or who is already weakened.
 
 **Using it at the table.** Valley fever is a slow-burn hazard like Ilkovic's air-quality readings: the exposure happens early, the symptoms arrive later, and by then the party has already left the dust. It rewards the crew that wears its helmet and decontaminates, and it punishes the one that removed a mask in Zone One "just for a minute". It pairs well with the radiation hot spots in Chapter 8: a character who has taken radiation damage is easier to infect.
+
+*Last updated: 2026-11-19*

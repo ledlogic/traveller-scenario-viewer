@@ -120,3 +120,5 @@ All published content cited in this scenario is marked inline using the codes be
 **Hiroshima system note:** *Hiroshima Colony* uses Cepheus Engine conventions — STR/DEX/END expressed as modifiers, Attack/Flee notation, speed as multiples. Where Hiroshima creatures are referenced, MGT2e equivalents are provided. The supplement is Open Game Content except for Hostile setting proper nouns.
 
 **Noricum vehicle note:** The Manta (Appendix F.1.9) is based on the Noricum Submersible Personal Transport `[SF pp.173–174]`, an official vehicle designed for the water world of Noricum in the same sector. The armed variant with military armour is `[OC]`.
+
+*Last updated: 2026-07-23*

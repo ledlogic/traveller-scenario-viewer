@@ -306,11 +306,25 @@ It is the **only route** from any guest room to the parking lot and highway (Cha
 
 The lobby jukebox does not work. A coin goes in, the mechanism clunks and buzzes, and the coin drops back out. Earlene Vance (Chapter 4, §4.1) will tell anyone who asks that it has been stuck for weeks and that she has hit it, kicked it and sworn at it. It is part of the dressing, and no one in the building has opened it.
 
-**What is inside.** Opening the service panel takes a key from the owner's desk, a Mechanic or Electronics (Routine, 6+, one minute), or a screwdriver and a stubborn guest (Average, 8+, with noise). Inside, a **music cylinder** is jammed half-way out of the carousel. A cylinder of this kind has a paper label glued to its end with a song title. Under the title, in pencil and in a tidy surveyor's hand, someone has written a set of **coordinates**:
+**What is inside.** Opening the service panel takes a key from the owner's desk, a Mechanic or Electronics (Routine, 6+, one minute), or a screwdriver and a stubborn guest (Average, 8+, with noise). Inside, a **music cylinder** is jammed half-way out of the carousel. The cylinder is **not the record the jukebox shipped with**: someone swapped it in, and the paper label glued to its end reads *"Saddle Up for the Park"* by **Waylon Jo Ferris & the Salt Flat Ramblers**, a fake country act that no one on Jorjor has heard of and that the motel's other records do not include. Under the title, in pencil and in a tidy surveyor's hand, someone has written a set of **coordinates**:
 
 > *Lat 14.62 N, Long 47.09 E*
 
 They are the **dry wash north of the Reserve where the *Soft Landing* sits** (Chapter 5, §5.5), 11 km from Area 13. Okafor-Brandt left them as a dead drop for the six on the morning she ate at the motel's restaurant and passed through the lobby, because her order was "no loose threads" and a pencil mark on a jammed jukebox leaves no record (Chapter 1, §1.1). She expected the six to arrive after the pickup, find the coordinates and walk out to the ship.
+
+**The song.** Freed from the carousel, the cylinder plays on the panel's test switch (the same Mechanic or Electronics check, or simply the service key). It is an ordinary-sounding country tune about riding four-legged mounts through the park, and its verses say where the pickup went. The lyrics are original to this scenario:
+
+> *Saddle up, honey, we're riding to the park,*
+> *Past the old fence-line when the sky's gone dark,*
+> *Where the creek runs dry and the road gives out,*
+> *Eleven long miles, there's no turning about.*
+>
+> *Number thirteen's where the old trail's blind,*
+> *Leave the wheels at the gate, leave your worries behind,*
+> *Saddle up, honey, we're riding to the park,*
+> *Our little wash waits where the sky goes dark.*
+
+Players who read it as a country song hear a love song. A player who asks "who sings this, and why is it here?" gets the real answer: nobody on Jorjor has heard of the act, and the lyrics name the **fence-line, the dry creek (the dry wash), eleven (kilometres), and number thirteen (Area 13)**. A table that never finds the coordinates can still reach the wash from the song, with a **Recon or Investigate (Average, 8+)** check to read it as directions.
 
 **Reading them.** The numbers mean nothing without a map. A PC with a local topographic map (Dabney carries one, Chapter 3, §3.3) plots them in a few minutes, **Recon (Average, 8+)**. Without one, Navigation or Recon is **Difficult (10+)**, and anyone who guesses wrong walks the dry wash in the dust front.
 
@@ -731,6 +745,8 @@ The storm established in §2.6 is a **haboob**, a wall of dust about a kilometre
 
 Jorjor is **Law Level 8**. Every ban at Law Level 8 and below applies to civilians and offworlders: all bladed weapons, stunners and visible armour (Law 8); shotguns (Law 7); all firearms (Law 6); personal concealable weapons (Law 5); light assault weapons and submachine guns (Law 4); military weapons (Law 3); portable energy and laser weapons (Law 2); explosives, poisons and undetectable weapons (Law 1). **Exempt:** the **Guardia Civil**, Jorjor's civil-service police (Cabo Marsh, Chapter 4, §4.5), Reserve rangers and Reserve security, and anyone holding a local permit. Two examples: the motel owner's farm shotgun (county permit framed behind the desk) and Tomas Reyes's pistol (a forged permit, Chapter 3, §3.7). Concealed armour is not banned until it is seen. Because the law is enforced through paper (§2.10), the usual consequence of a violation is a form, a fine, an impound or a hearing, not a gunfight.
 
+**The PCs' disguised stunners.** Each PC carries a stunner hidden in a working 1979-era electric device (Chapter 3, §3.1). It is contraband, but disguised and undeclared, so it is only a problem if the device is searched or the weapon is fired in view of the Guardia Civil or a witness. Treat discovery as possession of a banned weapon (Law 8).
+
 **The SolSec guests and the Imperial pickup team have smuggled in whatever they carry.** Every weapon, charge and rifle in the cast is contraband unless this chapter says otherwise. Hidden gear is safe unless searched, which is why a visit from Cabo Marsh or Pruitt matters.
 
 ### Law enforcement checks
@@ -774,3 +790,6 @@ Travellers arrested for a crime face punishment, rolled on **2D + DMs** on the C
 - **Using any of it on Jorjor:** shots fired is an **Apprehended** check at -2; an explosion or a firefight with armoured, military-weapon-carrying Travellers is -4. Explosives also cost +2 Alert Points on the Reserve (§2.28).
 - **Reserve staff (Quill and the rangers):** exempt. They may shoot first and file the form later.
 
+---
+
+*Last updated: 2026-11-03*

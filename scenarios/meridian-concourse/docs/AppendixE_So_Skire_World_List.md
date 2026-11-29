@@ -77,3 +77,5 @@ Transcribed so the sheet's data lives in the project files. It confirms the tabl
 | Wuss | 2434 | E787796-4 | | Ag Ga Ri Lt | 523 | ImDs | G4 V M7 V |
 | Khatru | 2135 | B548325-8 | | Lo | 414 | ImDs | K2 V |
 | Di Meola | 2236 | B588221-7 | N | Lo | 714 | ImDs | M1 V M5 V |
+
+*Last updated: 2026-11-19*

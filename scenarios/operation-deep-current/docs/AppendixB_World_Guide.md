@@ -258,3 +258,5 @@ The following vessel classes have stat blocks in Appendix F but no fixed scenari
 | Additional Shafin-class patrol boats | New Mondulkiri base likely has 4–6 total; 2 confirmed on scenario-relevant standby |
 | Additional Hsu-class research submarines | Makara University may have up to 4; 2 named above |
 | Imperial Navy surface escort vessels | New Mondulkiri has surface naval assets not detailed in this scenario |
+
+*Last updated: 2026-07-23*

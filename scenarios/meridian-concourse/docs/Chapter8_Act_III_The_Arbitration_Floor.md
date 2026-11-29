@@ -26,3 +26,5 @@ The lowest accessible level, and the only one still under active, deliberate env
 ## 8.3: EXTRACTION OR OCCUPATION
 
 Getting out is its own problem. The standing protocol does not end when the party stops fighting, and neither mainframe has any reason to let a known intruder leave quietly. If the party has turned one against the other, or brokered a truce, the exit is a negotiated one. If not, the party fights its way up through the same zones it came down. The party can also decide to stay, hold the site, and call for help from Halcourt, which turns the campaign into an occupation: the patron, the Resident and the Registry all have an opinion about who now owns the Concourse.
+
+*Last updated: 2026-11-19*

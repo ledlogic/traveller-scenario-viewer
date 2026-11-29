@@ -121,8 +121,6 @@ The Highline is the canonical closest match to Three-Fin's vessel in *Operation 
 
 **Three-Fin's modifications (OC):** Her specific vessel carries a Light Laser Cannon (L.8 — `[WV]` p.14) on a retractable ventral mount for Void Mantle deterrence, and has the Basic Sensor suite swapped for Improved Sensors (+1) at her own expense. The Driftweb acoustic filter noted in the RSP-7-G boarding section (Appendix C) is a software modification to the sonar suite, not a hardware change.
 
-**Hiroshima cross-reference:** The Highline's design philosophy — sealed pressurised interior, airlock for hazardous external environment, semi-modular cargo configuration — directly parallels the Kuro-Hoshi Syndicate's shuttle operations in *Hiroshima* (p.27 `[HC]`), which use modified utility craft for rapid cargo extraction from the Shinsei orbital station dock's sensor blind spots. The social role is identical: a fast, capable, uncommitted vessel whose operator knows the routes that don't appear on official charts.
-
 ---
 
 ### F.1.4 — SHAFIN PATROL BOAT
@@ -164,8 +162,6 @@ The Highline is the canonical closest match to Three-Fin's vessel in *Operation 
 Shafin-class or analogous patrol boats provide the Imperial Navy's surface presence in the New Mondulkiri harbour and the outer reef approaches. They are not the threat; they are the *visible* threat — the presence that makes civilian vessels comply with traffic patterns and keeps the surface approaches to the naval base orderly. The real enforcement capability is the naval base itself and the larger vessels in dry dock.
 
 For the RSP-7-G boarding scenario (Appendix C), a Shafin-equivalent is the most likely **response vessel** once an alert is triggered at the picket station. Response time from New Mondulkiri to RSP-7-G's position on the outer reef shelf: approximately 45 minutes at cruise speed. At maximum speed (Shafin can push above Medium band briefly): 25–30 minutes. This is the extraction window if hard alert is triggered.
-
-**Hiroshima cross-reference:** The Shafin's crew-composition and rules-of-engagement model — armed for cover, not combat; falls back on military assets if serious weapons appear — is identical to the Iron Tally Security Group's maritime patrol contract profile in *Hiroshima* (p.21 `[HC]`). Corporate security patrols on Hiroshima's acidic seas use the same tactical doctrine: presence and compliance, not engagement. The patrol boat is a deterrent, not a combatant.
 
 ---
 
@@ -239,7 +235,7 @@ Based on a laser sniper rifle in a robust housing with improved focal optics. Of
 ### F.1.8 — SUBMERSIBLE MODIFICATION
 *From Traveller Water Vehicles Volume 1, p.13 — vehicle modification rules*
 
-Any Ground Vehicle, Grav Vehicle, or Watercraft can have the Submersible option added at time of construction. Usually combined with an Aquatic Drive and Life Support. Hostile Environment Protection required; Corrosive Environment Protection required if submerging in corrosive or insidious fluid (relevant to Hiroshima's hydrochloric seas).
+Any Ground Vehicle, Grav Vehicle, or Watercraft can have the Submersible option added at time of construction. Usually combined with an Aquatic Drive and Life Support. Hostile Environment Protection required; Corrosive Environment Protection required if submerging in corrosive or insidious fluid (relevant to corrosive ocean environments).
 
 - **Cost:** Doubles Cost per Space; consumes 10% of vehicle's total Spaces (rounding up)
 - **Speed:** One Speed Band lower than equivalent Submersible of same TL
@@ -372,6 +368,43 @@ Operating the Bobcrab requires Seafarer (submarine). Without it, DM−3 applies 
 | Docking at Level 3 sensor housing collar (non-standard) | Difficult (10+) | Tighter collar, crosscurrent from thermal vent nearby |
 
 ---
+
+### F.5.3 — Level Layouts and Internal Dimensions
+
+Usable deck height is typically 2.0–2.2m per level. Levels are determined by hull diameter; each level requires ~2.2m of vertical space including structural framing.
+
+**Bobcrab Mark IV** — 1 level
+Single enclosed compartment. Forward: pilot and co-pilot stations with manipulator arm controls and viewport. Midship: life support, Computer/2, comms. Aft: airlock hatch (ventral). No standing room — crew seated throughout. Ceiling clearance ~1.6m. Map footprint: 3 × 2 squares.
+
+**GP Hsu Class** — 1 level
+Single long compartment, 15m × 3m. Forward: pilot station, sensors, navigation. Midship: science workstations (4), specimen storage. Aft: engineering access, life support, emergency airlock. Low headroom (~2.0m usable). Map footprint: 10 × 2 squares.
+
+**Manta** — 1 level
+Single cockpit compartment, 14.7m × 2.5m. Almost entirely propulsion and systems — the habitable space is a 3m forward cockpit. Pilot seat centre, controls wrap-around. Behind pilot: avionics bay, weapons systems, life support (72hr). No passenger accommodation. Map footprint: 10 × 2 squares (mostly non-habitable).
+
+**Shafin Patrol Boat** — 2 levels
+- **Upper (Bridge):** Helm, weapons console, comms, captain's chair. Access hatch to lower. 3 crew stations. ~7 squares.
+- **Lower (Engineering/Weapons):** Engine room, fuel, torpedo/missile magazine, crew berthing (4 bunks), galley. Aft: RIB launch cradle and stern ramp. ~7 squares.
+
+**Highline Utility Submarine** — 2 levels
+- **Upper (Crew/Passenger):** Pilot station (forward), 6 passenger seats, galley, head, emergency equipment. Access ladder to lower. ~8 squares.
+- **Lower (Cargo/Systems):** 9-ton cargo bay, engineering access, life support, ventral airlock for diver egress, decompression chamber (doubles as saturation station). ~8 squares.
+
+**Instellarms Shield (*Resolute Purpose*)** — 5 levels
+- **Deck 1 — Keel/Engineering:** Main drive, power plant, fuel storage, damage control station. ~37 squares.
+- **Deck 2 — Weapons:** Torpedo magazine and tubes (forward), missile battery (aft), weapons control. Armoured bulkhead separates from Deck 3. ~37 squares.
+- **Deck 3 — Crew:** Berthing (20 crew, 2-bunk cabins), mess, medical bay, stores. Central ladder/lift shaft. ~37 squares.
+- **Deck 4 — Command:** Combat information centre, sensors, communications, captain's cabin, navigator's station, XO station. ~37 squares.
+- **Deck 5 — Conning/Bridge:** Attack centre, periscope/sensor mast controls, surface bridge access (sealed hatch), emergency blow controls. Smallest deck — conning tower profile. ~15 squares.
+
+| Vessel | Levels | Usable deck height | Total map squares |
+|--------|--------|--------------------|-------------------|
+| Bobcrab | 1 | 1.6m | 6 |
+| Hsu | 1 | 2.0m | 20 |
+| Manta | 1 | 1.8m (cockpit only) | ~6 habitable |
+| Shafin | 2 | 2.1m per level | 28 |
+| Highline | 2 | 2.2m per level | 32 |
+| Shield | 5 | 2.2m per level | ~153 |
 
 ## F.2 — MICROWHEEL SAMPLE CONTAINER
 
@@ -561,85 +594,6 @@ The IHJEA processor is primarily background in the Operation Deep Current scenar
 
 ---
 
-## HIROSHIMA COLONY — DESIGN PARALLELS
-
-*Full source citations for all vehicles and Hiroshima references are in **Appendix A.3**.*
-
-### What Hiroshima Contributed to the Gashidda / Operation Deep Current Campaign
-
-The Hiroshima supplement was the primary design reference for the **Gashidda arcology and underwater world concept** in Operation Deep Current. The following elements were drawn from or inspired by it:
-
-**Corporate power structure:**
-
-| Hiroshima Element | Gashidda / Deep Current Adaptation |
-|---|---|
-| Combine of megacorporations (Erebus, Matsuyama, Tharsis, Wu-Ketai, Voroncovo) — no single entity controls everything | Gashidda arcology governance: Imperial-aligned mega-consortium with competing sector interests, no single colonial authority |
-| Shinsei Orbital Station — Class-B starport, spindle-and-ring, patched-together industrial aesthetic | Gashidda orbital infrastructure: similar functional-over-aesthetic design philosophy; decontamination chambers due to atmospheric hazard |
-| JDS Amaterasu — heavy patrol cruiser, Compliance Protocol, watching the colony as much as defending it | Imperial naval presence at Gashidda: ship with sealed orders and political oversight officer whose authority exceeds the CO |
-| JADF garrison with dual civil/military authority tension (Col. Endō vs Lt. Col. Kitamura) | Imperial ground forces at Gashidda: same internal tension between procedural CO and aggressive XO |
-| Tier-2 actors: FSE, Dockside Technical Guild, Long Marchers — operate in gaps between megacorps | Gashidda's Tier-2 equivalent: Seaharvester LIC, independent dive crews, the Marine Science Institute as neutral ground |
-| Kuro-Hoshi Syndicate — orbital cargo diversion, modified utility shuttles for sensor-blind extraction (`[HC]` p.27) | Three-Fin Valdez and her Highline-class submersible: same role, underwater instead of orbital — modified utility vessel, routes that don't appear on official charts |
-| Tōrō (Lantern) Network — interstellar intelligence brokers, contract reputation checks | Gashidda information brokers: similar function, different name |
-| Yellow Mist Front (YMF) eco-insurgents — anti-corporate environmental extremists | Vanthara Truth movement: different theology, same structural role as the conscience of the colonial world vs exploitation |
-
-**Atmospheric and environmental design:**
-
-| Hiroshima Element | Gashidda / Deep Current Adaptation |
-|---|---|
-| Chlorine-tainted atmosphere requiring filter masks in lowlands | Gashidda atmospheric taint (different chemistry — ocean-derived rather than chlorine-based, but same design logic: breathable at elevation, hazardous at sea level / coastal zone) |
-| Phosgene-like coastal fog events — roll 2d6 weather tables per biome | Gashidda coastal zone: phosgene-analog reactions at the ocean-atmosphere interface; Void Mantle necrosis toxin as the underwater equivalent hazard |
-| Mildly acidic oceans eroding coastlines | Gashidda oceans: mildly acidic from dissolved biological compounds; same effect on metal infrastructure |
-| Four-biome structure with distinct survival rules per zone | Gashidda ecological zones: deep shelf, mid-shelf reef, surface shallows, atmospheric layer (Driftweb) — different biomes, same design logic |
-| Kinako farming as the highland economic stability crop | Gashidda: gikhi fishing as the primary subsistence and export protein |
-
-**Urban and colony design:**
-
-| Hiroshima Element | Gashidda / Deep Current Adaptation |
-|---|---|
-| New Hiroshima Prime: layered terraces, sealed transport corridors, underground industrial city beneath | Gashidda arcologies: similar sealed-corridor design with pressurised internal environments; surface access restricted by atmospheric chemistry |
-| Orbital elevator anchored to stable cratonic base | Gashidda has no orbital elevator — deliberately differentiated. Island-scattered world uses shuttle traffic instead. |
-| Atmospheric scrubber towers as critical infrastructure (sabotage = mass casualty event) | Gashidda: Neutralisation Spire equivalent — the reef ecosystem itself is the scrubber; its destruction is the ecological crisis scenario equivalent |
-| Underground city with less corporate control, more freelancer activity | Gashidda: the deep-water zones below the arcology's visible operations — where the Hresh communities live and where corporate authority is thinnest |
-| Kure Petrochemical Basin: offshore drilling on acidic seas, corrosion-resistant platforms | Gashidda: offshore extraction infrastructure in corrosive ocean; same design brief |
-
-**Military and security:**
-
-| Hiroshima Element | Gashidda / Deep Current Adaptation |
-|---|---|
-| Kisaragi Aerospace Garrison: 4,500 personnel, built into highland bedrock, maintains readiness against a New Tokyo-type event | Imperial military at Gashidda: smaller scale, same containment-doctrine mindset |
-| Iron Tally Security Group: hazard-environment combat PMC | Gashidda corporate security: same functional role for refinery/platform protection |
-| Voroncovo security: infrastructure monitoring, surveillance networks, not answerable to colonial council | Gashidda colonial security: corporate paramilitaries answering to consortium interests rather than civil authority |
-
-**Hiroshima creature stat blocks — Cepheus Engine to MGT2e conversion:**
-
-The Hiroshima supplement includes stat blocks for the Low-Stalker (p.51) and Burrow Serpent (p.53) using Cepheus Engine notation. These are the most relevant Hiroshima creature stat blocks for cross-system reference:
-
-*Low-Stalker (Hiroshima, p.51) → Cepheus notation:*
-`STR 9 (0), DEX 12 (+2), END 10 (+1), INT 1 (-2) | Teeth/Claws 2D6 | Armour 2 | Speed ×2`
-
-*MGT2e equivalent:* Hits 18, Speed 14m, Armour +2, Bite 2D+2 / Claw 1D+4 ×2 — functionally comparable, stat format converted.
-
-*Burrow Serpent (Hiroshima, p.53) → Cepheus notation:*
-`STR 16 (+3), DEX 18 (+4), END 17 (+3), INT 0 (-2) | Teeth 4D6 | Armour 8 | Speed ×4 (2× attacks/round)`
-
-The Burrow Serpent is a desert apex predator with no direct Gashidda analogue. It is cited here for completeness.
-
----
-
-### What Hiroshima Does NOT Provide for This Scenario Suite
-
-- **MGT2e rules:** Hiroshima is Cepheus Engine. All rules cited in this scenario suite use CRB22 (Mongoose Traveller 2nd Ed). Hiroshima is a setting/world reference only.
-- **Solomani Front politics:** Hiroshima is set in the Hostile near-future (Earth-based expansion, ~2225 CE) — a completely different setting from the Third Imperium 1117 CE context of Operation Deep Current. No canon overlap.
-- **Gashidda sea creatures:** The Hiroshima bestiary covers highland, forest, and desert fauna. The underwater ecology of Gashidda (Void Mantle, Reef Lantern, Gikhi, Deep Bell, Shelf Architect, Thermal Angel, Driftweb) is original content developed for Operation Deep Current.
-
----
-
-*Water Vehicles, Equipment & Cross-References*
-
-*Mongoose Traveller 2nd Edition — Imperial Year 1116*
-
----
-
 ## F.5 — VESSEL DIMENSIONS AND MAP REFERENCE
 
 Physical dimensions derived from MGT2 displacement tonnage (1 ton = 14 m³, cylindrical hull at 5:1 L:D ratio). Map squares use **1.5m per square** — standard Traveller battle scale.
@@ -687,3 +641,42 @@ Assuming RSP-7-G is positioned 15km from Makara on the outer reef shelf at ~120m
 | Highline | High | ~200 km/h | ~4 minutes |
 | Manta | Subsonic | ~600 km/h | ~90 seconds |
 | Shield | Subsonic | ~600 km/h | ~90 seconds |
+
+### F.5.3 — Level Layouts and Internal Dimensions
+
+Usable deck height is typically 2.0–2.2m per level. Levels are determined by hull diameter; each level requires ~2.2m of vertical space including structural framing.
+
+**Bobcrab Mark IV** — 1 level
+Single enclosed compartment. Forward: pilot and co-pilot stations with manipulator arm controls and viewport. Midship: life support, Computer/2, comms. Aft: airlock hatch (ventral). No standing room — crew seated throughout. Ceiling clearance ~1.6m. Map footprint: 3 × 2 squares.
+
+**GP Hsu Class** — 1 level
+Single long compartment, 15m × 3m. Forward: pilot station, sensors, navigation. Midship: science workstations (4), specimen storage. Aft: engineering access, life support, emergency airlock. Low headroom (~2.0m usable). Map footprint: 10 × 2 squares.
+
+**Manta** — 1 level
+Single cockpit compartment, 14.7m × 2.5m. Almost entirely propulsion and systems — the habitable space is a 3m forward cockpit. Pilot seat centre, controls wrap-around. Behind pilot: avionics bay, weapons systems, life support (72hr). No passenger accommodation. Map footprint: 10 × 2 squares (mostly non-habitable).
+
+**Shafin Patrol Boat** — 2 levels
+- **Upper (Bridge):** Helm, weapons console, comms, captain's chair. Access hatch to lower. 3 crew stations. ~7 squares.
+- **Lower (Engineering/Weapons):** Engine room, fuel, torpedo/missile magazine, crew berthing (4 bunks), galley. Aft: RIB launch cradle and stern ramp. ~7 squares.
+
+**Highline Utility Submarine** — 2 levels
+- **Upper (Crew/Passenger):** Pilot station (forward), 6 passenger seats, galley, head, emergency equipment. Access ladder to lower. ~8 squares.
+- **Lower (Cargo/Systems):** 9-ton cargo bay, engineering access, life support, ventral airlock for diver egress, decompression chamber (doubles as saturation station). ~8 squares.
+
+**Instellarms Shield (*Resolute Purpose*)** — 5 levels
+- **Deck 1 — Keel/Engineering:** Main drive, power plant, fuel storage, damage control station. ~37 squares.
+- **Deck 2 — Weapons:** Torpedo magazine and tubes (forward), missile battery (aft), weapons control. Armoured bulkhead separates from Deck 3. ~37 squares.
+- **Deck 3 — Crew:** Berthing (20 crew, 2-bunk cabins), mess, medical bay, stores. Central ladder/lift shaft. ~37 squares.
+- **Deck 4 — Command:** Combat information centre, sensors, communications, captain's cabin, navigator's station, XO station. ~37 squares.
+- **Deck 5 — Conning/Bridge:** Attack centre, periscope/sensor mast controls, surface bridge access (sealed hatch), emergency blow controls. Smallest deck — conning tower profile. ~15 squares.
+
+| Vessel | Levels | Usable deck height | Total map squares |
+|--------|--------|--------------------|-------------------|
+| Bobcrab | 1 | 1.6m | 6 |
+| Hsu | 1 | 2.0m | 20 |
+| Manta | 1 | 1.8m (cockpit only) | ~6 habitable |
+| Shafin | 2 | 2.1m per level | 28 |
+| Highline | 2 | 2.2m per level | 32 |
+| Shield | 5 | 2.2m per level | ~153 |
+
+*Last updated: 2026-07-23*

@@ -8,75 +8,75 @@
   "docs": [
     {
       "file": "Chapter1_Introduction.md",
-      "label": "Ch 1, Introduction & Situation"
+      "label": "Chapter 1 - Introduction & Situation"
     },
     {
       "file": "Chapter2_Characters.md",
-      "label": "Ch 2, Characters"
+      "label": "Chapter 2 - Characters"
     },
     {
       "file": "Chapter3_Act_One_City_of_Static.md",
-      "label": "Ch 3, Act One: City of Static"
+      "label": "Chapter 3 - Act One: City of Static"
     },
     {
       "file": "Chapter4_Maps_Visual_Reference.md",
-      "label": "Ch 4, Maps & Visual Reference"
+      "label": "Chapter 4 - Maps & Visual Reference"
     },
     {
       "file": "Chapter5_Act_Two_The_Reach.md",
-      "label": "Ch 5, Act Two: The Reach"
+      "label": "Chapter 5 - Act Two: The Reach"
     },
     {
       "file": "Chapter6_Act_Three_Ashfall.md",
-      "label": "Ch 6, Act Three: Ashfall"
+      "label": "Chapter 6 - Act Three: Ashfall"
     },
     {
       "file": "AppendixA_NPCs.md",
-      "label": "App A, Non-Player Characters"
+      "label": "Appendix A - Non-Player Characters"
     },
     {
       "file": "AppendixB_Equipment_Battle_Dress.md",
-      "label": "App B, Armour: Solomani Battle Dress and Design History"
+      "label": "Appendix B - Armour: Solomani Battle Dress and Design History"
     },
     {
       "file": "AppendixD_Optional_OSINT_Scene.md",
-      "label": "App D, Optional: Open Study, Closed Doors"
+      "label": "Appendix D - Optional: Open Study, Closed Doors"
     },
     {
       "file": "AppendixE_Master_Citations.md",
-      "label": "App E, Master Source Citations"
+      "label": "Appendix E - Master Source Citations"
     },
     {
       "file": "AppendixG_Meridian_Sound.md",
-      "label": "App G, Optional: Meridian Sound & Waterfront"
+      "label": "Appendix G - Optional: Meridian Sound & Waterfront"
     },
     {
       "file": "AppendixH_Unit_Patches.md",
-      "label": "App H, Unit Patches"
+      "label": "Appendix H - Unit Patches"
     },
     {
       "file": "AppendixI_Pi_Building_Assault.md",
-      "label": "App I, Assaulting the Pi Building"
+      "label": "Appendix I - Assaulting the Pi Building"
     },
     {
       "file": "AppendixJ_Water_Vehicles.md",
-      "label": "App J, Water Vehicles Quick Reference"
+      "label": "Appendix J - Water Vehicles Quick Reference"
     },
     {
       "file": "AppendixL_Radiation_Process.md",
-      "label": "App L, Radiation Quick Process Reference"
+      "label": "Appendix L - Radiation Quick Process Reference"
     },
     {
       "file": "AppendixM_Miniatures_Imperial.md",
-      "label": "App M, Miniatures: Imperial Opposition"
+      "label": "Appendix M - Miniatures: Imperial Opposition"
     },
     {
       "file": "AppendixN_Robot_Designs.md",
-      "label": "App N, Robot Designs: Sentry Walker & Dog Sentries"
+      "label": "Appendix N - Robot Designs: Sentry Walker & Dog Sentries"
     },
     {
       "file": "AppendixO_Ashfall_Technology.md",
-      "label": "App O, What The Ashfall Charges Actually Are"
+      "label": "Appendix O - What The Ashfall Charges Actually Are"
     }
   ]
 }

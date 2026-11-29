@@ -57,6 +57,17 @@ Yes, there is a big rig, and it is the table's best way to the Reserve (Chapter 
 
 **Neural.AI image prompt:** A battered 1970s-style long-haul semi tractor with a long stainless fuel tanker trailer, "Gravy Train" hand-lettered in flaking cream paint on the cab door, amber roof lamps glowing, steam rising from the tank hatch, parked at the edge of a gravel motel lot under an orange dust-storm sky. Photorealistic, science fiction/Americana crossover, no text beyond the door lettering, no logos.
 
+### Passing traffic: the late lighter
+
+Not parked outside and not available to the table. At about **IT 21:50** (Chapter 2, §2.31) a **low cargo lighter**, a stub-winged atmospheric hauler running with dimmed lights, passes over the motel heading for the downport, far too low and too fast. It never lands where anyone sees it, and when Stage 3 grounds all aircraft it is the one craft unaccounted for. Its track bends toward the Feed Line Terminal first (Recon or Pilot 8+ to read the bearing); Del or Captain Pell can confirm it set down at the Terminal pad before the storm shut the sky (Chapter 7, §7.3).
+
+| | |
+|---|---|
+| **Type** | Regional cargo lighter, stub-winged, a TL7 air truck. Use the *Vehicle Catalogue* TL5 White Goose All Purpose Air Truck (p.28) as the baseline for stats, in its all-cargo version (about 9 tons), with a faster, TL7 engine package. |
+| **Value** | About MCr1.5 to 2, a regional carrier's asset, not a private one. |
+| **Crew and cargo** | The referee's call: Shutter Project staff, a Wei contact, or Pruitt's regional office sending help that arrives too late. Nobody will say who came out of it. |
+| **Use** | A clue first, a vehicle never. The PCs cannot take it, and it is gone by the time anyone could look. |
+
 ### Repairable vehicles within 100km
 
 | Distance | Location | What's there | Risk |
@@ -138,3 +149,7 @@ Each team member wears a **bone-conduction key fob** (TL11, a slim black disc on
 | 4 | Delacroix | On him | On him | On him | Same cage |
 
 **Referee note:** if the table recovers the fobs but not the team, they can leave. The scenario's third Act ends on that choice; everyone out, or only the codes out.
+
+---
+
+*Last updated: 2026-11-02*

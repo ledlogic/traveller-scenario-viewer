@@ -111,5 +111,4 @@ Roll 1D per in-game day or select dramatically:
 | **5** | **The Procession.** A Vanthara Truth procession in the mid-tier market draws Imperial Army response. Agents caught in proximity. Choices affect both relationships and Voss suspicion. Roleplay scene, not skill checks. |
 | **6** | **Harada's Test Escalates.** The corroded seal fails early. Water entering sub-level 7. Difficulty increases to 12+ but success immediately unlocks Harada's trust without the full recruitment check. |
 
----
-
+*Last updated: 2026-07-23*

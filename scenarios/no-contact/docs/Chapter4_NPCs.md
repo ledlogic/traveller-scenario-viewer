@@ -636,7 +636,8 @@ SolSec's controller for the Rim network and the man who sent the six to Motel Ye
 - *"We can't lose our pawns to the Imperium. We've already lost too much in the past. In this new espionage game, we don't allow anything to be lost."*
 - *"I get my information from the highest tiers, sometimes directly from Minister of Information Feng Banerjee."*
 
-**Role at the table:** Offscreen controller. He sent the six to Motel Yermo and set the extraction for 2140 on 245-1116. He is a very good tracker, detective and secret agent, not superhuman. He does not check in again, and the table should never be sure whether he burned them, was compromised, or ran a test. Do not stat him out for a fight, and do not let him walk in. If he ever appears in person (a sequel hook, Chapter 9, §9.5), something has already gone badly wrong.
-
 **Neural.AI image prompt:** A composed, clean-shaven man of about thirty-six in a plain, well-cut dark suit, seated at a desk in a quiet office with a single lamp, a cipher kit and a cup of coffee at his elbow. Calm, watchful, politically reliable; the face of a man who expects to be obeyed exactly. Photorealistic, science fiction character portrait, no text, no logos.
 
+---
+
+*Last updated: 2026-11-02*

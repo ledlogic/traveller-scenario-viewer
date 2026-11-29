@@ -102,3 +102,5 @@ If pursuit catches the submersible at the surface crossing, two Sea Rangers atte
 | Cover burned — clean dive | **Emergency extraction.** Alive, uninjured. Cr 5,000 each danger bonus. |
 | Cover burned — hot extraction (Sea Rangers engaged) | **Combat extraction.** Alive. After-action debrief required. SolSec values the field data. Cr 10,000 each. |
 | Cover burned — Far Horizon impounded | **Personnel recovery only.** Ship and cargo lost. Alive is enough. |
+
+*Last updated: 2026-07-23*

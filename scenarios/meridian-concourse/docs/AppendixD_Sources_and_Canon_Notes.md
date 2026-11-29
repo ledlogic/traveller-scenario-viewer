@@ -80,3 +80,5 @@ All data is **[TABLE]**. The N, Bases and Zone columns were separated by tab pos
 ## THE SHORT VERSION
 
 Palin's UWP, stars, nobility, bases, neighbours and the four Confederation worlds on the border are real data from your So Skire list. The Dagir cluster background is real Solomani Front text. The rules tables used in Chapter 2 are real Core Rulebook text, with a few numerals to double-check against the printed book. Everything with a proper noun you do not recognise is mine: Halcourt, Sir Teodor Brandt, the Palin Civil Registry, *Heliarch*, *Kovalenko-Straub*, ARBITER, COUNTERSIGN, Meridian Field and the shell-squatters.
+
+*Last updated: 2026-11-19*

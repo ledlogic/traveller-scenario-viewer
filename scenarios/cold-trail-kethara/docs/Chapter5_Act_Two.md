@@ -109,3 +109,7 @@ Shulgi & Enki Vehicle Hire contracted Meridian Recovery Solutions to locate and 
 **If Meridian is not resolved within 2 hours:** Kaur quietly activates her personal emergency beacon. It transmits for 20 minutes before anyone notices. Lakamsal Colonial Authority receives the signal in Hour 24–26.
 
 *Full Meridian Recovery profiles, stat blocks, and vehicle specs: Appendix E.*
+
+---
+
+*Last updated: 2026-11-12*

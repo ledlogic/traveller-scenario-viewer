@@ -173,3 +173,7 @@ She continues working.
 | All three fail simultaneously | TSU-9 enters FAILED; Tyrant at cliff face prevents repair; ECM compromised | Emergency extraction — the scenario pivots to Chapter 5 immediately |
 
 **The last outcome is not a failure state.** It is a different version of the scenario, resolved in Chapter 5. BLIND COBRA is a team of professionals — they extract from worse situations than a 15-tonne predator, a failing thermal unit, and an Imperial sweep drone. They will not all make it to the ramp smiling. But they will get to the ramp.
+
+---
+
+*Last updated: 2026-11-12*

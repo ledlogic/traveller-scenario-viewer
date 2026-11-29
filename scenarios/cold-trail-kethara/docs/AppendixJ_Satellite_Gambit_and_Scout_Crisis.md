@@ -125,3 +125,7 @@ At the moment of extraction, Breckenridge steps back from the ramp. He is stayin
 | Breckenridge's exit | Poses as a *Patient Archive* survivor; stays behind at extraction |
 
 **Cross-references:** Chapter 6, §6.21 (extraction-moment scene); Appendix F (existing Imperial threat layers this runs parallel to); Chapter 6, §6.23 (Mrazová's storm-window piloting, for comparison against Adeyemi's and Torino's failed rolls).
+
+---
+
+*Last updated: 2026-11-12*

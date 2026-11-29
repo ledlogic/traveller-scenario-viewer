@@ -134,3 +134,5 @@ Chapter 5 collects the ship, the vehicles and the drones. The campaign itself ru
 - **Act I, Arrival and the Silence (Chapter 6):** Transit to Palin, arrival at the Halcourt downport (where Law Level 9 and the Hazard Site Charter shape what the party can carry), hiring and prep, the flight out to the sinkhole, and the incident that disables the ship's professional crew.
 - **Act II, The Concourse Approach (Chapter 7):** Entry, the shell-squatter-infested flyer graveyard, first contact with automated Concourse systems, the air and the evidence of the bazaar level, and the Miner and Safety Officer earning their keep as two genuinely separate disciplines (Appendix C).
 - **Act III, The Arbitration Floor and Extraction (Chapter 8):** Reaching the two mainframes, learning the true history (Appendix A is the payoff), the players' choice about what to do with ARBITER and COUNTERSIGN (Appendix B), and then getting out, or deciding to stay and hold the site, which changes the campaign's shape entirely.
+
+*Last updated: 2026-11-19*

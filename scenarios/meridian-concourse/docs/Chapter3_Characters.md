@@ -541,3 +541,5 @@ Age 45 | Homeworld: Ke-Ady C555632-8 (Dagir Subsector) | Backup astrogator to se
 | 1092 to 1096 | 18 to 22 | Astrogation training | Plotting and navigation apprenticeship |
 | 1096 to 1112 | 22 to 38 | Free-trade astrogator | Years of work, flying with Devereux-Sato |
 | 1112 to 1119 | 38 to 45 | Independent astrogator | Plots on her own isolated slate by habit, and took this berth as a favour |
+
+*Last updated: 2026-11-19*

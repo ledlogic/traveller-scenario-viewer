@@ -100,3 +100,5 @@ Chapter 1 leaves the patron to the referee. With real neighbours available, four
 - **The Resident's own office.** Sir Teodor Brandt, cleaning up before an audit from the naval staff at Di Meola.
 
 Whichever is chosen, the border supplies the pressure: the Confederation's main worry along it is smuggling [SF], and a buried complex of TL 10 to 12 robotics hardware is exactly what both sides would rather the other not reach first.
+
+*Last updated: 2026-11-19*

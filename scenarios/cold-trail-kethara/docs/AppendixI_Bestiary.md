@@ -640,3 +640,7 @@ Without Kowalski, the team clears blind and discovers the cascade already in mot
 **Extended play (Hours 12+):** add +1 to the standard megafauna encounter roll after Hour 24. On a modified 7+, roll 1D: 1–3 Titanic Stag Beetle feeding, avoidable; 4–5 Stag Beetle agitated by ground vibration; 6 Hercules Beetle, territorial male, charges on detection. Neither species responds to noise/light deterrence — chemical deterrent (Science (biology) 10+, Difficult) is the only non-weapons option, and the auto-sentries and personal gauss weapons cannot reliably damage Armour 18+.
 
 **Cross-references:** Appendix A, §A.8f (Shield Beetle port attraction — the smaller, routine version of this problem); Appendix F (Osei-Bonsu's KR-ALPHA-7 telemetry and "unusual site fidelity" log entry); Chapter 3, §3.4 (west side terraces, where the beetles approach from).
+
+---
+
+*Last updated: 2026-11-12*

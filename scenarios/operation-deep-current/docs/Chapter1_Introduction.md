@@ -84,4 +84,4 @@ The scenario takes place primarily in **Makara**, one of Gashidda's largest unde
 
 **SolSec values agent survival and network integrity above mission completeness.** Make this clear to players. A partial success with an intact cover is worth more than a sweep with a burned network.
 
----
+*Last updated: 2026-07-23*

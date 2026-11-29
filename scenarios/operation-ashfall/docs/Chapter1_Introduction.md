@@ -137,4 +137,4 @@ Equipment, vehicle loadout, and pre-generated character sheets for the seven-per
 
 ---
 
-*Last updated: 2026-09-30*
+*Last updated: 2026-10-18*

@@ -499,3 +499,7 @@ Print or handwrite this card and place it in the centre of the table at scenario
 ```
 
 Update the TSU-9 load whenever it changes. Mark ECM failures as they occur. This single visual element transforms the scenario from abstract to tangible — players can see the pressure building in real time.
+
+---
+
+*Last updated: 2026-11-12*

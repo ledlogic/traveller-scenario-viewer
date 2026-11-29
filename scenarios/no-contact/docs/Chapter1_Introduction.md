@@ -54,6 +54,7 @@ A referee-facing timetable for every scheduled or randomly-triggered event acros
 | IT 21:00 (9:00 PM) | JT 2:47, dusk | Guests arrive and check in, staggered over roughly 30 minutes | All rooms | Chapter 6, §6.1 |
 | IT 21:00 (9:00 PM) | JT 2:47, dusk | **Dust storm Stage 1:** distant orange wall on the horizon, static on the radio | All | Chapter 2, §2.31 |
 | IT 21:40 (9:40 PM) | JT 3:25, dusk | Extraction window originally expected, passes without comment; nothing happens, which is itself the first quiet wrongness of the night | n/a | Chapter 6, §6.1 |
+| IT 21:50 (9:50 PM) | JT 3:35, night | **The late lighter** passes low over the motel toward the downport, lights dimmed, and is not heard again | Lot/sky | Chapter 2, §2.31; Chapter 5, §5.3 |
 | IT 22:15 (10:15 PM) | JT 3:60, night | **Dust storm Stage 2:** first gusts, grit, lights flicker. Reserve tours cancelled | All | Chapter 2, §2.31 |
 | IT 22:35 (10:35 PM) | JT 4:18, night | Idling stranger (Ansel Voss) first sighted | Highway/lot | §4.6; Chapter 6, §6.3 |
 | IT 22:40 (10:40 PM) | JT 4:23, night | **Gutwing attack** on the sedan and the motel | Lot/all | Chapter 6, §6.4 |
@@ -133,3 +134,7 @@ Built to stay ambiguous regardless of how the session plays out, resist any pres
 
 - **The Shutter Project and the satellite** (Chapter 2, §2.25–2.26), still explicitly optional background, not meant to resolve in this scenario.
 - **Exactly what the Mass is** (Chapter 2, §2.21); its origin is known; its nature (one mind? waiting?) is not.
+
+---
+
+*Last updated: 2026-11-02*

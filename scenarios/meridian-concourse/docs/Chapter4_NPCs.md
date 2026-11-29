@@ -90,3 +90,5 @@ Whichever agent the roll gives, the agent briefs the crew in Chapter 6, hands ov
 ## 4.6: USING THE NPCS
 
 None of these characters needs more than a name, a want and a voice at the table. The strongest scenes are the ones where an NPC says something the player does not yet know is important: the clerk's offhand mention of the archive, the Resident's refusal to meet anyone's eyes about 1094, Oyelaran's quiet account of exactly when the officers went down.
+
+*Last updated: 2026-11-19*

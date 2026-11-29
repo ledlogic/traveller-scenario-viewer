@@ -881,3 +881,7 @@ Mouton at the viewport. Not watching anything. Just watching.
 - **The relay destruction:** Did the strike team do it? When? Quietly, or noisily? If Ibáñez-Ochoa connects the relay's destruction to the BLIND COBRA operation — and he will, given the timing — the diplomatic fallout begins. BLIND COBRA's deniability was always intended to be temporary.
 
 - **Osei-Bonsu's next survey pass:** He will be back at KR-4418 within a week of the operation. Whatever state BLIND COBRA left the station in — destroyed, intact, or simply abandoned — he will document it. He keeps immaculate records. He has Kowalski's chemical deterrent traces, Haramoto's coolant fluid in the cliff ports, Mouton's perimeter wire anchors, and possibly the carcass of a Shield Beetle or two. The truth is in the data. Osei-Bonsu always follows the data.
+
+---
+
+*Last updated: 2026-11-12*

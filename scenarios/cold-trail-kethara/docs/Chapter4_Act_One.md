@@ -127,3 +127,7 @@ Two beetles in the motor pool is an inconvenience. Three beetles in the motor po
 > *"Then the beetles are an inconvenience. Deal with them. Carefully."*
 
 *Equipment damage risk table for interior beetle encounters: Appendix I Addendum, Section I.6.*
+
+---
+
+*Last updated: 2026-11-12*

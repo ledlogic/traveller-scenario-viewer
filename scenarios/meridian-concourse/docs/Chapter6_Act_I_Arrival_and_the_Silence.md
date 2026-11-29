@@ -107,3 +107,5 @@ Gauss weapons are TL12 and TL13, well above Palin's TL10 baseline, so any local 
 ### The Confederation connection
 
 The dropship is a sign of the Confederation's growing presence on Palin. If the luck roll came up **Stripped** or **Raided**, the boot tracks and the missing gauss weapons lead back to Captain Ankrum's crew from *Quiet Arithmetic* (section 6.2), who have been stripping the wreck for months. If it came up **Disturbed**, someone has been taking a few items at a time, and Ankrum's crew is the likeliest culprit. If it came up **Untouched**, Ankrum has not yet found it, and the party now holds something he would pay well for. In every case Ankrum would rather buy than steal, and he never asks what the party plans to do with the rest. The cache and the *Heliarch* connection are the same story, which is that the Confederation has been looking for a way into the Concourse since long before the quake opened one.
+
+*Last updated: 2026-11-19*

@@ -57,3 +57,5 @@ Use the Core Rulebook Update 2022 Intrusion rules directly (p.110): a character'
 *Heliarch Dynamics* was chartered on Terra, so ARBITER is, on paper, a Solomani asset on Imperial soil. A Confederation buyer such as the broker behind Captain Ankrum (Chapter 6) will pay for ARBITER intact, or for its records, and will argue that the machine is theirs by right. ARBITER's standing protocol defends *Heliarch* and its property, not any government, so it does not take the Confederation's side because of the charter. It treats any new contact as a possible intruder first, and the party should not assume a Solomani envoy gets a friendlier hearing than they do. COUNTERSIGN, as *Kovalenko-Straub*'s core, answers to an Imperial-backed firm and treats any Confederation buyer as an enemy.
 
 The referee can use this to put the party's choice about ARBITER and COUNTERSIGN under pressure: a buyer offering money and passage on one side, and the Registry, the Navy audit and the Resident's seal on the other.
+
+*Last updated: 2026-11-19*

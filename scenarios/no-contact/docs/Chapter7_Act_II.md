@@ -199,3 +199,7 @@ Act II leans on the practical skills the PCs picked up (Chapter 3, §3.10). Diff
 | A PC is stung or wrapped | Medic | Average (8+) | Yeva | Treated, back on their feet in 1D minutes. |
 
 **Rule of thumb:** in this act, Mechanic or Engineer, Admin, Drive and Persuade all matter. Make sure each of those four players gets a scene.
+
+---
+
+*Last updated: 2026-11-02*

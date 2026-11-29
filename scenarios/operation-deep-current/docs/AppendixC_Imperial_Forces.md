@@ -352,3 +352,5 @@ The Manta's presence has three scenario implications:
 *Player agent descriptions written for pre-generated characters. NPC descriptions written for scenario cast.*
 
 *End of Appendix C*
+
+*Last updated: 2026-07-23*

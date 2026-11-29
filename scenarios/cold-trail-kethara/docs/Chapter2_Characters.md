@@ -1131,3 +1131,7 @@ She does not explain why she needs it. She does not explain that she is out. If 
 **If Kowalski is the one asked for the stim:** She gives it without comment. She does note, looking at Vasiliou's face — the deep ruddy-burgundy periorbital discolouration, the controlled exhaustion — that this is the fourth stim in the past 36 hours from various sources she has tracked. She says nothing. There is nothing productive to say.
 
 **Referee note:** This is a small human moment, not a mechanical event. No skill check required, no gameplay consequence in the immediate term. Its purpose is to show the team — and the players — that Vasiliou is running on will and discipline and not much else by Day 23. She asked for help. That is the most unusual thing she has done in three weeks.
+
+---
+
+*Last updated: 2026-11-12*

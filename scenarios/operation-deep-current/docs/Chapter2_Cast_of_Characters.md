@@ -371,4 +371,4 @@ He can be cultivated. A second encounter in the starport concourse — casual, n
 
 **Rendering prompt:** *Mid-shot portrait. A heavyset man in his mid-fifties, South Asian features, close-cropped grey beard, wearing the dark blue-grey uniform of the New Mondulkiri Harbour Authority — functional, slightly worn at the cuffs. He is seated at an intake terminal in the New Mondulkiri transit hub, reviewing a document on a datareader. His expression is professionally neutral — not unkind, not welcoming. Behind him through a reinforced viewport: the grey-green ocean sky of Gashidda, low cloud, a starport approach channel visible in the middle distance. Fluorescent overhead lighting, institutional. The posture of a man who has done this job for twenty years and expects to do it for twenty more. Style: photorealistic, documentary portraiture, natural institutional lighting, muted blue-grey colour palette.*
 
----
+*Last updated: 2026-07-23*

@@ -30,6 +30,14 @@ The group chose the **Investigator Skills Package** from the Core Rulebook (p. 5
 | 2 | 8 | Electronics 1 | Tomas |
 | 2 | 9 | Advocate 1 | Corrin |
 
+### Disguised Stunner
+
+Every PC carries one **stunner** hidden inside a working **1979-era electric device**, chosen by the player at the table. The stunner is the Core Rulebook equipment entry, and the device still does its ordinary job. Suggested devices: a transistor radio, a cassette recorder, a Polaroid camera with flash, an electric razor, a hair dryer, a battery lantern, a pocket calculator, a Walkman-style tape player, a CB microphone, an electric alarm clock, a handheld electronic game, a curling iron.
+
+On Jorjor a stunner is banned at Law Level 8 (Chapter 2, §2.32). The disguise is why it is not on any customs record, and it passes a casual look. A deliberate search of the device (**Investigate 8+**, or an **Electronics** check) reveals it, and anyone who sees it fired knows what it is. Possession on discovery is a Law 8 offence, handled as in Chapter 2, §2.32.
+
+Using it is quiet but not silent: the discharge crackles and hums, and counts as **+1 AP** on the Alert Track (Chapter 2, §2.28), as a close electrical discharge rather than gunfire. The players choose which device each PC carries at the start of the session, and it is listed in each PC's Gear line.
+
 ### Connections ledger
 
 The Connections Rule: when two Travellers link an event in their histories, both gain one free skill of their choice at level 1. Each Traveller may take at most **two** free skills this way, and each connection must be with a **different** Traveller. A free skill cannot be Jack-of-all-Trades and cannot go above level 1. All six guests use both of their connections, in a ring, so each has two free skills and nobody has a third.
@@ -192,7 +200,7 @@ SolSec sleeper, three years deep-cover running a fringe religious front as an in
 | Y1116, day 245 | 38 | Tonight. |  |
 | Mustering out | | 3 benefit rolls (terms 3 and 4, plus 1 for rank 1). Cash Cr2,000 (roll 1), Other Ally (roll 2), Other Ship Share (roll 1). Cash total Cr2,000 | |
 
-**Gear:** TL10 short-range burst transmitter disguised as a prayer pendant; TL11 chemical truth-suppressant disguised as "sacrament" wine.
+**Gear:** TL10 short-range burst transmitter disguised as a prayer pendant; TL11 chemical truth-suppressant disguised as "sacrament" wine. Disguised stunner (§3.1), the 1979-era device is the player's choice.
 
 **Tech discipline:** Jorjor runs passive detection at its own TL7 baseline, escalating to the Imperial Security Service if something anomalous is flagged (Chapter 2, §2.7). As a technician by habit (Electronics 0, computers 1) he knows that his burst transmitter is exactly the kind of signal that gets flagged, and that it should be used once, briefly, or not at all.
 
@@ -286,7 +294,7 @@ Low-level courier and lookout, useful specifically because he's dismissed as har
 
 **Benefits in play:** Gun and Weapon as his gear. Eight Ship Shares (not enough to buy a ship alone, so they pay Cr1,000 each in annual dividends, Cr8,000 a year). Terran Adventurers' Society membership (Racial Solomani) with the Rising Phoenix News Service subscription.
 
-**Gear:** TL10 audio bug kit disguised as spare radio tubes; knows every physical hiding spot in and around the motel grounds; a folded set of **TL7 topographic survey sheets** of the Halvorsen flats and the Reserve, bought as birdwatcher's trail maps and pencilled with his own notes (the dry wash, the fence line, the spur road, the closed Areas). He is the only PC with Navigation (1, a free Connections skill from Dex, who taught him to read open ground after the betrayal) and the only one with a local map. Plotting coordinates, or crossing the flats on Route C (Chapter 7, §7.3), is **DM +2** for whoever carries the maps, and Navigation 1 and Recon 1 are his skills for it.
+**Gear:** TL10 audio bug kit disguised as spare radio tubes; knows every physical hiding spot in and around the motel grounds; a folded set of **TL7 topographic survey sheets** of the Halvorsen flats and the Reserve, bought as birdwatcher's trail maps and pencilled with his own notes (the dry wash, the fence line, the spur road, the closed Areas). He is the only PC with Navigation (1, a free Connections skill from Dex, who taught him to read open ground after the betrayal) and the only one with a local map. Plotting coordinates, or crossing the flats on Route C (Chapter 7, §7.3), is **DM +2** for whoever carries the maps, and Navigation 1 and Recon 1 are his skills for it. Disguised stunner (§3.1), the 1979-era device is the player's choice.
 
 **Tech discipline:** Jorjor runs passive detection at its own TL7 baseline, escalating to the Imperial Security Service if something anomalous is flagged (Chapter 2, §2.7). With Electronics (comms) 4 he can hear what a passive monitor would catch, and can tell the table which of their gear is loud and which is quiet before anyone switches it on (Electronics (comms), Average 8+, to rate a device).
 
@@ -378,7 +386,7 @@ Runs a genuine cold-reading operation as cover for debriefing nervous assets, pe
 | Y1116, day 245 | 44 | Tonight. |  |
 | Mustering out | | 8 benefit rolls (6 terms + 2 for rank 4). Cash (3 rolls, SolSec table): Cr2,000, Cr25,000, Cr1,000 = Cr28,000. Other: SOC +1 (SOC 9 to 10), Weapon x3, Scientific Equipment (the scrying-pendant micro-recorder). Pension: 6 terms, Cr12,000 a year at the full SolSec rate | |
 
-**Gear:** TL10 micro-recorder in a "scrying" pendant; genuinely excellent at reading people, which she attributes to "the gift" as cover for tradecraft.
+**Gear:** TL10 micro-recorder in a "scrying" pendant; genuinely excellent at reading people, which she attributes to "the gift" as cover for tradecraft. Disguised stunner (§3.1), the 1979-era device is the player's choice.
 
 **Tech discipline:** Jorjor runs passive detection at its own TL7 baseline, escalating to the Imperial Security Service if something anomalous is flagged (Chapter 2, §2.7). With Electronics (computers) 2 she knows her recorder is passive and quiet, and that anything that transmits is not.
 
@@ -452,7 +460,7 @@ Youngest asset in the cell, a genuine defector-in-training being smuggled out, n
 | Y1116, day 245 | 26 | Hitches the last fifty kilometres in a produce truck and is dropped at the highway turnoff. Tonight. |  |
 | Mustering out | | No benefit rolls: both terms ended in mishaps | |
 
-**Gear:** TL10 concealed distress beacon sewn into a jacket lining, meant to be triggered only in genuine extremis.
+**Gear:** TL10 concealed distress beacon sewn into a jacket lining, meant to be triggered only in genuine extremis. Disguised stunner (§3.1), the 1979-era device is the player's choice.
 
 **How they got the message:** a telegram form left for him at the general-delivery counter of a bus depot, made out as a note from a relative, with the coded text hidden in the grocery list on its back. A courier-network contact told him to ask for it. It names his partner only as **"Psychic Medium"**.
 
@@ -541,7 +549,7 @@ SolSec courier, six years running low-level intel out of Imperial space under pr
 | Y1116, day 245 | 34 | Tonight. |  |
 | Mustering out | | 6 benefit rolls (Army: 3 terms + 2 for rank 3, and 1 extra for monitor rank 3). Cash (3 rolls, Army table): Cr10,000, Cr20,000, Cr10,000 = Cr40,000. Other: Cybernetic Implant x2 (Army), Combat Implant (SolSec table). No pension (3 terms) | |
 
-**Gear:** TL10 data chip reader disguised as a light meter; three implants from mustering out (a TL10 prosthetic left arm, a TL10 enhanced eye and SolSec subdermal plates), none of which show at a glance.
+**Gear:** TL10 data chip reader disguised as a light meter; three implants from mustering out (a TL10 prosthetic left arm, a TL10 enhanced eye and SolSec subdermal plates), none of which show at a glance. Disguised stunner (§3.1), the 1979-era device is the player's choice.
 
 **Tech discipline:** Jorjor runs passive detection at its own TL7 baseline, escalating to the Imperial Security Service if something anomalous is flagged (Chapter 2, §2.7). With Electronics (comms) 1 she knows her distress beacon is the loudest thing she carries, and that one burst is enough for a flagged signal.
 
@@ -632,7 +640,7 @@ Muscle and enforcement for the cell, genuinely capable of violence, kept in rese
 | Y1116, day 245 | 45 | Tonight. |  |
 | Mustering out | | 7 benefit rolls (5 Agent terms + 2 for rank 3). Cash (3 rolls, Agent table): Cr2,000, Cr10,000, Cr25,000 = Cr37,000. Other: INT +1 (INT 6 to 7), Weapon (the revolver), Scientific Equipment (a case of lockpicks and tools), Cybernetic Implant (the TL10 forearm reinforcement, taken instead of SOC +1). Pension: 5 Agent terms, Cr10,000 halved under the Solomani rules to Cr5,000 a year (he was not SolSec) | |
 
-**Gear:** TL10 subdermal reinforcement in the forearms (unarmed strikes hit harder than they should); a case of lockpicks and tools (Scientific Equipment); the revolver is a genuine TL7 period piece, carried under a **forged Guardia Civil weapons permit** arranged by SolSec. The permit passes a routine Check at face value. If Cabo Marsh or anyone else runs it against the register (an Investigation), it fails unless a PC makes a Difficult (10+) Admin or Streetwise check to pre-empt it; without the permit, the revolver is contraband (concealable pistol, Sentencing DM +3, Chapter 2, §2.32).
+**Gear:** TL10 subdermal reinforcement in the forearms (unarmed strikes hit harder than they should); a case of lockpicks and tools (Scientific Equipment); the revolver is a genuine TL7 period piece, carried under a **forged Guardia Civil weapons permit** arranged by SolSec. The permit passes a routine Check at face value. If Cabo Marsh or anyone else runs it against the register (an Investigation), it fails unless a PC makes a Difficult (10+) Admin or Streetwise check to pre-empt it; without the permit, the revolver is contraband (concealable pistol, Sentencing DM +3, Chapter 2, §2.32). Disguised stunner (§3.1), the 1979-era device is the player's choice.
 
 **Tech discipline:** Jorjor runs passive detection at its own TL7 baseline, escalating to the Imperial Security Service if something anomalous is flagged (Chapter 2, §2.7). With Electronics 1 he knows his implants and tools emit nothing, and that the real danger is any other PC's transmitter.
 
@@ -721,3 +729,7 @@ A cross-reference guide, not new mechanics: for each of the six PCs, at least th
 - **Stealth 3**: surprisingly quiet for a big man. He is the party's best at following the idling stranger or reaching the car unseen (Chapter 6, §6.3).
 - **Investigate 1, Streetwise 1, Persuade 1**: a detective's instincts. He reads Marsh, the idling stranger, or the restaurant's regular (Chapter 4, §4.3) through a policeman's lens, and can lean on a witness without drawing a weapon.
 - **Explosives 1** (Acts II and III): the loud answer to a sealed Egg-bloom or a collapsed tunnel, and every use costs +2 AP (Chapter 2, §2.28). Decide whether it is worth it.
+
+---
+
+*Last updated: 2026-11-03*

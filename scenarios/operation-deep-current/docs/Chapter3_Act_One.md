@@ -84,5 +84,4 @@ Roll 1D at any dramatically appropriate moment during Act 1 — on a failed skil
 | 2 passed | Minor gaps; Voss Suspicion 2; one resource unavailable until Act 2 |
 | 1 passed | Significant gaps; Voss Suspicion 3; already behind the clock |
 
----
-
+*Last updated: 2026-07-23*

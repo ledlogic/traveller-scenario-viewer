@@ -154,3 +154,7 @@ Act III is where the practical skills pay off. Difficulties use the Core Ruleboo
 | Lifting off (§8.8) | Pilot (spacecraft) | Routine (6+) / Average (8+) | Corrin | Airborne before 05:45. |
 
 **Rule of thumb:** in this act, every PC should have at least one turn in the Yard, the Dig, the Orchard or the Hatch where their sheet is the reason the scene works.
+
+---
+
+*Last updated: 2026-11-02*

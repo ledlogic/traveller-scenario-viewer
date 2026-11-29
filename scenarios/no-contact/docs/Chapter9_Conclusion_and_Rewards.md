@@ -71,3 +71,7 @@ If the referee wants to carry the scenario forward:
 - **The Mass** (§2.21, §2.30). Is it one mind, and what is it waiting for? The Imperium's thousand years of Concession 9 (§2.18) may not be over.
 - **Osei and the Bureaucracy** (§4.7). A compromised official with the keys to a smuggling corridor is a seed for a heist or a hunt.
 - **The body bank** (§2.24). The missing 10% leave accounts open, and someone is spending the float.
+
+---
+
+*Last updated: 2026-11-02*
