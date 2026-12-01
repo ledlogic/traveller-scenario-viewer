@@ -8,7 +8,7 @@
 | 1 | Marguerite Okafor-Lindh | "Margin" | Captain & Broker | Pankow | 38 | Persuade 2, Broker 2, Streetwise 1 |
 | 2 | Teodor Varga | "Slipknot" | Pilot & Astrogator | Veneet | 34 | Astrogation 2, Pilot (spacecraft) 2, Electronics (sensors) 1 |
 | 3 | Yusra Halvard | "Torque" | Chief Engineer | Dexter | 38 | Mechanic 3, Engineer (power) 2, Vacc Suit 1 |
-| 4 | Lukas Corr | "Proof" | Code Appraiser | Vaderwall | 34 | Investigate 2, Science (cybernetics) 2, Electronics (computers) 1 |
+| 4 | Lukas Corr | "Prof" | Code Appraiser | Vaderwall | 34 | Investigate 2, Science (cybernetics) 2, Electronics (computers) 1 |
 | 5 | Dmitra Aguilar | "Brick" | Security | Otha | 34 | Gun Combat (slug) 2, Vacc Suit 2, Recon 1 |
 | 6 | Dr. Anan Petrosyan-Wu | "Strata" | Ship's Doctor & Planetologist | Pankow | 34 | Medic 2, Science (planetology) 2, Science (xenology) 1 |
 
@@ -115,6 +115,8 @@ Also carries: the ship's papers, a mobile comm, a breather mask, and the signed 
 
 **Personality:** Warm, quick and unsentimental about money. She liked Baltic immediately, which she will later hold against herself.
 
+**Callsign, "Margin":** Her first captain's crew started it, because she could always find the margin on a deal nobody else could make pay. When she got her own ship she renamed it *Marginalia* as a joke on herself, and the name stuck to both of them.
+
 **Neural.AI image prompt:** *A woman in her late 30s with dark skin, short natural hair and an appraising half-smile, wearing a long charcoal merchant's coat over practical shipboard clothes, a data slate tucked under one arm. Standing on a starport concourse with a battered free trader visible through the window behind her. Photorealistic, science fiction character portrait, no text, no logos.*
 
 ---
@@ -196,6 +198,8 @@ Skill limits (CR22:18): no skill above 4, and 9 total levels against a limit of 
 Also carries: a breather mask, a paper star chart of the Voyager and Kline subsectors annotated in three colours, and a mobile comm.
 
 **Personality:** Laconic, watchful, superstitious about departure times. Notices who is in a port that was not there last time. Owes favours on five ships and remembers every one.
+
+**Callsign, "Slipknot":** The Scouts who carried him home in his first term gave him the name. A slipknot holds until you need it to let go, and Teodor always knows the port that will let you leave quietly.
 
 **Neural.AI image prompt:** *A lean man in his mid-30s with pale skin, dark stubble and tired, attentive eyes, wearing a faded Scout Service flight jacket with the insignia removed. Seated in a cramped starship cockpit lit by amber instruments, one hand on the controls. Photorealistic, science fiction character portrait, no text, no logos.*
 
@@ -291,11 +295,13 @@ Also carries: an Engineering (power) toolkit (TL12, 12kg, Cr4,000, CR22:120), a 
 
 **Personality:** Blunt, funny and protective of the ship. Distrusts anything she cannot open with a spanner. Has not yet worked out why the boards she smuggled are the same make as the core Baltic hands them.
 
+**Callsign, "Torque":** Her shipmates meant it as an engineer's word: a twisting force applied until something gives. They also meant it about people. She is how a stuck bolt and a stuck customs officer both start moving.
+
 **Neural.AI image prompt:** *A broad-shouldered woman in her late 30s with brown skin, a shaved undercut and grease on her forearms, wearing an engineer's coverall with the sleeves rolled, a tool belt and a headlamp pushed up on her forehead. Crouched beside an open drive housing in a starship engine room. Photorealistic, science fiction character portrait, no text, no logos.*
 
 ---
 
-## 2.5 — CHARACTER 4 — LUKAS CORR, "PROOF"
+## 2.5 — CHARACTER 4 — LUKAS CORR, "PROF"
 **Code Appraiser · Scholar (Field Researcher) · 4 terms · Rank 2 · Age 34**
 
 ![Lukas Corr](img/corr.webp)
@@ -360,7 +366,7 @@ Skill limits (CR22:18): no skill above 4, and 8 total levels against a limit of 
 
 **Finances:**
 
-- **Cash:** Cr120,000 from mustering out.
+- **Cash:** Cr95,000: Cr120,000 from mustering out, less Cr25,000 for his wafer jack, Expert software and database.
 - **No pension:** four terms is one short (CR22:48).
 
 **Equipment:**
@@ -369,9 +375,30 @@ Skill limits (CR22:18): no skill above 4, and 8 total levels against a limit of 
 |---|---|---|---|---|---|
 | Body pistol, bought because clients are not always honest | 8 | 5m | 2D | 6 (Cr10/mag) | Cr500 (CR22:126) |
 
+**Augment and software (bought on Pankow, a TL12 world, before the job):**
+
+| Item | TL | Cost | Effect |
+|---|---|---|---|
+| Wafer jack, implanted at the base of the skull | 12 | Cr10,000 | A physical data socket and processor, always running Intelligent Interface; Capacity Bandwidth/4 for Expert programs, used by thought alone (CR22:106–107) |
+| Expert/2 (Investigate), on a data wafer in the jack | 12 | Cr10,000 | Because he already has Investigate, DM+1 to Investigate checks that rely on INT or EDU, up to Very Difficult (12+) (CR22:111–112) |
+| Database: provenance and publications, on a second data wafer (TL10, Cr5) | 7 | Cr5,000 | Every legacy-systems paper, patent and appraisal he could buy, and the full commit histories, with every commit message, of each Torvald fork he has appraised; searched with an Electronics (computers) check (CR22:111–112) |
+
+Swapping the wafers takes physical media and a quiet moment; it cannot be done in the heat of the moment (CR22:107).
+
+**The briefcase.** Corr carries everything that matters in one battered briefcase:
+
+- **His field notebooks**, paper, never digitised. Sixteen years of finds in his own hand, many of them the discoveries a colleague published first.
+- **Three cheap portable computers** (TL9, Computer/1, 1kg, Cr100 each, CR22:112), each holding one old project he refuses to merge with the others. He will not part with any of them.
+- **A cigarette case** that has never held a cigarette. Data wafers (TL10, Cr5 each, CR22:112) are tucked into it in a careful order: his Expert/2 (Investigate) and his database live here whenever they are not in the jack. Behind the wafers, a strip of stims.
+- **A small painting by his cousin Joon**, bright and strange, made for him the year he left the academies. He has never explained what it is of.
+
 Also carries: a TL12 portable computer running Intrusion/1 and Security/1 (CR22:110–113), an Electronics (computers) toolkit (TL7, 2kg, Cr2,000, CR22:120), a breather mask, and **the sealed core holding the Baltic build**.
 
-**Personality:** Dry, mercenary on the surface and a romantic underneath. The one most likely to keep reading when he should be running.
+**Personality:** Dry, mercenary on the surface and a romantic underneath. Quick to discover, slow to share, and slower still to see the big picture. The one most likely to keep reading when he should be running.
+
+**Habit: stims.** He started taking stims in his last years at the academies, to keep working through the nights when the findings were coming, and never really stopped. He tells himself it is under control. **Stims (TL8, CR22:115):** each dose removes Fatigue but deals 1 point of damage. Repeated doses without natural sleep in between deal cumulative damage: 2 points for the second dose, 3 for the third, and so on.
+
+**Callsign, "Prof":** Half a joke and half a kindness. He never made full tenure, but everyone in the field called him Prof anyway. His quick wit finds things other researchers walk straight past; he is slow to tell anyone, and slower to see where the find leads. Three times in sixteen years a colleague published his discovery first. With the wafer jack and his database he finally remembers everything he has ever found. If he had had them back then, he would be first author on a great many more papers.
 
 **Neural.AI image prompt:** *A lean, wiry man in his mid-30s with olive skin, wire-framed glasses and an unshaven jaw, wearing a rumpled dark overcoat and carrying a worn satchel. Bent over a portable computer in a dim archive, the screen light on his face, a sealed metal data core beside him. Photorealistic, science fiction character portrait, no text, no logos.*
 
@@ -463,6 +490,8 @@ Also carries: a breather mask she actually maintains, a mobile comm, and binocul
 
 **Personality:** Calm, literal, loyal to the crew rather than the job. Counts exits.
 
+**Callsign, "Brick":** From her second Marine term, when she held a breach alone long enough for her squad to fall back. Someone said she just stood there like a brick wall, and it stuck. Off duty she is the same calm, immovable object.
+
 **Neural.AI image prompt:** *A tall, muscular woman in her mid-30s with light brown skin and cropped black hair, wearing grey ballistic cloth armour under an open jacket, a breather mask hanging at her collar. Standing with arms folded at the foot of a cargo ramp on a dusty frontier landing field. Photorealistic, science fiction character portrait, no text, no logos.*
 
 ---
@@ -544,6 +573,8 @@ Skill limits (CR22:18): no skill above 4, and 9 total levels against a limit of 
 Also carries: a TL10 medikit (CR22:114), a Scientific toolkit, their mustering-out Scientific Equipment benefit (TL5, 8kg, Cr2,000, CR22:120), a breather mask, a hand sampler, and a rejection letter from *Ostrander Lithic* dated 1109.
 
 **Personality:** Curious, gentle, stubborn about evidence. The first to suggest that the thing on Schaut might deserve a say.
+
+**Callsign, "Strata":** Planetology is reading the layers of a world, and medicine is reading the layers of a body, and Anan does both with the same patience. It fits their favourite line, that rocks don't have intentions. On Schaut, the strata turn out to have one.
 
 **Neural.AI image prompt:** *A person in their mid-30s with East Asian and Armenian features, shoulder-length black hair tied back, wearing a field scientist's vest over a light environment suit, a breather mask pushed up on their forehead. Kneeling on a pale crystalline desert plain holding a hand scanner, a low orange sun behind. Photorealistic, science fiction character portrait, no text, no logos.*
 

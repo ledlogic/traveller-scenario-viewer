@@ -164,7 +164,7 @@ The Lattice does not have a body to fight. Travellers who look for one should fi
 | Stopping Vesk's charges | +2 |
 | Shutting down the Cut's rigs by hand | +1 |
 | Answering a question honestly (once per traveller) | +1 |
-| A successful **Difficult (10+) Science (xenology) or Diplomat check (INT)** to frame an offer in its own Port terms; DM+1 if the group concluded it is alive (Appendix A, §A.7) | +1 (once) |
+| A successful **Difficult (10+) Science (xenology) or Diplomat check (INT)** to frame an offer in its own Port terms; DM+1 if the group concluded it is alive (Appendix A, §A.8) | +1 (once) |
 | Promising to carry its count of pieces off-world, and meaning it | +1 |
 | Returning any Schaut-grade hardware to the flats | +1 (once) |
 | Lying to it | –1 |

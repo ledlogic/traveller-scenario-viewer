@@ -34,8 +34,8 @@ Under clause 7 the completion fee is lodged at the highport bank whatever happen
 | Tessel build (III, VI, VIII) | ☐ ☐ ☐ |
 
 - ☐ Recognised the Big Splash as the original fork (§4.2)
-- ☐ Spotted that Baltic's Port IX is a forgery (Appendix A, §A.3)
-- ☐ Concluded the Ports are alive, with two or more Science successes (Appendix A, §A.7). Successes: ____
+- ☐ Spotted that Baltic's Port IX is a forgery (Appendix A, §A.4)
+- ☐ Concluded the Ports are alive, with two or more Science successes (Appendix A, §A.8). Successes: ____
 
 ---
 

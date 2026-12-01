@@ -39,12 +39,13 @@ Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccent
 
 Aboard the *Marginalia* at her berth, Corr and anyone helping can examine the core.
 
-- **Corr, first look:** he has appraised a dozen Torvald forks and every one was junk. **Average (8+) Electronics (computers) check (1D hours, EDU), DM+2 for Corr:** this one isn't. Its lineage runs straight back to 1094. It is the Big Splash.
+- **Corr, first look:** he has appraised a dozen Torvald forks and every one was junk, and his database holds all their commit histories. **Average (8+) Electronics (computers) check (1D hours, EDU), DM+2 for Corr:** this one isn't. Its commit history runs straight back to 1094 without a single later developer's commit. It is the Big Splash.
+- **Reading the commits (Appendix A, §A.2):** the T Ports have long, chatty commit histories; the three neuter Ports each arrived in a single commit with no message at all.
 - **Average (8+) Electronics (computers) check (1D hours, EDU):** nine Ports, numbered I to IX, each with a ref hash ID in its header. The registry attributes all nine to Torvald, under three identities. Six Ports carry one of two human identities, one recorded as male and one as female. Three (I, IV and IX) carry an identity with no gender recorded at all.
 - **Difficult (10+) Electronics (computers) check (1D hours, INT):** those three neuter Ports are *different* underneath. Their ref hash validates, but the code inside is not written the way a person writes. No comments, no structure, no wasted instructions.
 - **Halvard, Routine (6+) Mechanic check:** the core's processors are Schaut-grade substrate, the expensive kind. "Somebody paid a lot to run an old program."
 
-Hand out the blank grid from Appendix A and let the players mark the Baltic column. If anyone tries to debug a single Port, or asks why nobody has, see Appendix A, §A.6 and §A.7.
+Hand out the blank grid from Appendix A and let the players mark the Baltic column. If anyone tries to debug a single Port, or asks why nobody has, see Appendix A, §A.7 and §A.8.
 
 **Boot splash.** Like nearly every program written in the 1090s, the build opens with a splash screen, and each Port draws its own when run. The first is a line drawing of a slender tower on a flat plain under two small moons. In 1116 it reads as ordinary period design. Nobody recognises the place yet.
 

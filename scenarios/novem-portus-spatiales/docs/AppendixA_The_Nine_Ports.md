@@ -24,7 +24,28 @@ The three copies in the Pankow system are the Big Splash. Each is nine Ports, I 
 
 ---
 
-## A.2 — REFEREE MASTER GRID
+## A.2 — CODE, COMMENTS AND COMMITS
+
+A program in 1116 carries three layers of its authors' handwriting, and the Big Splash can be read through all three.
+
+- **The code:** the instructions themselves.
+- **Comments in the code:** notes an author leaves beside the instructions for whoever reads them next. Torvald's imitation (T) Ports are full of them: careful, dry, now and then funny. The native (N) Ports have none at all.
+- **Commits and commit messages:** every change to a program is saved as a commit, stamped with the author's ref hash ID and a short message saying what changed and why. A program's commit history is its provenance: who touched it, when, and what they said they were doing.
+
+**What the commit histories show**
+
+| Port kind | Commit history |
+|---|---|
+| T (Torvald's imitations) | Dozens of commits over four years, under her male and female identities. The messages are in two distinct voices, one terse and one chatty, and an expert can tell they are the same woman. |
+| N (native) | A single commit each, under the neuter identity, with no message. The code arrives complete, as if it had always existed. |
+| Baltic's Port IX (the forgery) | The only neuter-identity Port with a commit message. It is one word, in Torvald's style: *"Sorry."* |
+| The junk forks | Thousands of later commits by other developers, stripping and "fixing" the native Ports, with messages like *removed dead code* and *simplified splash handler*. |
+
+**Corr's database.** His provenance database holds more than code and comments. It holds the commit histories and commit messages of every Torvald fork he has appraised or bought records of. With it he can trace a fork's lineage commit by commit back to 1094, which is how he recognises the Big Splash, and how he can notice the one native Port that apologises.
+
+---
+
+## A.3 — REFEREE MASTER GRID
 
 | Port | Torvald's name | Image | Baltic build | Kell build | Tessel build |
 |---|---|---|---|---|---|
@@ -42,16 +63,18 @@ The three copies in the Pankow system are the Big Splash. Each is nine Ports, I 
 
 ---
 
-## A.3 — CHECKS
+## A.4 — CHECKS
 
 | Task | Check |
 |---|---|
 | Read a build's nine ref hash IDs, and see that three carry the neuter identity | Average (8+) Electronics (computers) (1D hours, EDU) |
-| Recognise a copy as the Big Splash, not one of the thousands of junk forks | Average (8+) Electronics (computers) (1D hours, EDU); DM+2 for Corr, who has appraised a dozen junk forks |
+| Recognise a copy as the Big Splash, not one of the thousands of junk forks | Average (8+) Electronics (computers) (1D hours, EDU); DM+2 for Corr, whose database holds the commit histories of a dozen junk forks |
 | Show that the neuter Ports are not written the way a person writes code | Difficult (10+) Electronics (computers) (1D hours, INT) |
 | Compare two builds once the method is known | Average (8+) Electronics (computers) (1D hours, INT) |
 | Recognise N Ports as a recorded signal | Average (8+) Science (cybernetics) or Science (xenology) (EDU) |
 | Spot that Baltic IX is forged, from the code alone | Formidable (14+) Electronics (computers) (1D hours, INT) |
+| Spot that Baltic IX is forged, from its commit message, using Corr's database | Difficult (10+) Electronics (computers) (1D hours, EDU): it is the only native Port with a message (§A.2) |
+| Trace a build's commit history back to 1094 | Average (8+) Electronics (computers) (1D hours, EDU); DM+2 with Corr's database |
 | Spot it with all three grids completed | Difficult (10+): IX is the only N Port whose image is *identical* to the T versions |
 | Spot it after reading Kesh's page | Automatic: "I have kept the ninth to myself" |
 
@@ -59,7 +82,7 @@ The three copies in the Pankow system are the Big Splash. Each is nine Ports, I 
 
 ---
 
-## A.4 — PLAYER HANDOUT
+## A.5 — PLAYER HANDOUT
 
 Print one copy. Players mark each cell **T**, **N** or **?** as they examine each build.
 
@@ -77,7 +100,7 @@ Print one copy. Players mark each cell **T**, **N** or **?** as they examine eac
 
 ---
 
-## A.5 — WHAT EACH PORT SAYS
+## A.6 — WHAT EACH PORT SAYS
 
 For when the players ask, or when the Lattice speaks.
 
@@ -95,7 +118,7 @@ For when the players ask, or when the Lattice speaks.
 
 ---
 
-## A.6 — WHY THE PORTS CANNOT SIMPLY BE DEBUGGED
+## A.7 — WHY THE PORTS CANNOT SIMPLY BE DEBUGGED
 
 The obvious question at the table is why nobody has just stepped through the code to see what the other Ports do. The answer is that the Big Splash was never meant to run one Port at a time.
 
@@ -107,7 +130,7 @@ The obvious question at the table is why nobody has just stepped through the cod
 
 ---
 
-## A.7 — QUANTUM STATES, OR ALIVE?
+## A.8 — QUANTUM STATES, OR ALIVE?
 
 Once the players understand that the Ports only work together, someone will ask what kind of system behaves like that. There are two serious answers in the 1116 literature, and the players can test both:
 
