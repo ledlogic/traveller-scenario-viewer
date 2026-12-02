@@ -10,7 +10,10 @@
 ## 3.1 — DR. ANSELM BALTIC
 **Patron, rival, ruin · Scholar · Age 58**
 
-![Dr. Anselm Baltic](img/baltic.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/baltic.webp" alt="Dr. Anselm Baltic">
+<img src="img/baltic-full.png" alt="Dr. Anselm Baltic, full figure">
+</div>
 
 *"There is nothing so reliable as a crew whose loyalty has been properly invoiced."*
 
@@ -54,7 +57,10 @@
 ## 3.2 — CADE
 **Baltic's man · Agent · Age 41**
 
-![Cade](img/cade.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/cade.webp" alt="Cade">
+<img src="img/cade-full.png" alt="Cade, full figure">
+</div>
 
 *"Mr. Baltic sends his regards. That's all I'm paid to send."*
 
@@ -96,7 +102,10 @@
 ## 3.3 — IRENA SABEL
 **Port technician, and something's voice · Citizen (Worker) · Age 24**
 
-![Irena Sabel](img/sabel.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/sabel.webp" alt="Irena Sabel">
+<img src="img/sabel-full.png" alt="Irena Sabel, full figure">
+</div>
 
 *"I like it out on the Glass. I can't tell you why. It's like being listened to."*
 
@@ -131,7 +140,10 @@
 ## 3.4 — TOBIAH FENN
 **Custodian of the Kell build, Outstation 3 · Scholar · Age 61**
 
-![Tobiah Fenn](img/fenn.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/fenn.webp" alt="Tobiah Fenn">
+<img src="img/fenn-full.png" alt="Tobiah Fenn, full figure">
+</div>
 
 *"She didn't write it, you understand. She took dictation. Tea?"*
 
@@ -161,7 +173,10 @@
 ## 3.5 — DAME OTTOLINE KESH
 **Technarch of Tessel Hold, Vaderwall's consul on Pankow · Noble / Scholar · Age 74**
 
-![Dame Ottoline Kesh](img/kesh.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/kesh.webp" alt="Dame Ottoline Kesh">
+<img src="img/kesh-full.png" alt="Dame Ottoline Kesh, full figure">
+</div>
 
 *"Baltic has never made anything in his life. He annotates other people's."*
 
@@ -198,7 +213,10 @@
 ## 3.6 — LIANA TELVER
 **Patroness of the *Silver Recension* · Noble · Age 44**
 
-![Liana Telver](img/telver.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/telver.webp" alt="Liana Telver">
+<img src="img/telver-full.png" alt="Liana Telver, full figure">
+</div>
 
 *"Andros did not open that airlock. Men like Andros do not open airlocks. Someone opened it for him."*
 
@@ -230,7 +248,10 @@
 ## 3.7 — DIRECTOR HALLORAN VESK
 **Station director for *Ostrander Lithic*, Schaut · Citizen (Corporate) · Age 52**
 
-![Director Halloran Vesk](img/vesk.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/vesk.webp" alt="Director Halloran Vesk">
+<img src="img/vesk-full.png" alt="Director Halloran Vesk, full figure">
+</div>
 
 *"Nobody here writes down what the Glass does. That isn't policy. That's an instruction."*
 

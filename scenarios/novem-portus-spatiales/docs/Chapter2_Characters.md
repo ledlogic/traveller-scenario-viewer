@@ -30,7 +30,10 @@
 ## 2.2 — CHARACTER 1 — MARGUERITE OKAFOR-LINDH, "MARGIN"
 **Captain & Broker · Merchant (Free Trader) · 5 terms · Rank 4, Experienced Trader · Age 38**
 
-![Marguerite Okafor-Lindh](img/okafor-lindh.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/okafor-lindh.webp" alt="Marguerite Okafor-Lindh">
+<img src="img/okafor-lindh-full.png" alt="Marguerite Okafor-Lindh, full figure">
+</div>
 
 *"I don't read the code. I read the people who want it read."*
 
@@ -124,7 +127,10 @@ Also carries: the ship's papers, a mobile comm, a breather mask, and the signed 
 ## 2.3 — CHARACTER 2 — TEODOR VARGA, "SLIPKNOT"
 **Pilot & Astrogator · Scout (Courier) · 4 terms · Rank 2 · Age 34**
 
-![Teodor Varga](img/varga.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/varga.webp" alt="Teodor Varga">
+<img src="img/varga-full.png" alt="Teodor Varga, full figure">
+</div>
 
 *"One parsec at a time. It's not a ship, it's a habit."*
 
@@ -208,7 +214,10 @@ Also carries: a breather mask, a paper star chart of the Voyager and Kline subse
 ## 2.4 — CHARACTER 3 — YUSRA HALVARD, "TORQUE"
 **Chief Engineer · Merchant (Merchant Marine) · 5 terms · Rank 3, 3rd Officer · Age 38**
 
-![Yusra Halvard](img/halvard.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/halvard.webp" alt="Yusra Halvard">
+<img src="img/halvard-full.png" alt="Yusra Halvard, full figure">
+</div>
 
 *"She's a one-parsec ship. Ask her nicely and she is still a one-parsec ship."*
 
@@ -304,7 +313,10 @@ Also carries: an Engineering (power) toolkit (TL12, 12kg, Cr4,000, CR22:120), a 
 ## 2.5 — CHARACTER 4 — LUKAS CORR, "PROF"
 **Code Appraiser · Scholar (Field Researcher) · 4 terms · Rank 2 · Age 34**
 
-![Lukas Corr](img/corr.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/corr.webp" alt="Lukas Corr">
+<img src="img/corr-full.png" alt="Lukas Corr, full figure">
+</div>
 
 *"Everyone lies about provenance. The comments in the source never do."*
 
@@ -407,7 +419,10 @@ Also carries: a TL12 portable computer running Intrusion/1 and Security/1 (CR22:
 ## 2.6 — CHARACTER 5 — DMITRA AGUILAR, "BRICK"
 **Security · Marine (Star Marine) · 3 terms · Rank 2, Corporal, then Drifter (Wanderer) · 1 term · Rank 1 · Age 34**
 
-![Dmitra Aguilar](img/aguilar.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/aguilar.webp" alt="Dmitra Aguilar">
+<img src="img/aguilar-full.png" alt="Dmitra Aguilar, full figure">
+</div>
 
 *"If I'm bored, you're safe. Try to keep me bored."*
 
@@ -499,7 +514,10 @@ Also carries: a breather mask she actually maintains, a mobile comm, and binocul
 ## 2.7 — CHARACTER 6 — DR. ANAN PETROSYAN-WU, "STRATA"
 **Ship's Doctor & Planetologist · Scholar (Physician) · 4 terms · Rank 3 · Age 34**
 
-![Dr. Anan Petrosyan-Wu](img/petrosyan-wu.webp)
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap;">
+<img src="img/petrosyan-wu.webp" alt="Dr. Anan Petrosyan-Wu">
+<img src="img/petrosyan-wu-full.png" alt="Dr. Anan Petrosyan-Wu, full figure">
+</div>
 
 *"Rocks don't have intentions. I would like that to stay true."*
 
