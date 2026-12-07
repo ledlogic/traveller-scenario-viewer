@@ -41,7 +41,7 @@ A program in 1116 carries three layers of its authors' handwriting, and the Big 
 | Baltic's Port IX (the forgery) | The only neuter-identity Port with a commit message. It is one word, in Torvald's style: *"Sorry."* |
 | The junk forks | Thousands of later commits by other developers, stripping and "fixing" the native Ports, with messages like *removed dead code* and *simplified splash handler*. |
 
-**Corr's database.** His provenance database holds more than code and comments. It holds the commit histories and commit messages of every Torvald fork he has appraised or bought records of. With it he can trace a fork's lineage commit by commit back to 1094, which is how he recognises the Big Splash, and how he can notice the one native Port that apologises.
+**Lukas "Prof" Corr's database.** His provenance database holds more than code and comments. It holds the commit histories and commit messages of every Torvald fork he has appraised or bought records of. With it he can trace a fork's lineage commit by commit back to 1094, which is how he recognises the Big Splash, and how he can notice the one native Port that apologises.
 
 ---
 
@@ -68,13 +68,13 @@ A program in 1116 carries three layers of its authors' handwriting, and the Big 
 | Task | Check |
 |---|---|
 | Read a build's nine ref hash IDs, and see that three carry the neuter identity | Average (8+) Electronics (computers) (1D hours, EDU) |
-| Recognise a copy as the Big Splash, not one of the thousands of junk forks | Average (8+) Electronics (computers) (1D hours, EDU); DM+2 for Corr, whose database holds the commit histories of a dozen junk forks |
+| Recognise a copy as the Big Splash, not one of the thousands of junk forks | Average (8+) Electronics (computers) (1D hours, EDU); DM+2 for Lukas "Prof" Corr, whose database holds the commit histories of a dozen junk forks |
 | Show that the neuter Ports are not written the way a person writes code | Difficult (10+) Electronics (computers) (1D hours, INT) |
 | Compare two builds once the method is known | Average (8+) Electronics (computers) (1D hours, INT) |
 | Recognise N Ports as a recorded signal | Average (8+) Science (cybernetics) or Science (xenology) (EDU) |
 | Spot that Baltic IX is forged, from the code alone | Formidable (14+) Electronics (computers) (1D hours, INT) |
-| Spot that Baltic IX is forged, from its commit message, using Corr's database | Difficult (10+) Electronics (computers) (1D hours, EDU): it is the only native Port with a message (§A.2) |
-| Trace a build's commit history back to 1094 | Average (8+) Electronics (computers) (1D hours, EDU); DM+2 with Corr's database |
+| Spot that Baltic IX is forged, from its commit message, using Lukas "Prof" Corr's database | Difficult (10+) Electronics (computers) (1D hours, EDU): it is the only native Port with a message (§A.2) |
+| Trace a build's commit history back to 1094 | Average (8+) Electronics (computers) (1D hours, EDU); DM+2 with Lukas "Prof" Corr's database |
 | Spot it with all three grids completed | Difficult (10+): IX is the only N Port whose image is *identical* to the T versions |
 | Spot it after reading Kesh's page | Automatic: "I have kept the ninth to myself" |
 
@@ -153,7 +153,7 @@ The truth is the second. Let the players work toward it with Science checks on t
 - **Two or more successes:** the group can say with confidence that the Ports are alive, or are the voice of something that is.
 - **The payoff:** if the group goes into Act Three having concluded it is alive, they gain DM+1 on the Science (xenology) or Diplomat check to frame an offer in its own terms (Appendix D, §D.5).
 
-**Who is good at this:** Petrosyan-Wu (Science (planetology) 2 and (xenology) 1) and Corr (Science (cybernetics) 2). Baltic, if the players can bear to ask him, has Science (cybernetics) 3, and already knows the answer. Baltic, if the players can bear to ask him, has Science (cybernetics) 3, and already knows the answer.
+**Who is good at this:** Anan "Strata" Petrosyan-Wu (Science (planetology) 2 and (xenology) 1) and Lukas "Prof" Corr (Science (cybernetics) 2). Baltic, if the players can bear to ask him, has Science (cybernetics) 3, and already knows the answer. Baltic, if the players can bear to ask him, has Science (cybernetics) 3, and already knows the answer.
 
 ---
 

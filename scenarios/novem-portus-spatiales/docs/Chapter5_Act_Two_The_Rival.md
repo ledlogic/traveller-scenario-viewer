@@ -13,13 +13,13 @@ The morning after Kell, the highport's company traffic channel carries a brief n
 
 - **Average (8+) Admin or Streetwise check (INT):** the *Annotated* logged a departure from Kell two hours after the *Marginalia* did, and is docked at the highport again.
 - **Irena Sabel** is still on the highport while the *Cutwater* turns round. She finds one of them alone and says, quietly, "Don't keep it switched on near the hauler. It can hear itself." She will not explain. She seems surprised to have said it.
-- **Corr, Average (8+) Electronics (computers) check (INT):** if the core is powered while the *Cutwater* is docked, the noise from her hold falls into a rhythm that matches the header of Port I.
+- **Lukas "Prof" Corr, Average (8+) Electronics (computers) check (INT):** if the core is powered while the *Cutwater* is docked, the noise from her hold falls into a rhythm that matches the header of Port I.
 
 ---
 
 ## 5.2 — SCENE 2: RENKE
 
-Before the job, Marguerite left a **backup image of the Baltic build** with an old friend on the highport, the ship broker **Oda Renke**, as insurance.
+Before the job, Marguerite "Margin" Okafor-Lindh left a **backup image of the Baltic build** with an old friend on the highport, the ship broker **Oda Renke**, as insurance.
 
 **What they find**
 
@@ -39,7 +39,7 @@ Before the job, Marguerite left a **backup image of the Baltic build** with an o
 
 ## 5.3 — SCENE 3: DAME KESH
 
-**Tessel House** is Vaderwall's consulate at Pankow Downport: a stone-faced residence that Dame Kesh's family built with Vaderwall stone, shipped in at great expense. Vaderwall is a feudal technocracy, where rank follows technical mastery and old systems are heirlooms. Corr was born there and knows the etiquette.
+**Tessel House** is Vaderwall's consulate at Pankow Downport: a stone-faced residence that Dame Kesh's family built with Vaderwall stone, shipped in at great expense. Vaderwall is a feudal technocracy, where rank follows technical mastery and old systems are heirlooms. Lukas "Prof" Corr was born there and knows the etiquette.
 
 **Dame Ottoline Kesh**, seventy-four, uses a powered chair, has one working hand and no patience. Her consulship is a polite exile. She keeps the **Tessel build** in a vault under the residence, and has spent thirty years writing a monograph about Torvald.
 
@@ -92,7 +92,7 @@ As the comparison finishes:
 **Kesh's watchdog.** Tessel House runs a watchdog that outlives its owner. Any attempt to research Kesh's identichip, its scraps, the vault reader, or her records, finances or identity over the downport's local comms net (roughly 50 km around Tessel House) triggers a proactive attack on the device doing the research.
 
 - **The software:** Agent/1 running Intrusion/2, both within Pankow's TL12 (CR22:111). It attacks with an Electronics (computers) check at DM+3: its Agent skill of 1 plus the Intrusion bonus of 2.
-- **The defence:** opposed by the researching traveller's Electronics (computers) check. A device running Security software imposes DM−1 per level of Security on the watchdog; Corr's computer runs Security/1.
+- **The defence:** opposed by the researching traveller's Electronics (computers) check. A device running Security software imposes DM−1 per level of Security on the watchdog; Lukas "Prof" Corr's computer runs Security/1.
 - **If the watchdog wins, Effect 1–3:** it wipes that research and locks the device out of the comms net for 1D hours.
 - **If the watchdog wins, Effect 4+:** as above, and it reports the intruder's identity to Vaderwall's consular net and the downport proctors. The travellers are now on record as people prying into a dead consul's affairs.
 - **If the traveller wins:** the research goes ahead as normal, and the watchdog's own log is readable. It fought one intruder before, a month ago, the night after Baltic's visit, and lost. The intruder's traffic was routed through a private yacht at the highport: the *Annotated*.

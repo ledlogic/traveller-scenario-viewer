@@ -18,10 +18,10 @@ UWPs, trade codes and system data are taken from the Traveller Map world data sh
 
 | World | Hex | UWP | Connection |
 |---|---|---|---|
-| Veneet | 2519 | C742865-8 | Home of the Telvers and of Varga. |
-| Vaderwall | 2218 | C652453-A | Dame Kesh's homeworld; Corr's homeworld. |
-| Otha | 2319 | E434522-9 | Aguilar's homeworld. |
-| Dexter | 2416 | B587510-B | Halvard's homeworld. |
+| Veneet | 2519 | C742865-8 | Home of the Telvers and of Teodor "Slipknot" Varga. |
+| Vaderwall | 2218 | C652453-A | Dame Kesh's homeworld; Lukas "Prof" Corr's homeworld. |
+| Otha | 2319 | E434522-9 | Dmitra "Brick" Aguilar's homeworld. |
+| Dexter | 2416 | B587510-B | Yusra "Torque" Halvard's homeworld. |
 
 ---
 

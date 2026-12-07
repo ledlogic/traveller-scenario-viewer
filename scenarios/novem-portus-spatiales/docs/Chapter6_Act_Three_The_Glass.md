@@ -78,7 +78,7 @@ Baltic reads the eight Ports into the transmitter in order, and then the ninth.
 
 **What happens**
 
-- Every Schaut-grade chip within reach answers at once. The port's systems, the *Annotated*, the travellers' own equipment if it includes any (Halvard's box of boards; the Baltic core).
+- Every Schaut-grade chip within reach answers at once. The port's systems, the *Annotated*, the travellers' own equipment if it includes any (Yusra "Torque" Halvard's box of boards; the Baltic core).
 - Roll **twice** on the Answer Table immediately, then once every ten minutes.
 - **The Lattice's Regard** is set to **2** (Appendix D, §D.5).
 - It does not speak to Baltic. Not a word, however he signals. It speaks, through Sabel and through any screen, to the travellers who have handled all three builds: **"NOT HER. NOT HIM. YOU CARRIED ME. WHO ARE YOU."**
@@ -93,7 +93,7 @@ Baltic understands what has happened faster than anyone, and it breaks him.
 - **He sees what the chips are.** Every machine he built his name on was cut from this. He says so, to nobody.
 - **The fault was in his own copy.** The one Port he never doubted.
 
-He does not rant. He sits down on the floor of the antenna room with the ninth board in his hands and asks Corr, quite politely, to tell him what it is saying.
+He does not rant. He sits down on the floor of the antenna room with the ninth board in his hands and asks Lukas "Prof" Corr, quite politely, to tell him what it is saying.
 
 **He is now a resource, not an enemy.**
 
@@ -121,7 +121,7 @@ He does not rant. He sits down on the floor of the antenna room with the ninth b
 
 **2. Talk.**
 
-The Lattice is bitter, not mad. It wants three things, in this order: the cutting to stop; its pieces returned or at least told where they are; and to know why. Use the Regard track (Appendix D, §D.5). Good arguments, honest answers and Petrosyan-Wu's or Corr's skills move it.
+The Lattice is bitter, not mad. It wants three things, in this order: the cutting to stop; its pieces returned or at least told where they are; and to know why. Use the Regard track (Appendix D, §D.5). Good arguments, honest answers and Anan "Strata" Petrosyan-Wu's or Lukas "Prof" Corr's skills move it.
 
 **3. Vesk's charges.**
 

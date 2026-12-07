@@ -11,7 +11,7 @@
 
 **Where:** The *Lithic Club*, the only good restaurant on Pankow Highport, with a view of a brown, dry world and the company's orbital yards.
 
-Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccentrically dressed, and he is delighted by every one of them. He has read Corr's appraisal of the Henneker navigation tables. He knows the *Marginalia*'s tonnage. He orders for the table and is right.
+Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccentrically dressed, and he is delighted by every one of them. He has read Lukas "Prof" Corr's appraisal of the Henneker navigation tables. He knows the *Marginalia*'s tonnage. He orders for the table and is right.
 
 **What he tells them**
 
@@ -28,7 +28,7 @@ Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccent
 **Checks**
 
 - **Routine (6+) Persuade or Broker check (INT):** he raises the completion fee to Cr25,000 a head. He does not haggle; he enjoys being asked.
-- **Average (8+) Investigate check (INT), by Corr:** nobody has ever published the builds' purpose. Torvald worked for *Ostrander Lithic*. Her last posting is redacted.
+- **Average (8+) Investigate check (INT), by Lukas "Prof" Corr:** nobody has ever published the builds' purpose. Torvald worked for *Ostrander Lithic*. Her last posting is redacted.
 - **Difficult (10+) Streetwise check (INT):** Telver did not seem melancholy to anyone who knew him. He died in his yacht's airlock, and the port called it suicide. See §3.10.
 
 > **Play Baltic warm.** The scenario's ending depends on the players liking him now.
@@ -37,13 +37,13 @@ Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccent
 
 ## 4.2 — SCENE 2: A FIRST LOOK AT THE BALTIC BUILD
 
-Aboard the *Marginalia* at her berth, Corr and anyone helping can examine the core.
+Aboard the *Marginalia* at her berth, Lukas "Prof" Corr and anyone helping can examine the core.
 
-- **Corr, first look:** he has appraised a dozen Torvald forks and every one was junk, and his database holds all their commit histories. **Average (8+) Electronics (computers) check (1D hours, EDU), DM+2 for Corr:** this one isn't. Its commit history runs straight back to 1094 without a single later developer's commit. It is the Big Splash.
+- **Lukas "Prof" Corr, first look:** he has appraised a dozen Torvald forks and every one was junk, and his database holds all their commit histories. **Average (8+) Electronics (computers) check (1D hours, EDU), DM+2 for Corr:** this one isn't. Its commit history runs straight back to 1094 without a single later developer's commit. It is the Big Splash.
 - **Reading the commits (Appendix A, §A.2):** the T Ports have long, chatty commit histories; the three neuter Ports each arrived in a single commit with no message at all.
 - **Average (8+) Electronics (computers) check (1D hours, EDU):** nine Ports, numbered I to IX, each with a ref hash ID in its header. The registry attributes all nine to Torvald, under three identities. Six Ports carry one of two human identities, one recorded as male and one as female. Three (I, IV and IX) carry an identity with no gender recorded at all.
 - **Difficult (10+) Electronics (computers) check (1D hours, INT):** those three neuter Ports are *different* underneath. Their ref hash validates, but the code inside is not written the way a person writes. No comments, no structure, no wasted instructions.
-- **Halvard, Routine (6+) Mechanic check:** the core's processors are Schaut-grade substrate, the expensive kind. "Somebody paid a lot to run an old program."
+- **Yusra "Torque" Halvard, Routine (6+) Mechanic check:** the core's processors are Schaut-grade substrate, the expensive kind. "Somebody paid a lot to run an old program."
 
 Hand out the blank grid from Appendix A and let the players mark the Baltic column. If anyone tries to debug a single Port, or asks why nobody has, see Appendix A, §A.7 and §A.8.
 
@@ -59,10 +59,10 @@ While the crew is aboard, the *Ostrander Lithic* ore hauler ***Cutwater*** docks
 
 **What is odd**
 
-- The sealed core in Corr's cabin gets warm the moment the *Cutwater* is made fast. It cools again when she undocks.
+- The sealed core in Lukas "Prof" Corr's cabin gets warm the moment the *Cutwater* is made fast. It cools again when she undocks.
 - **Average (8+) Electronics (sensors) check (INT):** faint, regular radio noise is coming from the hauler's hold. It is structured, and it is not on any band a ship uses.
 - A young shuttle technician off the *Cutwater*, **Irena Sabel**, wanders over to the *Marginalia*'s airlock and looks at the ship for a long time. If approached she is friendly and vague and asks what they are carrying. See Chapter 3.
-- **Petrosyan-Wu** recognises the hauler's livery: Schaut, the posting they were refused in 1109.
+- **Anan "Strata" Petrosyan-Wu** recognises the hauler's livery: Schaut, the posting they were refused in 1109.
 
 **Average (8+) Broker or Streetwise check (INT), at the dock office:** the *Cutwater* runs to Schaut and back every three weeks, and nobody on the highport has ever been asked to work there.
 
@@ -104,7 +104,7 @@ He is charming about it: he could not bear to wait. He asks what they found. **T
 
 Either way he says he will "pay his respects" to Fenn and follow on.
 
-**Aguilar, or anyone else watching, Average (8+) Recon check (INT):** a second man came off the yacht and has not been introduced. This is **Cade** (Chapter 3).
+**Dmitra "Brick" Aguilar, or anyone else watching, Average (8+) Recon check (INT):** a second man came off the yacht and has not been introduced. This is **Cade** (Chapter 3).
 
 ---
 

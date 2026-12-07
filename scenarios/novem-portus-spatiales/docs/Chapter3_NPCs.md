@@ -238,7 +238,7 @@
 
 - Wants her husband's build back and believes it is holy.
 - Knows Andros wrote to Baltic the week he died, threatening to go to *Ostrander Lithic*. She is sure Baltic killed him, and she is half right.
-- Tries charm first, on Corr or Marguerite, then theft.
+- Tries charm first, on Lukas "Prof" Corr or Marguerite "Margin" Okafor-Lindh, then theft.
 - Knows nothing true about the builds.
 
 **Neural.AI image prompt:** *A striking woman in her mid-40s with pale skin and elaborately pinned black hair, wearing a silver-grey ceremonial robe open over an expensive evening gown, standing at a lectern in a smoky pressure-hall among robed figures. Photorealistic, science fiction character portrait, no text, no logos.*
@@ -308,7 +308,7 @@ None of these people want to die for their employer. Any group that loses half i
 
 - **Dr. Ilse Torvald** (d. 1094). Found the Lattice, transcribed the handshake, gave her employer the survey map, and spent her last three years trying to take it back.
 - **Andros Telver** (d. 1115). Collector on Veneet, and the build's owner before Baltic. See §3.10.
-- **Oda Renke** (d. 1116). Ship broker on Pankow Highport, Marguerite's friend. Killed for a backup copy.
+- **Oda Renke** (d. 1116). Ship broker on Pankow Highport, Marguerite "Margin" Okafor-Lindh's friend. Killed for a backup copy.
 
 ## 3.10 — HOW ANDROS TELVER DIED
 

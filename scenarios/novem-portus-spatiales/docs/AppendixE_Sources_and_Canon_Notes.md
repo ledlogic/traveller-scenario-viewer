@@ -10,7 +10,7 @@
 
 | *The Club Dumas* / *The Ninth Gate* | This scenario |
 |---|---|
-| Corso, the book hunter | The crew of the *Marginalia*; Lukas Corr in particular |
+| Corso, the book hunter | The crew of the *Marginalia*; Lukas "Prof" Corr in particular |
 | Three copies of *The Nine Doors* | The Baltic, Kell and Tessel builds |
 | Engravings signed LCF instead of with the printer's mark | N Ports, carrying the neuter ref hash ID |
 | Balkan / Varo Borja | Dr. Anselm Baltic, who here survives his own ritual |
@@ -63,7 +63,7 @@ Book references use shorthand with the page after a colon, for example CR22:100.
 
 **Checked against the books.** Every equipment line, skill speciality and page reference above has been checked against the CR22 PDF. Profession has no closed list (CR22:70); this scenario uses the listed speciality Profession (belter) for the *Ostrander Lithic* quarry staff.
 
-**Not yet drawn on:** CSC23, FC, VH26, SCC24 and TG24. Likely uses: a crawler for the Cut track (VH26), survey instruments for Petrosyan-Wu (FC), and a proper design for the *Annotated*.
+**Not yet drawn on:** CSC23, FC, VH26, SCC24 and TG24. Likely uses: a crawler for the Cut track (VH26), survey instruments for Anan "Strata" Petrosyan-Wu (FC), and a proper design for the *Annotated*.
 
 ---
 

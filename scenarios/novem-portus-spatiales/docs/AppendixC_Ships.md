@@ -5,6 +5,8 @@
 
 ## C.1 — THE *MARGINALIA*
 
+***Marginalia*** (plural noun, pronounced mar-juh-NAY-lee-uh): notes, comments, doodles or decorations written or drawn in the margins of a book or document. It can also mean minor, nonessential details or side items that sit outside the main focus.
+
 A standard TL12 **Type A Free Trader** (CR22:194), nineteen years old.
 
 | | |
@@ -20,9 +22,9 @@ A standard TL12 **Type A Free Trader** (CR22:194), nineteen years old.
 | **Weapons** | None fitted |
 | **Crew posts** | Pilot, astrogator, engineer, medic, steward |
 
-**Quirks (CR22:188):** Damaged Sensors (DM−1 to Electronics (sensors) checks) and Double maintenance costs, both rolled when Okafor-Lindh took the ship as a mustering-out benefit (Chapter 2). The quirks belong to the ship; the second still applies in full.
+**Quirks (CR22:188):** Damaged Sensors (DM−1 to Electronics (sensors) checks) and Double maintenance costs, both rolled when Marguerite "Margin" Okafor-Lindh took the ship as a mustering-out benefit (Chapter 2). The quirks belong to the ship; the second still applies in full.
 
-**Sensor status.** The damage is still there. Last year, while Okafor-Lindh was running the ship for her old captain, Halvard masked it by fitting two cheap reconditioned sensor boards. They are Schaut-grade. With the boards in, the sensors work normally and the DM−1 does not apply. Take the boards out, or isolate them, and the DM−1 comes straight back.
+**Sensor status.** The damage is still there. Last year, while Marguerite "Margin" Okafor-Lindh was running the ship for her old captain, Yusra "Torque" Halvard masked it by fitting two cheap reconditioned sensor boards. They are Schaut-grade. With the boards in, the sensors work normally and the DM−1 does not apply. Take the boards out, or isolate them, and the DM−1 comes straight back.
 
 | Situation | Electronics (sensors) |
 |---|---|

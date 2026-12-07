@@ -16,14 +16,14 @@
 
 | Traveller | Package pick(s) | Connection 1 | Connection 2 |
 |---|---|---|---|
-| Okafor-Lindh | — | Leadership 1, with Varga (her term 2, his term 1) | — |
-| Varga | — | Pilot (spacecraft) 1 to 2, with Okafor-Lindh (his term 1, her term 2) | — |
-| Halvard | — | — | — |
-| Corr | — | — | — |
-| Aguilar | — | — | — |
-| Petrosyan-Wu | — | — | — |
+| Marguerite "Margin" Okafor-Lindh | — | Leadership 1, with Teodor "Slipknot" Varga (her term 2, his term 1) | — |
+| Teodor "Slipknot" Varga | — | Pilot (spacecraft) 1 to 2, with Marguerite "Margin" Okafor-Lindh (his term 1, her term 2) | — |
+| Yusra "Torque" Halvard | — | — | — |
+| Lukas "Prof" Corr | — | — | — |
+| Dmitra "Brick" Aguilar | — | — | — |
+| Anan "Strata" Petrosyan-Wu | — | — | — |
 
-**If fewer than six play:** drop Aguilar first, then Varga (an NPC flies the ship). Corr and Petrosyan-Wu carry the mystery and should always be in play.
+**If fewer than six play:** drop Dmitra "Brick" Aguilar first, then Teodor "Slipknot" Varga (an NPC flies the ship). Lukas "Prof" Corr and Anan "Strata" Petrosyan-Wu carry the mystery and should always be in play.
 
 ---
 
@@ -39,11 +39,11 @@
 
 **Born IY 1078, Pankow** (Kline subsector, Magyar 2518, UWP A561412-C: excellent starport, small world, standard atmosphere, 10% water, tens of thousands of people, company government, law level 2, TL12). Raised in the *Ostrander Lithic* company town, where everyone she knew worked for the same employer and expected her to as well.
 
-**Twenty years on tramp traders, one career, no regrets she will admit to.** She signed onto a free trader's crew at eighteen as a deckhand who could add up, and was quoting cargoes herself before her first term was out. The middle years brought two brushes with port law, both settled with paperwork rather than prison, and one night in 1102 when her captain took a stranded Scout courier aboard without asking anyone's leave. Teodor Varga rode home with them, and Marguerite spent the next month in front of a port magistrate explaining why a merchant ship was carrying a sealed Scout pouch. It was the first time she had to take charge of anything, and she found she was good at it. The same years brought a friendship with a Pankow ship broker, Oda Renke, that outlasted every ship she served on.
+**Twenty years on tramp traders, one career, no regrets she will admit to.** She signed onto a free trader's crew at eighteen as a deckhand who could add up, and was quoting cargoes herself before her first term was out. The middle years brought two brushes with port law, both settled with paperwork rather than prison, and one night in 1102 when her captain took a stranded Scout courier aboard without asking anyone's leave. Teodor "Slipknot" Varga rode home with them, and Marguerite "Margin" Okafor-Lindh spent the next month in front of a port magistrate explaining why a merchant ship was carrying a sealed Scout pouch. It was the first time she had to take charge of anything, and she found she was good at it. The same years brought a friendship with a Pankow ship broker, Oda Renke, that outlasted every ship she served on.
 
-**She made Experienced Trader at thirty**, and by thirty-four she was running the deals for the whole crew. Through her final term she ran her captain's ship for him, and when he retired this year she took the ship as her mustering-out benefit: a nineteen-year-old free trader, a quarter of it paid for. She renamed her the *Marginalia*. The ship came with damaged sensors and double the maintenance bill of anything her age should have. Halvard fixed the first; nobody has fixed the second.
+**She made Experienced Trader at thirty**, and by thirty-four she was running the deals for the whole crew. Through her final term she ran her captain's ship for him, and when he retired this year she took the ship as her mustering-out benefit: a nineteen-year-old free trader, a quarter of it paid for. She renamed her the *Marginalia*. The ship came with damaged sensors and double the maintenance bill of anything her age should have. Yusra "Torque" Halvard fixed the first; nobody has fixed the second.
 
-The software-appraisal sideline was Lukas's idea. Making it pay was hers.
+The software-appraisal sideline was Lukas "Prof" Corr's idea. Making it pay was hers.
 
 **Timeline:**
 
@@ -94,16 +94,16 @@ Skill limits (CR22:18): no skill above 4, and 18 total levels against a limit of
 | Source | Skill | Linked with | Status |
 |---|---|---|---|
 | Skills package (CR22:50) | — | — | Not yet picked |
-| Connection 1 (CR22:19) | Leadership 1 | Varga | Applied, included above: her term 2 event, his term 1 mishap |
+| Connection 1 (CR22:19) | Leadership 1 | Teodor "Slipknot" Varga | Applied, included above: her term 2 event, his term 1 mishap |
 | Connection 2 (CR22:19) | — | — | Not yet linked |
 
 *Note: this skill list does not include the skills package pick (CR22:50), or any Connections Rule bonus (CR22:19) still marked not yet linked above, which grants up to 2 additional free skills if this character was linked to another Traveller's Event during group chargen. A package skill is gained at level 1; a connection skill adds one level to any skill except Jack-of-all-Trades, and cannot take a skill above level 3.*
 
-**Allies and contacts:** Oda Renke, ship broker on Pankow Highport (Ally); Teodor Varga, who rode home on her captain's ship in 1102 (Contact); a Pankow cargo agent (Contact); a Kline subsector customs officer (Contact).
+**Allies and contacts:** Oda Renke, ship broker on Pankow Highport (Ally); Teodor "Slipknot" Varga, who rode home on her captain's ship in 1102 (Contact); a Pankow cargo agent (Contact); a Kline subsector customs officer (Contact).
 
 **Ship and finances:**
 
-- **The *Marginalia*,** a Type A Free Trader (CR22:194), 25% of the mortgage paid off as a mustering-out benefit, with one Ship Share (MCr1) put toward the rest (CR22:47). Quirks (CR22:188): Damaged Sensors (DM−1 to Electronics (sensors) checks) and Double maintenance costs. The sensor damage is masked, not repaired: Halvard's replacement boards remove the DM−1 while they stay fitted (Appendix C, §C.1).
+- **The *Marginalia*,** a Type A Free Trader (CR22:194), 25% of the mortgage paid off as a mustering-out benefit, with one Ship Share (MCr1) put toward the rest (CR22:47). Quirks (CR22:188): Damaged Sensors (DM−1 to Electronics (sensors) checks) and Double maintenance costs. The sensor damage is masked, not repaired: Yusra "Torque" Halvard's replacement boards remove the DM−1 while they stay fitted (Appendix C, §C.1).
 - **Cash:** Cr35,000 from mustering out, less what she spent on her gear.
 - **Pension:** Cr10,000 a year for five terms served (CR22:48), collectable at any Class A or B starport.
 
@@ -136,11 +136,11 @@ Also carries: the ship's papers, a mobile comm, a breather mask, and the signed 
 
 **Born IY 1082, Veneet** (Kline subsector, Magyar 2519, UWP C742865-8: routine starport, medium world, thin tainted atmosphere, 20% water, hundreds of millions of people, captive government, law level 5, TL8). Raised under a government that answers to someone off-world, on a crowded world where a filter mask is part of getting dressed.
 
-**Sixteen years carrying other people's secrets.** He joined the Scout Service's courier branch at eighteen for the one thing Veneet could not give him, which was distance. His first run nearly ended him: a failed jump on the fringes left his courier crippled, and he hitch-hiked home across the frontier on five different ships. The last was a free trader out of Pankow, where a sharp young cargo hand named Marguerite Okafor-Lindh talked her captain into taking him, and where the captain let him fly the last two legs. He came home in 1102 with a debt of favour to every crew that carried him, and two people who would rather he had not made it.
+**Sixteen years carrying other people's secrets.** He joined the Scout Service's courier branch at eighteen for the one thing Veneet could not give him, which was distance. His first run nearly ended him: a failed jump on the fringes left his courier crippled, and he hitch-hiked home across the frontier on five different ships. The last was a free trader out of Pankow, where a sharp young cargo hand named Marguerite "Margin" Okafor-Lindh talked her captain into taking him, and where the captain let him fly the last two legs. He came home in 1102 with a debt of favour to every crew that carried him, and two people who would rather he had not made it.
 
 **He made Scout at twenty-six** and kept his head down after that: courier runs, jump plots, the occasional citation. A relationship ended badly along the way and left someone on Veneet who still will not say his name kindly. An accident during a cargo transfer in his last term took some strength out of his arms, and the years took a little more.
 
-He left at thirty-four, tired of not knowing what he carried. He now carries whatever Marguerite tells him to, which he finds restful.
+He left at thirty-four, tired of not knowing what he carried. He now carries whatever Marguerite "Margin" Okafor-Lindh tells him to, which he finds restful.
 
 **Timeline:**
 
@@ -185,12 +185,12 @@ Skill limits (CR22:18): no skill above 4, and 9 total levels against a limit of 
 | Source | Skill | Linked with | Status |
 |---|---|---|---|
 | Skills package (CR22:50) | — | — | Not yet picked |
-| Connection 1 (CR22:19) | Pilot (spacecraft) 1 to 2 | Okafor-Lindh | Applied, included above: his term 1 mishap, her term 2 event |
+| Connection 1 (CR22:19) | Pilot (spacecraft) 1 to 2 | Marguerite "Margin" Okafor-Lindh | Applied, included above: his term 1 mishap, her term 2 event |
 | Connection 2 (CR22:19) | — | — | Not yet linked |
 
 *Note: this skill list does not include the skills package pick (CR22:50), or any Connections Rule bonus (CR22:19) still marked not yet linked above, which grants up to 2 additional free skills if this character was linked to another Traveller's Event during group chargen. A package skill is gained at level 1; a connection skill adds one level to any skill except Jack-of-all-Trades, and cannot take a skill above level 3.*
 
-**Allies, contacts, rivals and enemies:** five Contacts, one aboard each ship that carried him home in his first term, one of them Marguerite Okafor-Lindh; one Rival, a former partner on Veneet; two Enemies from the same journey, who wanted what he was carrying.
+**Allies, contacts, rivals and enemies:** five Contacts, one aboard each ship that carried him home in his first term, one of them Marguerite "Margin" Okafor-Lindh; one Rival, a former partner on Veneet; two Enemies from the same journey, who wanted what he was carrying.
 
 **Finances:** Cr70,000 from mustering out. Scouts receive no pension (CR22:48).
 
@@ -227,7 +227,7 @@ Also carries: a breather mask, a paper star chart of the Voyager and Kline subse
 
 **She made 3rd Officer at thirty** and stopped there. The line liked her where she was. Her one real lapse came in her last term, when a crewmate asked her to carry a crate of reconditioned processor boards off a hauler and past customs, and she said yes and talked her way through. She kept a box of the boards for herself. Two of them are in the *Marginalia*'s sensor rack now.
 
-She left at thirty-eight with a Ship Share, which she put into Marguerite's ship, and a preference for keeping one small ship running well.
+She left at thirty-eight with a Ship Share, which she put into Marguerite "Margin" Okafor-Lindh's ship, and a preference for keeping one small ship running well.
 
 **Timeline:**
 
@@ -397,7 +397,7 @@ Skill limits (CR22:18): no skill above 4, and 8 total levels against a limit of 
 
 Swapping the wafers takes physical media and a quiet moment; it cannot be done in the heat of the moment (CR22:107).
 
-**The briefcase.** Corr carries everything that matters in one battered briefcase:
+**The briefcase.** Lukas "Prof" Corr carries everything that matters in one battered briefcase:
 
 - **His field notebooks**, paper, never digitised. Sixteen years of finds in his own hand, many of them the discoveries a colleague published first.
 - **Three cheap portable computers** (TL9, Computer/1, 1kg, Cr100 each, CR22:112), each holding one old project he refuses to merge with the others. He will not part with any of them.
@@ -430,7 +430,7 @@ Also carries: a TL12 portable computer running Intrusion/1 and Security/1 (CR22:
 
 **Twelve years as a Star Marine.** She enlisted at eighteen and spent her first term on the front line of a planetary assault, learning to keep her head down and her rifle up. In her second term she held a breach alone long enough for her squad to fall back, and was promoted on the spot. Her third was quieter: security on an orbital station, a great deal of vacc suit time, and a promotion board that passed her over.
 
-**She left the Imperial Marines at thirty** with a clean record and no plan, and drifted for four years through the ports of Voyager subsector, picking up what work she could find. Marguerite hired her to stand next to cargo and look expensive.
+**She left the Imperial Marines at thirty** with a clean record and no plan, and drifted for four years through the ports of Voyager subsector, picking up what work she could find. Marguerite "Margin" Okafor-Lindh hired her to stand next to cargo and look expensive.
 
 **Timeline:**
 
@@ -523,7 +523,7 @@ Also carries: a breather mask she actually maintains, a mobile comm, and binocul
 
 **Born IY 1082, Pankow** (Kline subsector, Magyar 2518, UWP A561412-C: excellent starport, small world, standard atmosphere, 10% water, tens of thousands of people, company government, law level 2, TL12). A company child who wanted to be the company doctor, and very nearly was.
 
-**Sixteen years in medicine, with one eye on the ground.** Anan trained as a physician and spent their first term on a secret project for a patron they were never allowed to name, which taught them a great deal of medicine and a habit of reading survey reports in their spare time. By their second term they were the clinic's unofficial planetologist as well as its doctor.
+**Sixteen years in medicine, with one eye on the ground.** Anan "Strata" Petrosyan-Wu trained as a physician and spent their first term on a secret project for a patron they were never allowed to name, which taught them a great deal of medicine and a habit of reading survey reports in their spare time. By their second term they were the clinic's unofficial planetologist as well as its doctor.
 
 **In 1109 they applied for a field post with *Ostrander Lithic* on Schaut** and were turned down without explanation. They still have the rejection letter. The same term brought a prize for their survey work and a promotion board that passed them over. The next term made up for it, and they left at thirty-four as a senior physician with a planetology habit nobody at the clinic could explain.
 

@@ -123,7 +123,7 @@ Tick items off as they are done.
 - [ ] Full design and deck plan for the *Annotated*
 - [ ] Deck plan reference for the *Marginalia*
 - [ ] Crawler and quarry rigs from VH26
-- [ ] Survey instruments for Petrosyan-Wu from FC
+- [ ] Survey instruments for Anan "Strata" Petrosyan-Wu from FC
 - [ ] Gear upgrades from CSC23
 - [ ] Sample dialogue for Baltic in each act
 - [ ] More Lattice lines for the referee to read

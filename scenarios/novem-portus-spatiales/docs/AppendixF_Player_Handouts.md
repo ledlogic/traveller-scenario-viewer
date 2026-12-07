@@ -15,11 +15,11 @@ Print each handout on its own page. The referee line above each one says when to
 
 **Your ship.** The *Marginalia* is a Type A free trader: 200 tons, Jump-1, nineteen years old and mortgaged. Her 81-ton hold is nearly empty at the moment, which is why the next job matters.
 
-**Your sideline.** Lukas Corr appraises legacy software: old programs whose owners want to know whether they are genuine. The rest of you get him to the job and back again. You have done this four times. It has never been dangerous.
+**Your sideline.** Lukas "Prof" Corr appraises legacy software: old programs whose owners want to know whether they are genuine. The rest of you get him to the job and back again. You have done this four times. It has never been dangerous.
 
-**Torvald Builds.** Corr has appraised a dozen of these over the years: forks of an old survey-era program, all of them junk. There are thousands in circulation, and every one opens with the same kind of 1090s splash screen.
+**Torvald Builds.** Lukas "Prof" Corr has appraised a dozen of these over the years: forks of an old survey-era program, all of them junk. There are thousands in circulation, and every one opens with the same kind of 1090s splash screen.
 
-**Dr. Anselm Baltic.** A celebrated scholar of legacy computing, and genuinely eminent. Corr owns two of his books. He has asked to meet you at the *Lithic Club* on Pankow Highport.
+**Dr. Anselm Baltic.** A celebrated scholar of legacy computing, and genuinely eminent. Lukas "Prof" Corr owns two of his books. He has asked to meet you at the *Lithic Club* on Pankow Highport.
 
 **Pankow.** An Imperial company world in Kline subsector. Everyone on it works for *Ostrander Lithic*, which also owns the highport, the yards and most of the traffic in the system.
 
@@ -41,7 +41,7 @@ Print each handout on its own page. The referee line above each one says when to
 
 **Between** Dr. Anselm Baltic, Fellow of the Collegium of Legacy Systems, Pankow (the Patron),
 
-**and** Captain Marguerite Okafor-Lindh, master and owner of the free trader *Marginalia*, for herself and her crew (the Contractor).
+**and** Captain Marguerite "Margin" Okafor-Lindh, master and owner of the free trader *Marginalia*, for herself and her crew (the Contractor).
 
 **1. The Commission.** The Contractor shall carry the Patron's copy of the original fork of the program known as the Torvald Builds, sealed in the armoured core supplied, to the two other holders of copies of that program now resident in the Pankow system, and shall compare each copy with the Patron's, Port by Port and line by line.
 
