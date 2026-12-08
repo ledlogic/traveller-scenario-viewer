@@ -333,6 +333,7 @@ def render_shell(opts = {})
         </div>
         <div class="topbar-right">
           #{opts[:reader_href] ? "<a class=\"topbar-refs\" href=\"#{opts[:reader_href]}\" title=\"Plain reading mode, no sidebar\">Reader</a>" : ''}
+          #{opts[:characters_href] ? "<a class=\"topbar-refs\" href=\"#{opts[:characters_href]}\" title=\"One character at a time, ready to print\">Characters</a>" : ''}
           <a class="topbar-refs" href="/references" title="Rulebook PDF reference library">References</a>
           <button id="refresh-btn" title="Auto-refresh: click to cycle Off, 15 sec, 1 min, 5 min">⟳ Off</button>
           <button id="print-btn">⎙ Print</button>
@@ -579,6 +580,170 @@ get '/s/:slug/search' do
   )
 end
 
+# ── Characters mode: one character per page, ready to print ────────
+# Splits a characters chapter (or an NPC chapter) at its numbered "## 2.2 —"
+# style headings and shows one section at a time, with a dropdown to pick
+# which. Neural.AI image prompts and the "Last updated" footer are left out.
+# Must be registered before the generic '/s/:slug/:filename' route below.
+SECTION_NUMBERED_RE = /\A##\s+\d+\.\d+\b/.freeze
+SECTION_ANY_RE      = /\A##\s+/.freeze
+SECTION_DROP_RE     = [
+  /\A\s*\*\*Neural\.AI image prompt:\*\*/i,   # image generation prompts
+  /\A\s*\*Last updated:.*\*\s*\z/i,            # doc footer
+].freeze
+
+def character_sections(raw)
+  lines = raw.lines.reject { |l| SECTION_DROP_RE.any? { |re| l.match?(re) } }
+  split_re = lines.any? { |l| l.match?(SECTION_NUMBERED_RE) } ? SECTION_NUMBERED_RE : SECTION_ANY_RE
+
+  sections = []
+  lines.each do |l|
+    if l.match?(split_re)
+      sections << { heading: l.sub(/\A##\s+/, '').strip, lines: [l] }
+    elsif sections.any?
+      sections.last[:lines] << l
+    end
+  end
+
+  sections.each do |sec|
+    body = sec[:lines].join.rstrip.sub(/(\s*\n-{3,}\s*)+\z/, '') # drop the trailing rule
+    sec[:markdown] = "#{body}\n"
+    sec[:label] = sec[:heading]
+                  .sub(/\A[\d.]+\s*[—–-]\s*/, '')               # "2.2 — "
+                  .sub(/\A(?:CHARACTER|NPC)\s+\d+\s*[—–-]\s*/i, '') # "CHARACTER 1 — "
+  end
+  sections
+end
+
+# The characters chapter for the topbar link: the current doc if it is a
+# characters or NPC chapter, otherwise the scenario's characters chapter.
+def characters_href(s, current_file = nil)
+  docs = s['docs'] || []
+  file = if current_file && current_file =~ /character|npc/i
+           current_file
+         else
+           docs.map { |d| d['file'] }.find { |f| f =~ /character/i }
+         end
+  file ? "/s/#{s['slug']}/characters?doc=#{ERB::Util.url_encode(file)}" : nil
+end
+
+get '/s/:slug/characters' do
+  scenarios = load_scenarios
+  s = scenarios[params[:slug]]
+  halt 404, 'Scenario not found' unless s
+
+  docs = s['docs'] || []
+  doc  = if params[:doc]
+           docs.find { |d| d['file'] == params[:doc] } # only files listed in meta.json
+         else
+           docs.find { |d| d['file'] =~ /character/i }
+         end
+  halt 404, 'No characters chapter in this scenario' unless doc
+
+  filepath = File.join(s['docs_dir'], doc['file'])
+  halt 404, 'Document not found' unless File.exist?(filepath)
+
+  sections = character_sections(File.read(filepath, encoding: 'utf-8'))
+  halt 404, 'No sections found in this chapter' if sections.empty?
+
+  show_all = params[:c] == 'all'
+  idx = params[:c].to_s.match?(/\A\d+\z/) ? params[:c].to_i.clamp(0, sections.size - 1) : 0
+  esc  = ->(t) { Rack::Utils.escape_html(t.to_s) }
+  base = "/s/#{s['slug']}/"
+  link = ->(c) { "#{base}characters?doc=#{ERB::Util.url_encode(doc['file'])}&c=#{c}" }
+  md   = ->(m) { colorize_names(Kramdown::Document.new(m, input: 'GFM').to_html) }
+
+  shown = show_all ? sections : [sections[idx]]
+  body_html = shown.map { |sec| "<section class=\"sheet\">#{md.(sec[:markdown])}</section>" }.join("\n")
+
+  options = sections.each_with_index.map do |sec, i|
+    sel = !show_all && i == idx ? ' selected' : ''
+    "<option value=\"#{link.(i)}\"#{sel}>#{esc.(sec[:label])}</option>"
+  end
+  options << "<option value=\"#{link.('all')}\"#{show_all ? ' selected' : ''}>All, one per page</option>"
+
+  prev_link = !show_all && idx > 0                 ? "<a href=\"#{link.(idx - 1)}\">&larr; #{esc.(sections[idx - 1][:label])}</a>" : '<span></span>'
+  next_link = !show_all && idx < sections.size - 1 ? "<a href=\"#{link.(idx + 1)}\">#{esc.(sections[idx + 1][:label])} &rarr;</a>" : '<span></span>'
+  title = show_all ? doc['label'] : sections[idx][:label]
+
+  content_type 'text/html'
+  <<~HTML
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>#{esc.(title)} - #{esc.(s['title'])}</title>
+    <base href="#{base}">
+    <style>
+      :root { color-scheme: light dark; }
+      body { margin: 0; background: #fbfaf7; color: #1d1d1b; font: 17px/1.6 'Optima', "Times New Roman", serif; }
+      main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1.25rem 4rem; }
+      nav.cs-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; font: 15px/1.4 'Optima', system-ui, sans-serif; margin: 1rem 0; }
+      nav.cs-bar a { color: #7a5a1e; text-decoration: none; }
+      nav.cs-bar a:hover { text-decoration: underline; }
+      nav.cs-bar select, nav.cs-bar button { font: inherit; padding: .3rem .5rem; border: 1px solid #c9c4b8; border-radius: 4px; background: transparent; color: inherit; }
+      nav.cs-bar button { cursor: pointer; }
+      .cs-pick { display: flex; gap: .5rem; align-items: center; }
+      h1, h2, h3, h4 { font-family: 'Optima', system-ui, sans-serif; line-height: 1.25; margin-top: 1.6rem; }
+      .sheet > h2:first-child { margin-top: .5rem; }
+      img { max-width: 40%; height: auto; border-radius: 4px; }
+      table { border-collapse: collapse; width: 100%; font: 14px/1.4 'Optima', system-ui, sans-serif; display: block; overflow-x: auto; margin: .8rem 0; }
+      th, td { border: 1px solid #c9c4b8; padding: .3rem .55rem; text-align: left; vertical-align: top; }
+      blockquote { margin: 1rem 0; padding: .6rem 1rem; border-left: 4px solid #c8a96e; background: #f1ede2; }
+      hr { border: 0; border-top: 1px solid #d8d3c6; margin: 1.5rem 0; }
+      .name-blue { color: #2f6fd6; }
+      .name-red  { color: #c0392b; }
+      @media (prefers-color-scheme: dark) {
+        body { background: #16171a; color: #e4e2dc; }
+        nav.cs-bar a { color: #d9b86a; }
+        nav.cs-bar select, nav.cs-bar button, th, td { border-color: #3a3c42; }
+        nav.cs-bar select option { background: #16171a; }
+        blockquote { background: #1f2024; }
+        hr { border-top-color: #34363c; }
+        .name-blue { color: #6fa3ff; }
+        .name-red  { color: #ff7b6b; }
+      }
+      @media print {
+        :root { color-scheme: light; }
+        body { background: #fff; color: #000; font-size: 10.5pt; }
+        main { max-width: none; padding: 0; }
+        nav.cs-bar { display: none; }
+        table { display: table; font-size: 9pt; }
+        tr { break-inside: avoid; }
+        img { max-width: 32%; }
+        blockquote { background: none; }
+        .sheet + .sheet { break-before: page; }
+        @page { size: letter; margin: 14mm 16mm; }
+      }
+    </style>
+    </head>
+    <body>
+    <main>
+      <nav class="cs-bar">
+        <a href="#{base}#{doc['file']}">&larr; Back to viewer</a>
+        <span class="cs-pick">
+          <select aria-label="Choose a character" onchange="location.href=this.value">#{options.join}</select>
+          <button type="button" onclick="window.print()">&#9113; Print</button>
+        </span>
+      </nav>
+      <article>
+        #{body_html}
+      </article>
+      <nav class="cs-bar">#{prev_link}#{next_link}</nav>
+    </main>
+    <script>
+      document.addEventListener('keydown', function (e) {
+        if (e.target.tagName === 'SELECT') return;
+        if (e.key === '[' && #{!show_all && idx > 0}) location.href = #{link.(idx - 1).to_json};
+        if (e.key === ']' && #{!show_all && idx < sections.size - 1}) location.href = #{link.([idx + 1, sections.size - 1].min).to_json};
+      });
+    </script>
+    </body>
+    </html>
+  HTML
+end
+
 get '/s/:slug/img/:filename' do
   scenarios = load_scenarios
   s = scenarios[params[:slug]]
@@ -641,6 +806,7 @@ get '/s/:slug/:filename' do
     next_href:         next_href,
     print_title:       label,
     reader_href:       "/s/#{s['slug']}/#{filename}/reader",
+    characters_href:   characters_href(s, filename),
   )
 end
 
