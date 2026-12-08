@@ -3,10 +3,6 @@
 
 ---
 
-> Characteristics are **STR / DEX / END / INT / EDU / SOC**. Skill lists follow the parent-skill convention used in Chapter 2.
-
----
-
 ## 3.1 — DR. ANSELM BALTIC
 **Patron, rival, ruin · Scholar · Age 58**
 
@@ -17,28 +13,35 @@
 
 *"There is nothing so reliable as a crew whose loyalty has been properly invoiced."*
 
-**Characteristics:** STR 5 (–1) · DEX 6 (+0) · END 6 (+0) · INT 12 (+2) · EDU 13 (+2) · SOC 10 (+1)
+**Characteristics (566CDA):**
+
+| | STR | DEX | END | INT | EDU | SOC |
+|--|-----|-----|-----|-----|-----|-----|
+| Score | 5 | 6 | 6 | 12 | 13 | 10 |
+| DM | -1 | +0 | +0 | +2 | +2 | +1 |
 
 **Skills:**
 
-- Admin 2
-- Advocate 1
-- Art 0
-- Art (write) 2
-- Carouse 2
-- Deception 3
-- Diplomat 2
-- Electronics 0
-- Electronics (computers) 4
-- Gun Combat 0
-- Investigate 2
-- Language 0
-- Language (Vilani) 2
-- Persuade 3
-- Science 0
-- Science (cybernetics) 3
-- Science (history) 2
-- Streetwise 1
+| Skill | Lvl |
+|-------|-----|
+| Admin | 2 |
+| Advocate | 1 |
+| Art | 0 |
+| Art (write) | 2 |
+| Carouse | 2 |
+| Deception | 3 |
+| Diplomat | 2 |
+| Electronics | 0 |
+| Electronics (computers) | 4 |
+| Gun Combat | 0 |
+| Investigate | 2 |
+| Language | 0 |
+| Language (Vilani) | 2 |
+| Persuade | 3 |
+| Science | 0 |
+| Science (cybernetics) | 3 |
+| Science (history) | 2 |
+| Streetwise | 1 |
 
 **Equipment:** Unarmed. Good clothes, a breather mask in a monogrammed case, a comm implant (Schaut-grade), a TL12 portable computer.
 
@@ -64,29 +67,44 @@
 
 *"Mr. Baltic sends his regards. That's all I'm paid to send."*
 
-**Characteristics:** STR 9 (+1) · DEX 10 (+1) · END 9 (+1) · INT 8 (+0) · EDU 7 (+0) · SOC 5 (–1)
+**Characteristics (9A9875):**
+
+| | STR | DEX | END | INT | EDU | SOC |
+|--|-----|-----|-----|-----|-----|-----|
+| Score | 9 | 10 | 9 | 8 | 7 | 5 |
+| DM | +1 | +1 | +1 | +0 | +0 | -1 |
 
 **Skills:**
 
-- Athletics 0
-- Athletics (dexterity) 1
-- Deception 1
-- Drive 0
-- Drive (wheel) 1
-- Electronics 0
-- Electronics (computers) 1
-- Gun Combat 0
-- Gun Combat (energy) 2
-- Gun Combat (slug) 2
-- Melee 0
-- Melee (unarmed) 2
-- Pilot 0
-- Pilot (spacecraft) 1
-- Recon 2
-- Stealth 2
-- Streetwise 2
+| Skill | Lvl |
+|-------|-----|
+| Athletics | 0 |
+| Athletics (dexterity) | 1 |
+| Deception | 1 |
+| Drive | 0 |
+| Drive (wheel) | 1 |
+| Electronics | 0 |
+| Electronics (computers) | 1 |
+| Gun Combat | 0 |
+| Gun Combat (energy) | 2 |
+| Gun Combat (slug) | 2 |
+| Melee | 0 |
+| Melee (unarmed) | 2 |
+| Pilot | 0 |
+| Pilot (spacecraft) | 1 |
+| Recon | 2 |
+| Stealth | 2 |
+| Streetwise | 2 |
 
-**Equipment:** Cloth armour (Protection +5), autopistol (3D–3), TL10 stunner (2D+3, Stun), breather mask (CR22:100, CR22:126, CR22:129).
+**Equipment:**
+
+| Item | TL | Range | Damage | Magazine | Notes |
+|---|---|---|---|---|---|
+| Cloth armour, under a grey travelling coat | 7 | — | — | — | **Protection +5**, 7kg, Cr250 (CR22:100) |
+| Autopistol | 5 | 10m | 3D–3 | 15 (Cr10/mag) | 1kg, Cr200 (CR22:126) |
+| Stunner | 10 | 5m | 2D+3 | 100 (Cr200) | Stun, Zero-G, Cr750 (CR22:129) |
+
+Also carries: a breather mask.
 
 **Playing notes:**
 
@@ -109,20 +127,27 @@
 
 *"I like it out on the Glass. I can't tell you why. It's like being listened to."*
 
-**Characteristics:** STR 6 (+0) · DEX 8 (+0) · END 7 (+0) · INT 9 (+1) · EDU 8 (+0) · SOC 5 (–1)
+**Characteristics (687985):**
+
+| | STR | DEX | END | INT | EDU | SOC |
+|--|-----|-----|-----|-----|-----|-----|
+| Score | 6 | 8 | 7 | 9 | 8 | 5 |
+| DM | +0 | +0 | +0 | +1 | +0 | -1 |
 
 **Skills:**
 
-- Drive 0
-- Drive (track) 1
-- Electronics 0
-- Electronics (comms) 2
-- Electronics (sensors) 1
-- Mechanic 1
-- Profession 0
-- Profession (belter) 1
-- Survival 1
-- Vacc Suit 0
+| Skill | Lvl |
+|-------|-----|
+| Drive | 0 |
+| Drive (track) | 1 |
+| Electronics | 0 |
+| Electronics (comms) | 2 |
+| Electronics (sensors) | 1 |
+| Mechanic | 1 |
+| Profession | 0 |
+| Profession (belter) | 1 |
+| Survival | 1 |
+| Vacc Suit | 0 |
 
 **Equipment:** Company coveralls with a battered shoulder bag holding an Electronics (comms) toolkit (TL7, 2kg, Cr2,000; required for repairs and installing new equipment, CR22:120). An EM probe clipped to the strap (TL10, 1kg, Cr1,000, CR22:116), for tracing faults in the shuttle's comms and sensors; around the *Cutwater* it never stops reading. A cheap portable computer as a diagnostic slate (TL9, Computer/1, 1kg, Cr100, CR22:112). A comm implant fitted on Pankow (Schaut-grade).
 
@@ -147,17 +172,24 @@
 
 *"She didn't write it, you understand. She took dictation. Tea?"*
 
-**Characteristics:** STR 5 (–1) · DEX 6 (+0) · END 6 (+0) · INT 9 (+1) · EDU 10 (+1) · SOC 5 (–1)
+**Characteristics (5669A5):**
+
+| | STR | DEX | END | INT | EDU | SOC |
+|--|-----|-----|-----|-----|-----|-----|
+| Score | 5 | 6 | 6 | 9 | 10 | 5 |
+| DM | -1 | +0 | +0 | +1 | +1 | -1 |
 
 **Skills:**
 
-- Electronics 0
-- Electronics (computers) 2
-- Mechanic 2
-- Science 0
-- Science (cybernetics) 1
-- Steward 0
-- Survival 1
+| Skill | Lvl |
+|-------|-----|
+| Electronics | 0 |
+| Electronics (computers) | 2 |
+| Mechanic | 2 |
+| Science | 0 |
+| Science (cybernetics) | 1 |
+| Steward | 0 |
+| Survival | 1 |
 
 **Equipment:** An Electronics (computers) toolkit for the machine room (TL7, 2kg, Cr2,000) and a Mechanical toolkit for everything else on the station (TL5, 12kg, Cr1,000; both CR22:120); a rescue bubble kept by the airlock in case Kell's vacuum gets in (TL9, 2kg, Cr600, CR22:118); and the station's ring of old physical keys, which still open doors the computer has forgotten. He also wears a patched cardigan and keeps a kettle on the machine-room bench.
 
@@ -180,19 +212,26 @@
 
 *"Baltic has never made anything in his life. He annotates other people's."*
 
-**Characteristics:** STR 3 (–1) · DEX 4 (–1) · END 5 (–1) · INT 11 (+1) · EDU 13 (+2) · SOC 11 (+1)
+**Characteristics (345BDB):**
+
+| | STR | DEX | END | INT | EDU | SOC |
+|--|-----|-----|-----|-----|-----|-----|
+| Score | 3 | 4 | 5 | 11 | 13 | 11 |
+| DM | -1 | -1 | -1 | +1 | +2 | +1 |
 
 **Skills:**
 
-- Admin 2
-- Advocate 2
-- Electronics 0
-- Electronics (computers) 3
-- Leadership 1
-- Persuade 1
-- Science 0
-- Science (cybernetics) 2
-- Science (history) 3
+| Skill | Lvl |
+|-------|-----|
+| Admin | 2 |
+| Advocate | 2 |
+| Electronics | 0 |
+| Electronics (computers) | 3 |
+| Leadership | 1 |
+| Persuade | 1 |
+| Science | 0 |
+| Science (cybernetics) | 2 |
+| Science (history) | 3 |
 
 **Equipment:** A powered chair, an identichip that opens her vault and keys its access log, protected by Security/3 (TL12, Cr20,000; Formidable (14+) to bypass, CR22:111), thirty years of notes.
 
@@ -220,17 +259,24 @@
 
 *"Andros did not open that airlock. Men like Andros do not open airlocks. Someone opened it for him."*
 
-**Characteristics:** STR 6 (+0) · DEX 7 (+0) · END 6 (+0) · INT 8 (+0) · EDU 8 (+0) · SOC 11 (+1)
+**Characteristics (67688B):**
+
+| | STR | DEX | END | INT | EDU | SOC |
+|--|-----|-----|-----|-----|-----|-----|
+| Score | 6 | 7 | 6 | 8 | 8 | 11 |
+| DM | +0 | +0 | +0 | +0 | +0 | +1 |
 
 **Skills:**
 
-- Art 0
-- Art (performer) 1
-- Carouse 2
-- Deception 2
-- Diplomat 1
-- Leadership 1
-- Persuade 2
+| Skill | Lvl |
+|-------|-----|
+| Art | 0 |
+| Art (performer) | 1 |
+| Carouse | 2 |
+| Deception | 2 |
+| Diplomat | 1 |
+| Leadership | 1 |
+| Persuade | 2 |
 
 **Equipment:** Robes over evening clothes, a great deal of money, a hired hand or two.
 
@@ -255,20 +301,33 @@
 
 *"Nobody here writes down what the Glass does. That isn't policy. That's an instruction."*
 
-**Characteristics:** STR 6 (+0) · DEX 6 (+0) · END 7 (+0) · INT 8 (+0) · EDU 9 (+1) · SOC 7 (+0)
+**Characteristics (667897):**
+
+| | STR | DEX | END | INT | EDU | SOC |
+|--|-----|-----|-----|-----|-----|-----|
+| Score | 6 | 6 | 7 | 8 | 9 | 7 |
+| DM | +0 | +0 | +0 | +0 | +1 | +0 |
 
 **Skills:**
 
-- Admin 3
-- Advocate 1
-- Broker 1
-- Explosives 0
-- Leadership 1
-- Persuade 1
-- Profession 0
-- Profession (belter) 2
+| Skill | Lvl |
+|-------|-----|
+| Admin | 3 |
+| Advocate | 1 |
+| Broker | 1 |
+| Explosives | 0 |
+| Leadership | 1 |
+| Persuade | 1 |
+| Profession | 0 |
+| Profession (belter) | 2 |
 
-**Equipment:** Breather mask, sidearm he has never fired (autopistol, 3D–3), the key to the charge cage.
+**Equipment:**
+
+| Item | TL | Range | Damage | Magazine | Notes |
+|---|---|---|---|---|---|
+| Autopistol, never fired | 5 | 10m | 3D–3 | 15 (Cr10/mag) | 1kg, Cr200 (CR22:126) |
+
+Also carries: a breather mask and the key to the charge cage.
 
 **Playing notes:**
 
@@ -284,21 +343,30 @@
 
 **Kesh's house retainers (2), Vesk's port security (4), Recension ushers (4)**
 
-**Characteristics:** STR 7 (+0) · DEX 7 (+0) · END 7 (+0) · INT 7 (+0) · EDU 7 (+0) · SOC 6 (+0)
+**Characteristics (777776):**
+
+| | STR | DEX | END | INT | EDU | SOC |
+|--|-----|-----|-----|-----|-----|-----|
+| Score | 7 | 7 | 7 | 7 | 7 | 6 |
+| DM | +0 | +0 | +0 | +0 | +0 | +0 |
 
 **Skills:**
 
-- Gun Combat 0
-- Gun Combat (slug) 1
-- Melee 0
-- Melee (unarmed) 1
-- Recon 0
+| Skill | Lvl |
+|-------|-----|
+| Gun Combat | 0 |
+| Gun Combat (slug) | 1 |
+| Melee | 0 |
+| Melee (unarmed) | 1 |
+| Recon | 0 |
 
-| Group | Armour | Weapon |
-|---|---|---|
-| House retainers | Cloth (+5) | Autopistol, 3D–3 |
-| Port security | Mesh (+2) | Stunner, 2D, Stun |
-| Recension ushers | None | Unarmed, 1D; skills at 0 |
+**Equipment:**
+
+| Group | Armour | Weapon | TL | Range | Damage | Magazine |
+|---|---|---|---|---|---|---|
+| House retainers | Cloth, **Protection +5** (TL7, CR22:100) | Autopistol | 5 | 10m | 3D–3 | 15 |
+| Port security | Mesh, **Protection +2** (TL6, CR22:100) | Stunner, Stun, Zero-G | 8 | 5m | 2D | 100 |
+| Recension ushers | None | Unarmed, skills at 0 | — | Melee | 1D | — |
 
 None of these people want to die for their employer. Any group that loses half its number, or its reason, stops.
 
@@ -332,4 +400,4 @@ None of these people want to die for their employer. Any group that loses half i
 
 ---
 
-*Last updated: 2026-11-21*
+*Last updated: 2026-12-08*
