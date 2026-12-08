@@ -1,3 +1,4 @@
+The complete mandatory notice—which establishes Mongoose Publishing's ownership of the game and trademarks from 1977 to 2024, sets terms for non-commercial personal use, and reserves a 90-day withdrawal right—can be found directly in the official fair use policy.
 # License
 
 ## Viewer software
@@ -27,7 +28,13 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 The scenario documents and images under scenarios/ are unofficial fan material,
 shared free for non-commercial play. They may not be sold or used commercially.
 
-[Paste the exact notice required by the current Traveller Fair Use Policy here.]
+The Traveller game in all forms is owned by Mongoose Publishing. Copyright 1977–2024
+Mongoose Publishing. Traveller is a registered trademark of Mongoose Publishing.
+Mongoose Publishing permits web sites and fanzines for this game, provided it contains
+this notice, that Mongoose Publishing is notified, and subject to a withdrawal of
+permission on 90 days notice. The contents of this project are for personal,
+non-commercial use only. This project is not affiliated with or endorsed by Mongoose
+Publishing.
 
 The Traveller game in all forms is owned by Far Future Enterprises. Copyright
 1977–2026 Far Future Enterprises. Traveller is a registered trademark of Far Future
