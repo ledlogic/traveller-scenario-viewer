@@ -404,7 +404,7 @@ Swapping the wafers takes physical media and a quiet moment; it cannot be done i
 - **A cigarette case** that has never held a cigarette. Data wafers (TL10, Cr5 each, CR22:112) are tucked into it in a careful order: his Expert/2 (Investigate) and his database live here whenever they are not in the jack. Behind the wafers, a strip of stims.
 - **A small painting by his cousin Joon**, bright and strange, made for him the year he left the academies. He has never explained what it is of.
 
-Also carries: a TL12 portable computer running Intrusion/1 and Security/1 (CR22:110–113), an Electronics (computers) toolkit (TL7, 2kg, Cr2,000, CR22:120), a breather mask, and **the sealed core holding the Baltic build**.
+Also carries: a TL12 portable computer running Intrusion/1 and Security/1 (CR22:110–113), an Electronics (computers) toolkit (TL7, 2kg, Cr2,000, CR22:120), a breather mask, and **the sealed core holding the Baltic build**, running, plugged into ship's power whenever he can and on its 72-hour backup cell when he cannot.
 
 **Personality:** Dry, mercenary on the surface and a romantic underneath. Quick to discover, slow to share, and slower still to see the big picture. The one most likely to keep reading when he should be running.
 

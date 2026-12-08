@@ -35,10 +35,11 @@ The *Marginalia* comes out of jump to find Schaut's radio sky full. The noise fr
 | Location | What is there |
 |---|---|
 | **Landing apron** | Both ships. The *Annotated* is sealed; Cade is not aboard. |
+| **The *Cutwater*** | In orbit overhead, her hold half-loaded with crystal block for the next run to Pankow. Her cargo shuttle sits at the Cut's loading ramp, hold open. Every block aboard both is a piece of the Lattice, and every one is listening. |
 | **Admin dome** | **Director Halloran Vesk** and four security staff. Vesk took Baltic's money two days ago and now regrets it. |
 | **Hab block** | Seventy-odd staff, confined to quarters "for the duration of a survey". Irena Sabel is not among them. |
 | **Fuel shed** | Unrefined fuel, pumps on manual. Twelve demolition charges for the quarry face, in a locked cage. |
-| **The tower** | The 1090 first-landing survey tower, forty metres of lattice mast over a three-room shelter. The image from the boot splash. |
+| **The tower** | The 1090 first-landing survey tower, forty metres of lattice mast over a three-room shelter. The tower from the Port IX splash screen (§4.2). |
 | **The Cut** | A terraced quarry a kilometre across, cut into the white flats. The crystal faces are etched with fine regular lines that no saw made. |
 
 **Vesk** wants this to stop without his name on it. He will tell the travellers that Baltic is in the tower, that he paid for "one night's exclusive access", and that the port's systems stopped obeying staff an hour ago. If things get worse, his plan is the charges (§6.6).

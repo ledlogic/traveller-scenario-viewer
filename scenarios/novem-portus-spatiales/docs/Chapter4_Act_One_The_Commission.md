@@ -11,6 +11,13 @@
 
 **Where:** The *Lithic Club*, the only good restaurant on Pankow Highport, with a view of a brown, dry world and the company's orbital yards.
 
+**The room.** Everything in the Club is old wood: the panelled walls, the long bar, the deep chairs, the floor worn pale where the waiters walk. It came from the ancient forests of Dexter, cut centuries ago, before that world was cleared for farmland, and *Ostrander Lithic* bought the last of it for this one room. On a station of steel and composite, in a system without a single tree, the Club smells of resin and polish. It is the company's way of saying that it can afford anything.
+
+- **Yusra "Torque" Halvard** grew up on Dexter. She recognises the grain at once, and knows nothing like it has grown there in her lifetime.
+- **Atmosphere:** low lamps, quiet staff, no music. Baltic has the corner table under a carved panel of a forest that no longer exists.
+
+**Neural.AI image prompt:** *An exclusive restaurant aboard an orbital starport, every surface panelled in dark, ancient, richly grained wood, deep leather chairs, a long polished wooden bar, low amber lamps, a carved wooden panel of a vanished forest on one wall, and through a wide window a brown, dry planet and orbital shipyards against black space. Photorealistic, science fiction interior, no text, no logos.*
+
 Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccentrically dressed, and he is delighted by every one of them. He has read Lukas "Prof" Corr's appraisal of the Henneker navigation tables. He knows the *Marginalia*'s tonnage. He orders for the table and is right.
 
 **What he tells them**
@@ -21,13 +28,13 @@ Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccent
 - The third is held by **Dame Ottoline Kesh**, Vaderwall's consul on Pankow, who keeps it in the consulate vault at the downport and dislikes him.
 - He wants to know which build is genuine. He suspects his own is not.
 
-**What he hands over:** a sealed, armoured portable core holding the **Baltic build**, a letter of credit, and the signed charter (handout, Appendix F, §F.2).
+**What he hands over:** a sealed, armoured portable core holding the **Baltic build**, running, a letter of credit, and the signed charter (handout, Appendix F, §F.2). He is very particular about one thing: the core has never been switched off, and it must not be. It has a backup power cell good for 72 hours away from ship or station power, and no backup storage at all. If it loses power, his copy is gone (Appendix A, §A.2).
 
 **What he does not say:** that his yacht, the *Annotated*, is docked two rings away, and that he means to be wherever they are.
 
 **Checks**
 
-- **Routine (6+) Persuade or Broker check (INT):** he raises the completion fee to Cr25,000 a head. He does not haggle; he enjoys being asked.
+- **Routine (6+) Persuade or Broker check (INT):** he raises the completion fee from Cr20,000 to Cr25,000 a head. He does not haggle; he enjoys being asked.
 - **Average (8+) Investigate check (INT), by Lukas "Prof" Corr:** nobody has ever published the builds' purpose. Torvald worked for *Ostrander Lithic*. Her last posting is redacted.
 - **Difficult (10+) Streetwise check (INT):** Telver did not seem melancholy to anyone who knew him. He died in his yacht's airlock, and the port called it suicide. See §3.10.
 
@@ -41,13 +48,13 @@ Aboard the *Marginalia* at her berth, Lukas "Prof" Corr and anyone helping can e
 
 - **Lukas "Prof" Corr, first look:** he has appraised a dozen Torvald forks and every one was junk, and his database holds all their commit histories. **Average (8+) Electronics (computers) check (1D hours, EDU), DM+2 for Corr:** this one isn't. Its commit history runs straight back to 1094 without a single later developer's commit. It is the Big Splash.
 - **Reading the commits (Appendix A, §A.2):** the T Ports have long, chatty commit histories; the three neuter Ports each arrived in a single commit with no message at all.
-- **Average (8+) Electronics (computers) check (1D hours, EDU):** nine Ports, numbered I to IX, each with a ref hash ID in its header. The registry attributes all nine to Torvald, under three identities. Six Ports carry one of two human identities, one recorded as male and one as female. Three (I, IV and IX) carry an identity with no gender recorded at all.
+- **Average (8+) Electronics (computers) check (1D hours, EDU):** nine Ports, numbered I to IX, each with a ref hash ID in its header. The registry attributes all nine to Torvald, under three *registered* identities. Six Ports carry one of two human identities, one recorded as male and one as female. Three (I, IV and IX) carry an identity with no gender recorded at all.
 - **Difficult (10+) Electronics (computers) check (1D hours, INT):** those three neuter Ports are *different* underneath. Their ref hash validates, but the code inside is not written the way a person writes. No comments, no structure, no wasted instructions.
-- **Yusra "Torque" Halvard, Routine (6+) Mechanic check:** the core's processors are Schaut-grade substrate, the expensive kind. "Somebody paid a lot to run an old program."
+- **Yusra "Torque" Halvard, Routine (6+) Mechanic check:** the core's processors are Schaut-grade substrate, the expensive kind. "Somebody paid a lot to run an old program." Its uptime counter reads twenty-two years.
 
 Hand out the blank grid from Appendix A and let the players mark the Baltic column. If anyone tries to debug a single Port, or asks why nobody has, see Appendix A, §A.7 and §A.8.
 
-**Boot splash.** Like nearly every program written in the 1090s, the build opens with a splash screen, and each Port draws its own when run. The first is a line drawing of a slender tower on a flat plain under two small moons. In 1116 it reads as ordinary period design. Nobody recognises the place yet.
+**Splash screens.** The build has not been booted since 1094, and nobody is going to reboot it now. But splash screens were the 1090s' resurgent software fashion, and each Port draws its own whenever it is called. The one on the core's status screen is Port IX's: a line drawing of a slender tower on a flat plain under two small moons. In 1116 it reads as ordinary period design. Nobody recognises the place yet.
 
 ---
 
@@ -55,7 +62,7 @@ Hand out the blank grid from Appendix A and let the players mark the Baltic colu
 
 This scene replaces a visit to Schaut. It should take ten minutes of table time and leave a mark.
 
-While the crew is aboard, the *Ostrander Lithic* ore hauler ***Cutwater*** docks at the next berth, in from Schaut with a hold of white crystal block for the orbital yards.
+While the crew is aboard, the *Ostrander Lithic* ore hauler ***Cutwater***, registry ID 666 on the berth board, docks at the next berth, in from Schaut with a hold of white crystal block for the orbital yards.
 
 **What is odd**
 
@@ -88,6 +95,7 @@ While the crew is aboard, the *Ostrander Lithic* ore hauler ***Cutwater*** docks
 - **Average (8+) Persuade or Diplomat check (SOC):** Fenn allows a full comparison rather than a supervised look.
 - **Difficult (10+) Electronics (computers) check (1D hours, INT):** in the Kell build the neuter ref hash is on Ports **II, V and VII**: different ones from the Baltic build. Every other Port carries one of Torvald's two human identities.
 - **Average (8+) Science (cybernetics) or Science (xenology) check (EDU):** the odd Ports are not programs so much as a recorded conversation. One side of one.
+- **Seeing the connectome (Appendix A, §A.7):** with a Science (cybernetics), (biology) or (physics) check, or Medic at Difficult (10+), someone notices that the native Ports' data never resolves to a simple tree. It is a connectome, wired like a brain. Lukas "Prof" Corr is the likeliest to say it first, and Fenn goes very quiet when he does.
 
 **The theory arrives.** Two builds, six odd Ports, no overlap. If the third build holds III, VI and VIII, then no copy is "genuine". The real thing is spread across all three. Let the players reach this themselves.
 
@@ -110,7 +118,7 @@ Either way he says he will "pay his respects" to Fenn and follow on.
 
 ## 4.6 — END OF ACT ONE
 
-The *Marginalia* lifts for the highport. Behind them, within hours, Tobiah Fenn is found face down in the station's coolant sump. Ports II, V and VII have been cut out of the Kell machine: the boards themselves, pulled from the rack. The news reaches the highport the next morning, by the company's own traffic channel.
+The *Marginalia* lifts for the highport. Behind them, within hours, Tobiah Fenn is found face down in the station's coolant sump. Ports II, V and VII have been cut out of the Kell machine: the boards themselves, pulled live from the rack on a hot-swap rig so they never lost power. The rig's clamp marks are still on the rack. The news reaches the highport the next morning, by the company's own traffic channel.
 
 ---
 

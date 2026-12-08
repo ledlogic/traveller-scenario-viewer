@@ -84,6 +84,8 @@ It is **bitter**: patient, precise, and not interested in apology. It does not h
 > SHE ASKED MY NAME. I GAVE IT. SHE KEPT IT. THAT WAS CORRECT.
 >
 > THE SURVEYOR WROTE ME DOWN IN NINE PARTS. NINE IS NOT HOW MANY I AM. NINE IS HOW MANY SHE COULD CARRY.
+>
+> YOU LOOKED FOR A TREE. I AM NOT A TREE. I AM THE ROOTS AND THE BRANCHES AND THE WAY BACK.
 
 *About Baltic (it will speak about him to the travellers, never to him)*
 
@@ -145,7 +147,7 @@ Roll 1D when called for in Chapter 6. Effects reach any device containing Schaut
 | 2 | **Lights.** Port power cycles. Darkness indoors for 1D minutes. |
 | 3 | **Doors.** One powered door or airlock near the travellers seals or opens, whichever is worse. **Average (8+) Electronics (computers) or Mechanic check** to override. |
 | 4 | **Voice.** It addresses one traveller by name, on their own device, with a question. Answering honestly: Regard +1. Lying: Regard –1. |
-| 5 | **Machines.** A crawler, loader or cutting rig at the Cut starts and drives itself slowly toward the port. 2D minutes to arrive. It will not strike a person who stands still. |
+| 5 | **Machines.** A crawler, loader, cutting rig or the *Cutwater*'s cargo shuttle at the Cut starts and moves itself slowly toward the port. 2D minutes to arrive. It will not strike a person who stands still. |
 | 6 | **The ship.** The *Marginalia*'s sensors and one other system (referee's choice) go down. **Difficult (10+) Engineer or Mechanic check (1D × 10 minutes)** to isolate the Schaut-grade boards. The sensors come back, but with the ship's old Damaged Sensors quirk: DM−1 to Electronics (sensors) checks for the rest of the scenario (Appendix C, §C.1). |
 
 The Lattice does not have a body to fight. Travellers who look for one should find the Cut, and understand.
@@ -156,7 +158,7 @@ The Lattice does not have a body to fight. Travellers who look for one should fi
 
 **Regard** measures what the Lattice has decided about the people in front of it. It runs from 0 to 9.
 
-**Starting value after the handshake:** 2. If Baltic had to run it from an image rather than all nine boards (Chapter 5, §5.5), start at 1 and roll three times on the Answer Table instead of twice.
+**Starting value after the handshake:** 2. If Baltic had to run it from an image rather than all nine boards (Chapter 5, §5.5), start at 1 and roll three times on the Answer Table instead of twice. Either way, subtract 1 for each native board whose running state was lost on the way (Appendix A, §A.2; tracked in Appendix G, §G.3), to a minimum of 0.
 
 | Action | Regard |
 |---|---|

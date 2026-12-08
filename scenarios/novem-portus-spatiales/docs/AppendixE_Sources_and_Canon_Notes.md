@@ -5,7 +5,10 @@
 
 ## E.1 — INSPIRATION
 
-- **Arturo Pérez-Reverte, *The Club Dumas* (1993)**, and its film adaptation *The Ninth Gate*. The structure is borrowed: three copies, the true set split between them, custodians dying behind the investigator, an unrelated society mistaken for the main plot, and a forged ninth piece. No text is reproduced.
+This scenario is an homage to Roman Polanski's *The Ninth Gate* (1999), and through it to the novel the film adapts.
+
+- **Roman Polanski, *The Ninth Gate* (1999).** The patron who hires the hunter and then turns rival, the girl who shadows him, the castle in the engraving, and the ritual that fails its celebrant all come from the film.
+- **Arturo Pérez-Reverte, *The Club Dumas* (1993)**, the novel the film adapts. The structure is borrowed: three copies, the true set split between them, custodians dying behind the investigator, an unrelated society mistaken for the main plot, and a forged ninth piece. No text is reproduced.
 - **Classic Traveller Adventure 13, *Signal GK*.** The silicon lifeform. See §E.3.
 
 | *The Club Dumas* / *The Ninth Gate* | This scenario |
@@ -88,15 +91,9 @@ Invented here: a chip organism on Schaut, its planetary scale, its quarrying, it
 ## E.5 — SCENARIO RULINGS
 
 - **Schaut's air.** Atmosphere 2 needs a respirator and a filter, which a breather mask combines (CR22:119, CR22:250). Without one, the taint deals 1D damage every few minutes (CR22:250); the referee sets the interval.
-- **Pregens** are designed, not rolled. Term counts and ages are consistent (age 18 plus four years per term) and skill totals are modest for the terms served.
+- **Pregens** are built term by term under the CR22 career rules: Marguerite "Margin" Okafor-Lindh with dice results chosen to reach her target numbers, the other five rolled with real dice. The skills package and Connections Rule bonuses are tracked on each sheet in Chapter 2.
 - **Comms.** Acts One and Two stay inside the Pankow system, where ordinary comms work, so Baltic can call and turn up within hours. Only the final leg crosses a parsec, and both ships spend the same week in jump.
 
 ---
 
-## E.6 — OPEN ITEMS
-
-The working checklist is kept in Chapter 1, §1.7.
-
----
-
-*Last updated: 2026-11-21*
+*Last updated: 2026-12-07*

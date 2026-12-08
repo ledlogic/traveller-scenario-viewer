@@ -124,16 +124,16 @@
 - Survival 1
 - Vacc Suit 0
 
-**Equipment:** Company coveralls, an Electronics (comms) toolkit (TL7, 2kg, Cr2,000; required for repairs and installing new equipment, CR22:120), a comm implant fitted on Pankow (Schaut-grade).
+**Equipment:** Company coveralls with a battered shoulder bag holding an Electronics (comms) toolkit (TL7, 2kg, Cr2,000; required for repairs and installing new equipment, CR22:120). An EM probe clipped to the strap (TL10, 1kg, Cr1,000, CR22:116), for tracing faults in the shuttle's comms and sensors; around the *Cutwater* it never stops reading. A cheap portable computer as a diagnostic slate (TL9, Computer/1, 1kg, Cr100, CR22:112). A comm implant fitted on Pankow (Schaut-grade).
 
 **Playing notes:**
 
 - Two years on Schaut, crewing the *Cutwater*'s shuttle on the run to Pankow. Likes Schaut, and cannot say why.
-- Turns up whenever the *Cutwater* is docked at Pankow Highport, and again at Glasshouse Station. Takes an interest in the travellers, because the Lattice does.
+- Turns up whenever the *Cutwater* is docked at Pankow Highport. When the hauler leaves for Schaut during Act Two she goes with it, which is why she is already at Glasshouse Station when the travellers arrive. Takes an interest in the travellers, because the Lattice does.
 - In Act Three she can stand barefaced outdoors for several minutes without harm; the Lattice is regulating her implant. She should still get a mask.
 - If harmed, Regard drops by 2.
 
-**Neural.AI image prompt:** *A young woman in her mid-20s with freckled tan skin and wind-tangled auburn hair, wearing worn orange company coveralls, standing without a mask on a pale crystalline plain at dusk, looking calmly toward the viewer, a faint shimmer on the ground behind her. Photorealistic, science fiction character portrait, no text, no logos.*
+**Neural.AI image prompt:** *A young woman in her mid-20s with freckled tan skin and wind-tangled auburn hair, wearing worn orange company coveralls with a battered shoulder bag of tools and a handheld EM probe clipped to the strap, standing without a mask on a pale crystalline plain at dusk, looking calmly toward the viewer, a faint shimmer on the ground behind her. Photorealistic, science fiction character portrait, no text, no logos.*
 
 ---
 

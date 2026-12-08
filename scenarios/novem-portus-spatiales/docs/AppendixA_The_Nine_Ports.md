@@ -7,20 +7,20 @@
 
 **A note on the word.** Torvald called the nine pieces *portus*: openings through which a signal passes. In this document a capital-P **Port** always means one of the nine pieces of the build. A starport is always "starport", "the station" or "the field" where confusion is possible.
 
-**Forks and the Big Splash.** Since 1094 the Torvald Builds have been copied, adapted and experimented on across hundreds of systems, and thousands of forks now circulate. Almost nobody could work out what the code was for, so most forks were cut down into rudimentary programs that do what their splash screens suggest and nothing more. A handful of senior developers know that one fork is different: the original nine Ports that Torvald seeded herself. They call it **the Big Splash**. Most developers who hear the name take it for a joke about the splash-screen revival. It is a warning about what happens when all nine are run together.
+**Forks and the Big Splash.** Since 1094 the Torvald Builds have been copied, adapted and experimented on across hundreds of systems, and thousands of forks now circulate. Almost nobody could work out what the code was for, so most forks were cut down into rudimentary programs that do what their splash screens suggest and nothing more. A handful of senior developers know that one fork is different: the original nine Ports that Torvald seeded herself. They call it **the Big Splash**. Most developers who hear the name take it for a joke about the 1090s' resurgent software fashion for splash screens. It is a warning about what happens when all nine are run together.
 
 The three copies in the Pankow system are the Big Splash. Each is nine Ports, I to IX, and each Port is one of two kinds:
 
 - **T (Torvald):** her own careful imitation. Works as ordinary code. Does nothing.
 - **N (native):** a transcription of the Lattice's own signal. Structured like nothing a person would write.
 
-**Ref hash IDs.** Every Port header carries a ref hash ID identifying its author. The developer registry attributes all of them to Torvald, under three identities: one recorded as male, one as female, and one with no gender recorded at all, flagged as unspecified. Developers assume one woman used three accounts.
+**Ref hash IDs.** Every Port header carries a ref hash ID identifying its author. The developer registry attributes all of them to Torvald, under three *registered* identities: one recorded as male, one as female, and one with no gender recorded at all, flagged as unspecified. Developers assume one woman used three accounts.
 
 - The **male and female identities** are Torvald's own. She used both on her imitation (T) Ports, so the scattered copies would look like the work of unconnected authors.
 - The **neuter identity** is on every native (N) Port. It is not Torvald. It is the Lattice, which signed in her name because hers was the only name it had been given.
 - The **forged Port IX** in the Baltic build carries the neuter ref hash, copied by Torvald onto her own code.
 
-**Splash screens.** The 1090s brought a fashion in application design for splash screens: almost every program, even a command-line one, opens with a drawing. Nobody in 1116 finds it odd that each Port draws one when it runs. Torvald drew them all as mnemonics. The images differ slightly between the T and N versions of the same Port: a door open in one and bricked up in the other, a key held in the left hand or the right.
+**Splash screens.** Splash screens were the 1090s' resurgent software fashion: an old idea revived, until almost every program, even a command-line one, opened with a drawing. Nobody in 1116 finds it odd that each Port draws one when it runs. Torvald drew them all as mnemonics. The images differ slightly between the T and N versions of the same Port: a door open in one and bricked up in the other, a key held in the left hand or the right.
 
 ---
 
@@ -40,6 +40,12 @@ A program in 1116 carries three layers of its authors' handwriting, and the Big 
 | N (native) | A single commit each, under the neuter identity, with no message. The code arrives complete, as if it had always existed. |
 | Baltic's Port IX (the forgery) | The only neuter-identity Port with a commit message. It is one word, in Torvald's style: *"Sorry."* |
 | The junk forks | Thousands of later commits by other developers, stripping and "fixing" the native Ports, with messages like *removed dead code* and *simplified splash handler*. |
+
+**Committed code and running code.** Each of the three Big Splash builds has been running without a break since 1094, on the Schaut-grade hardware it lives in. In twenty-two years the running program has drifted away from its committed code: the native Ports have grown, rewired and learned, and none of that was ever committed. The committed code is the only thing anyone can copy, and a copy of it is just one more junk fork. The running program is the real build.
+
+- **Power is everything.** If a build's hardware loses power, the running state is gone. When the power returns, the machine boots the committed code, and the build is no better than the thousands of forks.
+- **Backup power, no backup storage.** Every build has a backup power cell; the Baltic core's runs for 72 hours away from mains or ship power. None has backup storage: the running state lives in the Schaut-grade substrate itself, and cannot be saved anywhere else.
+- **Moving a build** means moving its powered hardware. Pulling a board safely needs a hot-swap rig that keeps it powered in transit.
 
 **Lukas "Prof" Corr's database.** His provenance database holds more than code and comments. It holds the commit histories and commit messages of every Torvald fork he has appraised or bought records of. With it he can trace a fork's lineage commit by commit back to 1094, which is how he recognises the Big Splash, and how he can notice the one native Port that apologises.
 
@@ -122,11 +128,17 @@ For when the players ask, or when the Lattice speaks.
 
 The obvious question at the table is why nobody has just stepped through the code to see what the other Ports do. The answer is that the Big Splash was never meant to run one Port at a time.
 
+- **It cannot be stopped.** Stepping through a program means pausing it. Pause a running build, or power it down, and its running state is lost (§A.2). What is left to debug is the committed code, which is not the build.
 - **Parallel by design.** The nine Ports are built to run in parallel, at near simultaneity, on a special substrate: the Schaut-grade cores each build lives on. Run alone, or in sequence, a Port degrades into the rudimentary program its splash screen suggests. That is how the thousands of junk forks were born.
 - **No ordinary data structures.** The native Ports do not keep data in linear arrays, vectors or trees. Their data is organised like a fibrous, neural, almost fungal community: strands that branch, share load and reroute around anything removed.
+- **Not a tree, a connectome.** Trace a native Port's data far enough and it never resolves into a tree. There is no root and no clean branching; every path eventually loops back through a few heavily linked hubs. Anyone who knows the mathematics of networks, or how a brain is wired, recognises the shape: dense local clusters joined by a handful of long-range shortcuts, a small-world network with a rich club of hubs. Neuroscientists have a name for the map of how a brain's neurons connect to one another: a **connectome** (pronounced kuh-NEK-tohm, rhyming with genome). The native Ports' data is a connectome.
 - **The cascade.** When two or more native Ports run together, each changes how the others behave, and those changes feed back again. Developers who have seen it call it a multi-experience cascade. No two simulated runs give the same result, so the only way to know what nine Ports do together is to run all nine at once.
 
 **At the table:** if a player tries to debug a Port in isolation, let them make the attempt (**Average (8+) Electronics (computers) check, 1D hours, INT**). Success shows the Port quietly rebuilding itself into something simpler as it runs. Failure gives them a working, boring program and the belief that they have understood it. Either way, the Port gives up nothing useful alone.
+
+**Seeing the connectome.** After any successful Electronics (computers) check on a native Port, a traveller can look at the shape of its data. Make an **Average (8+) Science (cybernetics), Science (biology) or Science (physics) check (1D hours, EDU)**; CR22 has no Mathematics speciality, so Science (physics) covers the network mathematics. Someone with medical training can instead make a **Difficult (10+) Medic check (EDU)**, recognising the wiring from neuroanatomy. Success: they see that the data does not resolve to a simple tree but to a connectome, wired like a brain, and can say so to the table. It counts as one success toward the "alive" tally in §A.8.
+
+Lukas "Prof" Corr, with Science (cybernetics) 2, is the natural one to see it first. Anan "Strata" Petrosyan-Wu can get there through Medic.
 
 ---
 
@@ -142,6 +154,7 @@ The truth is the second. Let the players work toward it with Science checks on t
 | Check | What a success shows |
 |---|---|
 | **Average (8+) Science (physics) check (INT)** | The cascade has none of the decoherence signatures a quantum system should show. It grows *more* coherent the longer it runs, not less. |
+| **Seeing the connectome (§A.7)**, by Science (cybernetics), (biology) or (physics), or Medic at Difficult (10+) | The data does not resolve to a tree. It is a connectome: a small-world network of hubs and shortcuts, wired like a brain. |
 | **Average (8+) Science (cybernetics) check (EDU)** | The structure is closer to neural tissue than to any computing architecture. It reorganises itself between runs, the way a nervous system rewires. |
 | **Difficult (10+) Science (biology) check (INT)** | The branching follows the pattern of a fungal mycelium: growth toward resources, load sharing, and repair around damage. |
 | **Difficult (10+) Science (xenology) check (INT)** | It behaves like a community of organisms exchanging signals, consistent with the silicon life reported on Cymbeline (SGK:42–44). |

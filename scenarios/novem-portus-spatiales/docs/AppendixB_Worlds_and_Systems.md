@@ -31,7 +31,7 @@ UWPs, trade codes and system data are taken from the Traveller Map world data sh
 
 | Site | Notes |
 |---|---|
-| **Pankow Highport** | The class A port, in orbit. Berths, the *Lithic Club*, the brokers' ring where Renke kept her office, an observation lounge for hire, and the company bank. The *Cutwater* docks here every three weeks with Schaut crystal. |
+| **Pankow Highport** | The class A port, in orbit. Berths, the *Lithic Club* (panelled throughout in ancient wood from Dexter's long-cleared forests), the brokers' ring where Renke kept her office, an observation lounge for hire, and the company bank. The *Cutwater* docks here every three weeks with Schaut crystal. |
 | **Pankow Downport** | The company town and landing field. Tessel House, Vaderwall's consulate, stands at the edge of the old quarter. |
 | **Kell** | Pankow's single moon: airless grey rock a few hours out at Thrust 1. Outstation 3 is half-buried in a crater wall, with two landing pads and a docking tube. |
 

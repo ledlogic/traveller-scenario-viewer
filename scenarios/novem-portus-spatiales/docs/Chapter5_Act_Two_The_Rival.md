@@ -19,7 +19,7 @@ The morning after Kell, the highport's company traffic channel carries a brief n
 
 ## 5.2 — SCENE 2: RENKE
 
-Before the job, Marguerite "Margin" Okafor-Lindh left a **backup image of the Baltic build** with an old friend on the highport, the ship broker **Oda Renke**, as insurance.
+Before the job, Marguerite "Margin" Okafor-Lindh left a **backup image of the Baltic build** (a copy of its committed code, the only kind of copy anyone can make) with an old friend on the highport, the ship broker **Oda Renke**, as insurance.
 
 **What they find**
 
@@ -51,7 +51,7 @@ Before the job, Marguerite "Margin" Okafor-Lindh left a **backup image of the Ba
 **What she knows, if won over**
 
 - Torvald's last posting was Schaut. Kesh was her doctoral supervisor.
-- The tower in the boot image is real. It is the first-landing survey tower on Schaut.
+- The tower in the Port IX splash screen is real. It is the first-landing survey tower on Schaut.
 - Torvald wrote to her once in 1094: *"I have kept the ninth to myself. If the other eight are ever read aloud without it, I am sorry for whoever is listening."*
 
 **Getting to the build**
@@ -75,7 +75,7 @@ As the comparison finishes:
 - **The ambush.** Whoever is nearest the door is hit from behind with a stunner (**Cade: Gun Combat (energy) 2, DEX +1; 2D+3, Stun**). If the group is too alert for this, Cade stays out of sight in the hallway.
 - **The gas.** Cade triggers the vault's gas suppression system from the hallway panel, using a clone of Kesh's identichip that Baltic skimmed from her handshake a month ago. The door seals, alarms sound, and the vault floods with a heavy suppressant that drives out the air and is poisonous to breathe.
 - **The clone dies.** Kesh's identichip runs Security/3 (CR22:111). Any copy of it works once and then erases itself. Cade's clone does its one job, then scrubs itself; he drops the dead blank into the hallway recycler on his way out.
-- **Kesh** is in her chair, and her breather mask is not on its hook. By the time anyone reaches her she is dead. Ports III, VI and VIII are gone from the rack.
+- **Kesh** is in her chair, and her breather mask is not on its hook. By the time anyone reaches her she is dead. Ports III, VI and VIII are gone from the rack, pulled live on the same kind of hot-swap rig used at Kell.
 
 **The gas, by the book.** Treat the flooded vault as Atmosphere 2, Very Thin and Tainted, the same air as Schaut. A breather mask combines a respirator and a filter and protects fully (CR22:119, CR22:250). A traveller without one takes 1D damage from the taint (CR22:250); the suppressant is a heavy dose, so apply it every minute. A stunned or unconscious traveller cannot fit their own mask, but anyone beside them can do it for them.
 
@@ -109,7 +109,7 @@ Cade does call, an hour later, and finds what the travellers have just found: th
 - **Average (8+) Investigate check (INT):** the lock was opened with a bought port master key, not forced. A hired local, paid well.
 - **Cade** will not start a fight on the field with hazard crews sealing off Tessel House and half the downport watching. He leaves to tell Baltic.
 
-**Why the core matters:** Baltic already holds an image of his own build, taken from Renke's safe. An image is not enough. The native Ports only behave on the Schaut-grade hardware they have lived in for twenty-five years, which is why he took boards, not copies, from Kell and Tessel House. He needs the physical core.
+**Why the core matters:** Baltic already holds an image of his own build, taken from Renke's safe. An image is not enough: it holds only the committed code, and the running build has long since diverged from it (Appendix A, §A.2). The real build exists only as a running program on the Schaut-grade hardware it has lived in since 1094, which is why he took powered boards, not copies, from Kell and Tessel House. He needs the physical core, still running.
 
 The travellers have their notes, their filled-in grid and a stained page.
 
@@ -150,6 +150,8 @@ The travellers know:
 - The ninth was "kept back".
 - The tower is on Schaut.
 - Baltic is going to read the other eight aloud.
+
+**The *Cutwater* has already gone.** The hauler finished turning round on the highport during the Recension and left for Schaut, with Irena Sabel aboard. She arrives days before anyone else.
 
 **The one jump.** Schaut is one parsec away. The *Marginalia* takes on refined fuel at the highport and jumps a few hours behind the *Annotated*; both ships spend the same week in jump, so Baltic arrives first only by those hours. Play the jump as a scene cut with no rolls. If the table wants a moment in jump space, use it for the players to compare notes and decide what they will do about Baltic.
 

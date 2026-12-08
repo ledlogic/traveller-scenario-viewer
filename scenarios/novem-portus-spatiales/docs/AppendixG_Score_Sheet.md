@@ -1,7 +1,7 @@
 # TRAVELLER: NOVEM PORTUS SPATIALES
 ## Appendix G — Score Sheet
 
-*Referee: print one copy per game and fill it in as you play. Section G.6 turns it into a single table score, for conventions that want one.*
+*Referee: print one copy per game and fill it in as you play. Section G.7 turns it into a single table score, for conventions that want one.*
 
 ---
 
@@ -39,7 +39,34 @@ Under clause 7 the completion fee is lodged at the highport bank whatever happen
 
 ---
 
-## G.3 — THE CASE AGAINST BALTIC
+## G.3 — BUILD TRACKER
+
+A build is only real while it keeps running (Appendix A, §A.2). Track every native board, the forgery and the true ninth. Update a row whenever a board changes hands or loses power.
+
+| Port | Build | Kind | Starts with | Now held by | Where | Power | Running state |
+|---|---|---|---|---|---|---|---|
+| I | Baltic | N | The crew, in Baltic's core | | | ☐ Mains ☐ Cell | ☐ Intact ☐ Lost |
+| IV | Baltic | N | The crew, in Baltic's core | | | ☐ Mains ☐ Cell | ☐ Intact ☐ Lost |
+| IX | Baltic | **F** | The crew, in Baltic's core | | | ☐ Mains ☐ Cell | ☐ Intact ☐ Lost |
+| II | Kell | N | Fenn, Outstation 3 | | | ☐ Mains ☐ Rig | ☐ Intact ☐ Lost |
+| V | Kell | N | Fenn, Outstation 3 | | | ☐ Mains ☐ Rig | ☐ Intact ☐ Lost |
+| VII | Kell | N | Fenn, Outstation 3 | | | ☐ Mains ☐ Rig | ☐ Intact ☐ Lost |
+| III | Tessel | N | Kesh, Tessel House vault | | | ☐ Mains ☐ Rig | ☐ Intact ☐ Lost |
+| VI | Tessel | N | Kesh, Tessel House vault | | | ☐ Mains ☐ Rig | ☐ Intact ☐ Lost |
+| VIII | Tessel | N | Kesh, Tessel House vault | | | ☐ Mains ☐ Rig | ☐ Intact ☐ Lost |
+| IX (true) | — | Living crystal | Sealed room IX, Schaut tower | | | Needs no power | ☐ Intact ☐ Harmed |
+
+**Baltic's core, backup cell:** 72 hours from leaving mains or ship power. Hours left: ____ ____ ____ ____
+
+**Mains** means station or ship power; **Cell** is the core's own backup cell; **Rig** is the hot-swap rig used to pull boards live.
+
+**Why it matters.** Each native board (N) whose running state is lost lowers the starting Regard by 1 (Appendix D, §D.5), to a minimum of 0. Losing the forgery (F) costs nothing; it was never real.
+
+**Native boards lost:** ____ of 8
+
+---
+
+## G.4 — THE CASE AGAINST BALTIC
 
 Tick each piece of evidence the players actually found.
 
@@ -56,9 +83,9 @@ Tick each piece of evidence the players actually found.
 
 ---
 
-## G.4 — REGARD
+## G.5 — REGARD
 
-**Starting value after the handshake:** ☐ 2 (all nine boards) ☐ 1 (run from an image)
+**Starting value after the handshake:** ☐ 2 (all nine boards) ☐ 1 (run from an image), minus 1 for each native board lost in §G.3, to a minimum of 0. **Start:** ____
 
 | Change | Value | Taken |
 |---|---|---|
@@ -81,7 +108,7 @@ Tick each piece of evidence the players actually found.
 
 ---
 
-## G.5 — ENDING AND FATES
+## G.6 — ENDING AND FATES
 
 **Ending (§6.7):** ☐ Contact (7+) ☐ Truce (4–6) ☐ Refusal (1–3) ☐ The Answer (0)
 
@@ -97,7 +124,7 @@ Tick each piece of evidence the players actually found.
 
 ---
 
-## G.6 — TABLE SCORE (OPTIONAL)
+## G.7 — TABLE SCORE (OPTIONAL)
 
 For conventions that rank tables, add up the points below.
 

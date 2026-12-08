@@ -49,7 +49,7 @@ Print each handout on its own page. The referee line above each one says when to
 
 **3. The Fee.** The Patron shall pay twenty thousand credits (Cr20,000) to each member of the Contractor's crew on signing, and a further twenty thousand credits (Cr20,000) to each on completion. All berthing fees, fuel and reasonable expenses shall be met by the Patron.
 
-**4. Custody.** The core and its contents remain the property of the Patron at all times. The core shall not be opened, copied, or connected to any network.
+**4. Custody.** The core and its contents remain the property of the Patron at all times. The core shall not be opened, copied, or connected to any network. **The core shall be kept powered at all times.** Its backup cell is good for seventy-two hours; the Contractor shall connect it to ship or station power whenever possible. Loss of power shall be treated as loss of the core.
 
 **5. Discretion.** The Contractor shall disclose the nature of the Commission to no third party save the holders named in clause 1.
 

@@ -43,9 +43,11 @@ Baltic's yacht: 100 tons, Jump-2, Thrust 2, unarmed, crew of two (Cade pilots). 
 
 ## C.3 — THE *CUTWATER*
 
-*Ostrander Lithic*'s ore hauler on the Schaut run: a slow, ugly bulk carrier that docks at Pankow Highport every three weeks with a hold of white crystal block for the orbital yards. She carries a small cargo shuttle for the surface leg at Schaut; Irena Sabel is one of its crew. Nobody aboard thinks about the hold. The hold thinks about them.
+**Registry ID: 666.** *Ostrander Lithic*'s ore hauler on the Schaut run: a slow, ugly bulk carrier that docks at Pankow Highport every three weeks with a hold of white crystal block for the orbital yards. She carries a small cargo shuttle for the surface leg at Schaut; Irena Sabel is one of its crew. Nobody aboard thinks about the hold. The hold thinks about them.
 
-No statistics are needed: the *Cutwater* is scenery in §4.3 and §5.1.
+**Where she is.** Docked beside the *Marginalia* at Pankow Highport during Acts One and Two (§4.3, §5.1). She leaves for Schaut late in Act Two with Sabel aboard (§5.6) and is in orbit over Schaut for Act Three, her shuttle loading at the Cut (§6.2).
+
+No statistics are needed: the *Cutwater* is scenery. On Schaut, her shuttle counts as one of the Cut's machines for Answer Table result 5 (Appendix D, §D.4).
 
 ---
 
