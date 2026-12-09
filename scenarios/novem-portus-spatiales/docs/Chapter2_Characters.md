@@ -25,6 +25,19 @@
 
 **If fewer than six play:** drop Dmitra "Brick" Aguilar first, then Teodor "Slipknot" Varga (an NPC flies the ship). Lukas "Prof" Corr and Anan "Strata" Petrosyan-Wu carry the mystery and should always be in play.
 
+**Who does the talking.** Social checks that use Persuade or Diplomat with SOC, best skill plus SOC DM:
+
+| Traveller | Persuade | Diplomat | SOC | Best total |
+|---|---|---|---|---|
+| Marguerite "Margin" Okafor-Lindh | 2 | 1 | 8 (+0) | **+2** (Persuade) |
+| Anan "Strata" Petrosyan-Wu | 1 | 1 | 6 (+0) | +1 |
+| Lukas "Prof" Corr | 1 | 0 | 4 (−1) | +0 (Persuade) |
+| Yusra "Torque" Halvard | 0 | — | 4 (−1) | −1 (Persuade) |
+| Teodor "Slipknot" Varga | — | — | 6 (+0) | −3 (untrained) |
+| Dmitra "Brick" Aguilar | — | — | 4 (−1) | −4 (untrained) |
+
+Marguerite is the crew's face: at Average (8+) she succeeds on 6+, about 72% of the time. Anan's Diplomat 1 can set up her roll as the first step of a task chain (CR22:63).
+
 ---
 
 ## 2.2 — CHARACTER 1 — MARGUERITE OKAFOR-LINDH, "MARGIN"

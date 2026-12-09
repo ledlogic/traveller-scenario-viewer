@@ -11,17 +11,23 @@
 
 **Where:** The *Lithic Club*, the only good restaurant on Pankow Highport, with a view of a brown, dry world and the company's orbital yards.
 
+**The door.** There is no sign, no name and no number. The Club's door is a plain panel of the same old wood, clean of any marking, set into the steel of the concourse like something left over from another building. It opens only for SOC 10+: it reads each visitor's identity and stays shut for anyone of lower standing. None of the crew qualifies, so they stand at an unmarked door until it opens from inside and Baltic (SOC 10) is there to greet them by name. If anyone tries the door alone, it does nothing at all, politely.
+
 **The room.** Everything in the Club is old wood: the panelled walls, the long bar, the deep chairs, the floor worn pale where the waiters walk. It came from the ancient forests of Dexter, cut centuries ago, before that world was cleared for farmland, and *Ostrander Lithic* bought the last of it for this one room. On a station of steel and composite, in a system without a single tree, the Club smells of resin and polish. It is the company's way of saying that it can afford anything.
 
 - **Yusra "Torque" Halvard** grew up on Dexter. She recognises the grain at once, and knows nothing like it has grown there in her lifetime.
 - **Atmosphere:** low lamps, quiet staff, no music. Baltic has the corner table under a carved panel of a forest that no longer exists.
+- **The menu** is printed on heavy card, and there are no prices on it. Anyone who notices can draw their own conclusions.
 
 **Neural.AI image prompt:** *An exclusive restaurant aboard an orbital starport, every surface panelled in dark, ancient, richly grained wood, deep leather chairs, a long polished wooden bar, low amber lamps, a carved wooden panel of a vanished forest on one wall, and through a wide window a brown, dry planet and orbital shipyards against black space. Photorealistic, science fiction interior, no text, no logos.*
 
-Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccentrically dressed, and he is delighted by every one of them. He has read Lukas "Prof" Corr's appraisal of the Henneker navigation tables. He knows the *Marginalia*'s tonnage, 200 tons, a Type A Free Trader with 81 tons of cargo space (Appendix C, §C.1), and mentions it before anyone has told him. He orders for the table and is right.
+Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccentrically dressed, and he is delighted by every one of them. He has read Lukas "Prof" Corr's appraisal of the Henneker navigation tables (below). He knows the *Marginalia*'s tonnage, 200 tons, a Type A Free Trader with 81 tons of cargo space (Appendix C, §C.1), and mentions it before anyone has told him.
+
+**The Henneker navigation tables.** A set of jump-plot tables compiled around 1040 by a Scout navigator named Henneker for the shallow-gravity routes through Voyager subsector. They were copied, patched and resold for decades, and by the 1100s hundreds of "original" copies were in circulation. A collector on Vaderwall paid Lukas to appraise one; working from its commit history, he proved it was a later rework with Henneker's name added, and his appraisal ran in a small trade journal. It is the best work he has done, and almost nobody read it. Baltic did. When he quotes it, the crew learns why he wanted Lukas: for telling a true copy from a reworked one, which is exactly what this job needs.
 
 **What he tells them**
 
+- **Dinner.** He orders for the table, and orders each traveller their favourite dish: not something they would like, but the one they have eaten most often over the past year, in whatever port. He is right every time. The waiters come and go without interrupting; plates arrive and vanish, glasses are filled, and the conversation never once breaks. It is all very smooth, and it means he has been looking into each of them for a year.
 - There are thousands of Torvald Builds, and he dismisses nearly all of them as "splash screens with delusions". He means the original fork, **the Big Splash**: a nine-Port control program from about 1090. Three copies are known, and by an odd chance all three are now in this system.
 - The **Baltic build** came from **Andros Telver**, a collector on Veneet, who sold it to him last year and took his own life a week later. "A melancholy man. I think he sold it to be rid of it."
 - The second is held by **Tobiah Fenn**, caretaker of a closed *Ostrander Lithic* research station on **Kell**, Pankow's moon.
@@ -81,6 +87,10 @@ While the crew is aboard, the *Ostrander Lithic* ore hauler ***Cutwater***, regi
 
 **Research Outstation 3**, run by *Ostrander Lithic*, closed in 1095. Fenn, once Torvald's junior technician, stayed on as caretaker and never left. The station is a half-buried run of laboratory units, most of them dark. He keeps one room powered: the machine room holding the **Kell build**.
 
+**Neural.AI image prompt (the station):** *A small abandoned research outpost half-buried in the wall of a crater on an airless grey moon: a low run of boxy prefabricated laboratory modules sunk into the dusty rock, two cratered landing pads with faded markings, a flexible docking tube reaching toward a small boxy trader settling onto one pad. Every window dark except one, glowing a faint cold white. A large brown, dry planet hangs low on the black horizon. Harsh shadows, no atmosphere, dust on everything. Realistic science fiction, worn industrial design, 1980s hard sci-fi aesthetic, cinematic wide shot, no text, no logos.*
+
+**Neural.AI image prompt (the machine room):** *A cramped laboratory machine room in an abandoned moon station, the only lit room in a dark complex: a single tall equipment rack of old processor boards, cables bundled with tape, blinking amber status lights and the pale white shimmer of crystal behind ventilation grilles. A small terminal screen shows a simple white line drawing of a tower under two moons. A worn chair, a kettle on a crate, faded research posters, dust on every surface but the rack. Low warm light, deep shadows, a sense of something humming. Realistic science fiction, 1980s hard sci-fi aesthetic, shallow depth of field, no text, no logos.*
+
 **Fenn** is sixty-one, courteous, frightened and lonely. He will not sell. He will let them look, because nobody has asked him about the work in twenty years and he badly wants to talk.
 
 **What Fenn will say, a little at a time**
@@ -92,10 +102,12 @@ While the crew is aboard, the *Ostrander Lithic* ore hauler ***Cutwater***, regi
 
 **Checks**
 
-- **Average (8+) Persuade or Diplomat check (SOC):** Fenn allows a full comparison rather than a supervised look.
+- **Average (8+) Persuade or Diplomat check (SOC):** Fenn allows a full comparison rather than a supervised look. Marguerite "Margin" Okafor-Lindh has the best total (+2, Chapter 2, §2.1). Lukas "Prof" Corr may do better in the scene: Fenn is desperate for someone who wants to talk about Torvald's work, so give Lukas DM+1 for talking shop, or let him roll Investigate in place of Persuade.
 - **Difficult (10+) Electronics (computers) check (1D hours, INT):** in the Kell build the neuter ref hash is on Ports **II, V and VII**: different ones from the Baltic build. Every other Port carries one of Torvald's two human identities.
 - **Average (8+) Science (cybernetics) or Science (xenology) check (EDU):** the odd Ports are not programs so much as a recorded conversation. One side of one.
 - **Seeing the connectome (Appendix A, §A.7):** with a Science (cybernetics), (biology) or (physics) check, or Medic at Difficult (10+), someone notices that the native Ports' data never resolves to a simple tree. It is a connectome, wired like a brain. Lukas "Prof" Corr is the likeliest to say it first, and Fenn goes very quiet when he does.
+
+**What they can take away.** The running Kell build cannot be copied (Appendix A, §A.2), and the charter forbids connecting the Baltic core to anything (handout F.2, clause 4), so the comparison is made by reading Fenn's terminal and the core's status display. With Fenn's leave, won by the Persuade or Diplomat check above, Lukas "Prof" Corr can copy the Kell build's committed code onto a data wafer or one of his cheap computers: about an hour's work. It holds the headers, ref hash IDs, comments and commit history, enough to recheck the grid later and to prove that the Kell build's native Ports were II, V and VII after the boards are gone. It holds nothing that runs. Without Fenn's leave, they leave with only their notes and the paper grid.
 
 **The theory arrives.** Two builds, six odd Ports, no overlap. If the third build holds III, VI and VIII, then no copy is "genuine". The real thing is spread across all three. Let the players reach this themselves.
 
@@ -119,6 +131,17 @@ Either way he says he will "pay his respects" to Fenn and follow on.
 ## 4.6 — END OF ACT ONE
 
 The *Marginalia* lifts for the highport. Behind them, within hours, Tobiah Fenn is found face down in the station's coolant sump. Ports II, V and VII have been cut out of the Kell machine: the boards themselves, pulled live from the rack on a hot-swap rig so they never lost power. The rig's clamp marks are still on the rack. The news reaches the highport the next morning, by the company's own traffic channel.
+
+**Where the Ports are now.** Cade pulled the boards and killed Fenn, on Baltic's orders. The players can work it out from the *Annotated*'s departure log (§5.1).
+
+| Ports | Where they are |
+|---|---|
+| **II, V, VII**, the Kell build's native Ports | Aboard the *Annotated*, still powered on the hot-swap rig. The yacht logged leaving Kell two hours after the *Marginalia* and is back at the highport by morning (§5.1). |
+| **The other six Kell Ports**, all T | Still in the rack at Outstation 3, sealed pending inspection (§5.1). Nobody wants them. |
+| **The Baltic build**, all nine Ports | In the sealed core aboard the *Marginalia*, with the crew. |
+| **The Tessel build**, all nine Ports | In Kesh's vault, until III, VI and VIII are pulled the same way (§5.4). |
+
+The Kell boards stay aboard the *Annotated* through Act Two, travel to Schaut, and end on the bench in the antenna room of Torvald's tower (§6.3). Track them on the score sheet (Appendix G, §G.3).
 
 ---
 
