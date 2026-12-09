@@ -144,4 +144,4 @@ For conventions that rank tables, add up the points below.
 
 ---
 
-*Last updated: 2026-11-23*
+*Last updated: 2026-12-07*

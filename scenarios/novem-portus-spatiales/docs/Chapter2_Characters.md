@@ -430,7 +430,7 @@ Also carries: a TL12 portable computer running Intrusion/1 and Security/1 (CR22:
 
 **Twelve years as a Star Marine.** Dmitra "Brick" Aguilar enlisted at eighteen and spent the first term on the front line of a planetary assault, learning to keep her head down and her rifle up. In the second term Dmitra held a breach alone long enough for the squad to fall back, and was promoted on the spot. Dmitra's third term was quieter: security on an orbital station, a great deal of vacc suit time, and a promotion board that passed her over.
 
-**Dmitra "Brick" Aguilar left the Imperial Marines at thirty** with a clean record and no plan, and drifted for four years through the ports of Voyager subsector, picking up what work Dmitra could find. Marguerite "Margin" Okafor-Lindh hired Dmitra to stand next to cargo and look expensive.
+**Dmitra "Brick" Aguilar left the Imperial Marines at thirty** with a clean record and no plan, and drifted for four years through the ports of Voyager subsector, picking up what work Dmitra could find. That was 1112, the year Schaut went over to the Solomani Confederation. Schaut had been Otha's only Imperial neighbour within a single jump, and the jump-1 traders that used to carry Otha's mail and visitors through it stopped coming. Dmitra could have gone home the long way, through Confederation ports, and did not. Dmitra has not forgiven Schaut, or the corporations that moved it. Marguerite "Margin" Okafor-Lindh hired Dmitra to stand next to cargo and look expensive.
 
 **Timeline:**
 
@@ -598,4 +598,4 @@ Also carries: a TL10 medikit (CR22:114), a Scientific toolkit, Anan "Strata" Pet
 
 ---
 
-*Last updated: 2026-12-08*
+*Last updated: 2026-12-09*

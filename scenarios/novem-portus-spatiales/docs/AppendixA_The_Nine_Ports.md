@@ -1,15 +1,29 @@
 # TRAVELLER: NOVEM PORTUS SPATIALES
 ## Appendix A — The Nine Ports (Puzzle & Handout)
 
----
-
 ## A.1 — WHAT THE PORTS ARE
 
 **A note on the word.** Torvald called the nine pieces *portus*: openings through which a signal passes. In this document a capital-P **Port** always means one of the nine pieces of the build. A starport is always "starport", "the station" or "the field" where confusion is possible.
 
 **Forks and the Big Splash.** Since 1094 the Torvald Builds have been copied, adapted and experimented on across hundreds of systems, and thousands of forks now circulate. Almost nobody could work out what the code was for, so most forks were cut down into rudimentary programs that do what their splash screens suggest and nothing more. A handful of senior developers know that one fork is different: the original nine Ports that Torvald seeded herself. They call it **the Big Splash**. Most developers who hear the name take it for a joke about the 1090s' resurgent software fashion for splash screens. It is a warning about what happens when all nine are run together.
 
-The three copies in the Pankow system are the Big Splash. Each is nine Ports, I to IX, and each Port is one of two kinds:
+The three copies in the Pankow system are the Big Splash. Each is named in its own way, after its owner, its moon or its house:
+
+| Build | Named after | Custodian | Location |
+|---|---|---|---|
+| **Baltic build** | its owner, Dr. Anselm Baltic | Baltic, then the crew | A sealed portable core, handed over at the *Lithic Club* on Pankow Highport and carried aboard the *Marginalia* from Act One |
+| **Kell build** | its place, the moon Kell | Tobiah Fenn | The machine room at Outstation 3, half-buried in a crater wall on Kell, a few hours out from Pankow |
+| **Tessel build** | its house, Tessel House | Dame Ottoline Kesh | The vault under Tessel House, Vaderwall's consulate, at the edge of the old quarter of Pankow Downport |
+
+**What a build is.** A build is one complete copy of Torvald's nine-Port control program, together with the hardware it runs on. Torvald wrote the program around 1090 to run her survey instruments and the first-landing tower on Schaut: in the old engineering sense, a control program, the software that reads sensors and drives equipment through its input and output channels. The nine Ports are those channels. A build has three layers, and players will meet all three:
+
+- **The hardware.** Nine Schaut-grade processor boards, one per Port, in a rack with a power supply and a backup cell. The Baltic build's rack is sealed in a portable core; the Kell build's sits in Outstation 3's machine room; the Tessel build's is in Kesh's vault.
+- **The committed code.** The program as Torvald and later developers wrote and committed it: Port headers, ref hash IDs, comments and commit history. This is what can be read, copied and appraised, and what Lukas "Prof" Corr's database tracks.
+- **The running program.** What the boards are actually doing now, after twenty-two years without a break. It has drifted far from the committed code, it cannot be saved or copied, and it is gone the moment the boards lose power (§A.2).
+
+To anyone in 1116 a build looks like an old control program on unusually expensive chips. Only the running program is the Big Splash.
+
+Each is nine Ports, I to IX, and each Port is one of two kinds:
 
 - **T (Torvald):** her own careful imitation. Works as ordinary code. Does nothing.
 - **N (native):** a transcription of the Lattice's own signal. Structured like nothing a person would write.
@@ -20,7 +34,7 @@ The three copies in the Pankow system are the Big Splash. Each is nine Ports, I 
 - The **neuter identity** is on every native (N) Port. It is not Torvald. It is the Lattice, which signed in her name because hers was the only name it had been given.
 - The **forged Port IX** in the Baltic build carries the neuter ref hash, copied by Torvald onto her own code.
 
-**Splash screens.** Splash screens were the 1090s' resurgent software fashion: an old idea revived, until almost every program, even a command-line one, opened with a drawing. Nobody in 1116 finds it odd that each Port draws one when it runs. Torvald drew them all as mnemonics. The images differ slightly between the T and N versions of the same Port: a door open in one and bricked up in the other, a key held in the left hand or the right.
+**Splash screens.** Splash screens were the 1090s' resurgent software fashion: an old idea revived, until almost every program, even a command-line one, opened with a drawing. Nobody in 1116 finds it odd that each Port draws one when it runs. Torvald drew them all as mnemonics. The images differ slightly between the T and N versions of the same Port. Only three are drawn as handouts: Port III, the Key, Port IV, the Door, and Port IX, the Tower; the other six are described in words. In the N Door the door stands open; in the T Door it is bricked up. In the T Key a figure holds the key in one hand, poised over a keyboard. In the N Key the key hangs on a cord at the figure's neck, and both hands are free over a mouse and digitising pad. Torvald always worked at the keyboard and disliked the mouse, so anyone who knew her habits sees at once that she would not have drawn the N version that way. Port IX's tower is the same in every build, the forged IX included, because Torvald drew the forgery herself.
 
 ---
 
@@ -170,4 +184,207 @@ The truth is the second. Let the players work toward it with Science checks on t
 
 ---
 
-*Last updated: 2026-11-21*
+## A.9 — SPLASH SCREENS IN ASCII
+
+Each Port's splash screen as a 1090s terminal would draw it. Use them as quick handouts or on a screen at the table. Only Ports III, IV and IX are drawn as handouts in play (§A.1); the other six are here for completeness. Port III and Port IV have an N and a T version; Port IX is the same in every build, the forged Baltic IX included.
+
+**Port I, Listen**
+
+```
++------------------------------------------+
+|                                          |
+|                  .-----.                 |
+|                 /       \                |
+|                |  o   o  |               |
+|                |    |    |               |
+|                |   -|-   |               |
+|                 \   |   /                |
+|                  '--+--'                 |
+|                  ___|___                 |
+|                 /   |   \                |
+|                                          |
+|                    I                     |
++------------------------------------------+
+```
+
+**Port II, Carrier**
+
+```
++------------------------------------------+
+|                                          |
+|                     |                    |
+|                    / \                   |
+|                   /   \                  |
+|                  /  o  \                 |
+|                 /  /|\  \                |
+|                /   / \   \               |
+|               /           \              |
+|              /             \             |
+|                                          |
+|                    II                    |
++------------------------------------------+
+```
+
+**Port III, Key, T version** Torvald's way: the key in hand, over a keyboard.
+
+```
++------------------------------------------+
+|                                          |
+|                   _                      |
+|                  (_)                     |
+|                __/|\__0-m                |
+|                  / \                     |
+|           .-----------------.            |
+|           | # # # # # # # # |            |
+|           '-----------------'            |
+|                                          |
+|                   III                    |
++------------------------------------------+
+```
+
+**Port III, Key, N version** The key on a cord at the neck, both hands free over a mouse and digitising pad.
+
+```
++------------------------------------------+
+|                                          |
+|                    _                     |
+|                   (_)                    |
+|                  \/0\/                   |
+|                   / \                    |
+|            .-----------.  .-.            |
+|            |  :     :  |  |o|            |
+|            '-----------'  '-'            |
+|                                          |
+|                   III                    |
++------------------------------------------+
+```
+
+**Port IV, Door, T version** The door bricked up.
+
+```
++------------------------------------------+
+|                                          |
+|                    +--------+            |
+|                    |[][][][]|            |
+|                    |][][][][|            |
+|             o      |[][][][]|            |
+|            /|\_    |][][][][|            |
+|             |_|    |[][][][]|            |
+|            _/ |_   |][][][][|            |
+|          __________|________|__          |
+|                                          |
+|                    IV                    |
++------------------------------------------+
+```
+
+**Port IV, Door, N version** The door open.
+
+```
++------------------------------------------+
+|                                          |
+|                    +--------+            |
+|                    |   /    |            |
+|                    |  /     |            |
+|             o      | |      |            |
+|            /|\_    | |      |            |
+|             |_|    | |      |            |
+|            _/ |_   |  \     |            |
+|          __________|___\____|__          |
+|                                          |
+|                    IV                    |
++------------------------------------------+
+```
+
+**Port V, Turn** Drawn with eight spokes; Torvald's has nine.
+
+```
++------------------------------------------+
+|                                          |
+|                  .-'''-.                 |
+|                .'\  |  /'.               |
+|               /   \ | /   \              |
+|              |-----(o)-----|             |
+|               \   / | \   /              |
+|                './  |  \.'               |
+|                  '-...-'                 |
+|                                          |
+|                    V                     |
++------------------------------------------+
+```
+
+**Port VI, Weigh** One pan empty, the other weighted.
+
+```
++------------------------------------------+
+|                                          |
+|                     /\                   |
+|            ___      ||                   |
+|           |   ---___||                   |
+|          _|_        ||---___             |
+|          \___/      ||      |            |
+|                     ||     _|_           |
+|                     ||    \_#_/          |
+|                  ___||___                |
+|                                          |
+|                    VI                    |
++------------------------------------------+
+```
+
+**Port VII, Yield**
+
+```
++------------------------------------------+
+|                                          |
+|            o                o            |
+|           /|\______________/|\           |
+|           / \|            |/ \           |
+|              |            |              |
+|                                          |
+|                   VII                    |
++------------------------------------------+
+```
+
+**Port VIII, Witness**
+
+```
++------------------------------------------+
+|                                          |
+|                .-'''''-.                 |
+|              .'  .---.  '.               |
+|             <   ( (O) )   >              |
+|              '.  '---'  .'               |
+|                '-.....-'                 |
+|                                          |
+|          ______________________          |
+|                                          |
+|                   VIII                   |
++------------------------------------------+
+```
+
+**Port IX, Name** Identical in all three builds.
+
+```
++------------------------------------------+
+|                                          |
+|       ( )                      o         |
+|                                          |
+|                                          |
+|                    /\                    |
+|                   /||\                   |
+|                   |><|                   |
+|                   |><|                   |
+|                   |><|                   |
+|                   |><|                   |
+|                  /|><|\                  |
+|                 / |><| \                 |
+|                /__|><|__\                |
+|               |   |  |   |               |
+|   ____________|___|__|___|____________   |
+|                                          |
+|                    IX                    |
++------------------------------------------+
+```
+
+---
+
+*Last updated: 2026-12-09*

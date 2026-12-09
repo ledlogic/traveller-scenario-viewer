@@ -1,8 +1,6 @@
 # TRAVELLER: NOVEM PORTUS SPATIALES
 ## Chapter 3 — Non-Player Characters
 
----
-
 ## 3.1 — DR. ANSELM BALTIC
 **Patron, rival, ruin · Scholar · Age 58**
 
@@ -400,4 +398,4 @@ None of these people want to die for their employer. Any group that loses half i
 
 ---
 
-*Last updated: 2026-12-08*
+*Last updated: 2026-12-09*

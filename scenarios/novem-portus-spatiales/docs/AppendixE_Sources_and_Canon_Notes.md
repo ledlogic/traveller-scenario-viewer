@@ -1,8 +1,6 @@
 # TRAVELLER: NOVEM PORTUS SPATIALES
 ## Appendix E — Sources & Canon Notes
 
----
-
 ## E.1 — INSPIRATION
 
 This scenario is an homage to Roman Polanski's *The Ninth Gate* (1999), and through it to the novel the film adapts.
@@ -38,6 +36,7 @@ Book references use shorthand with the page after a colon, for example CR22:100.
 | FC | *Field Catalogue* |
 | SCC24 | *Small Craft Catalogue* (April 2024) |
 | SF23 | *Solomani Front* (August 2023) |
+| SA91 | *MegaTraveller Alien Volume 2: Solomani & Aslan* (Digest Group Publications, 1991) |
 | SGK | Classic Traveller Adventure 13, *Signal GK* |
 | TG24 | *Traders and Gunboats* (November 2024) |
 | TI | *The Third Imperium* |
@@ -83,7 +82,8 @@ Invented here: a chip organism on Schaut, its planetary scale, its quarrying, it
 - **UWPs, trade codes and system data** come from the Traveller Map world data sheets for Pankow (Kline 2518) and Schaut (Voyager 2418), Magyar sector, 1116, and from the subsector map.
 - ***Solomani Front*** does not describe these worlds; it covers the Solomani Rim sector. It supplies context only: the Imperium holds a small territory in Magyar reinforced from the Rim (SF23:21); Ultima subsector is the gateway into it (SF23:125); Magyar was long a source of reavers and pirates (SF23:121) and of Aslan migration (SF23:148).
 - **Allegiance:** the data sheets list both Pankow and Schaut as Third Imperium, Domain of Sol. Pankow stays that way here. **Schaut's switch to the Solomani Confederation in 1112 is a deliberate departure for this scenario**: corporate pressure, led in part by *Ostrander Lithic*, first tilted its trade toward the Confederation and then its governance.
-- **Invented:** *Ostrander Lithic*, every named person, the moon Kell, Pankow Highport and Downport detail, Glasshouse Station, Outstation 3, Tessel Hold and Tessel House, the *Lithic Club*, the *Cutwater*, and all local detail.
+- **Invented:** *Ostrander Lithic* and the other companies in Appendix H, every named person, the moon Kell, Pankow Highport and Downport detail, Glasshouse Station, Outstation 3, Tessel Hold and Tessel House, the *Lithic Club*, the *Cutwater*, and all local detail.
+- **The Reformed Dootchen Estates** (Appendix B, §B.4): origins, caste society, slavery and standing in the Confederation are canon, from SA91:9, the only published description of the Estates; the Traveller Library Data entry ([foreven.com](https://www.foreven.com/libdat/libdat//r/ReformedDootchenEstates.htm)) reproduces it. The capital Tralp (1913), the 1001 collapse, the 1007 reorganisation and the TAS Amber Zone advisory come from fan material ([Great Dungeon North, Nov 2020](https://greatdungeonnorth.blogspot.com/2020/11/)), not from a published book. Voetsak's naval base and Ownes's control from Voetsak are from the Traveller Wiki world data. The Fenn and Kesh line and the Otha raid threat are invented.
 - **Hellworld (He)** and **Ancient site (An)** are Traveller Map remarks, not CR22 trade codes.
 
 ---
@@ -96,4 +96,4 @@ Invented here: a chip organism on Schaut, its planetary scale, its quarrying, it
 
 ---
 
-*Last updated: 2026-12-07*
+*Last updated: 2026-12-09*

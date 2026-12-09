@@ -33,7 +33,7 @@ Thousands of programs called **Torvald Builds** circulate in Magyar: forks of a 
 
 The commission:
 
-1. Carry his copy (the **Baltic build**) on a sealed portable core.
+1. Carry the **Baltic build**, Baltic's own copy, on a sealed portable core.
 2. Visit the other two custodians, both in the Pankow system, and compare their builds against it, Port by Port. Both are air-gapped; no copies exist on any network.
 3. Report which build is genuine, and acquire it if it can be acquired.
 
@@ -67,7 +67,9 @@ Terms invented for this scenario, in the order the players will meet them.
 
 | Term | Meaning |
 |---|---|
+| ***Ostrander Lithic*** | The corporation that governs Pankow and Schaut, quarries the crystal and sells it as Schaut-grade substrate (Appendix H). |
 | **Schaut-grade** | Processor substrate cut from Schaut's white crystal flats by *Ostrander Lithic* and finished into chips in the Pankow yards. The trade sells it as premium, the expensive kind. Nobody outside the company knows that every Schaut-grade chip is a living piece of the Lattice, still faintly awake and faintly connected to the rest of it, wherever it ends up. The builds run on it, and on Schaut the Lattice can reach any device that contains it (Appendix D, §D.4). |
+| **Build** | One complete copy of Torvald's nine-Port control program together with the hardware it runs on: nine Schaut-grade boards, one per Port, kept powered. A build is a running machine, not a file (Appendix A, §A.1). |
 | **Torvald Builds** | Thousands of forks of a nine-Port program Dr. Ilse Torvald wrote around 1090. Nearly all of them are junk. |
 | **The Big Splash** | Developers' name for the original fork. Three copies exist, all in the Pankow system. Most take the name for a joke about splash screens. |
 | **Port** | One of the nine pieces of a build, I to IX. Capital P; a starport is always called a starport. |
@@ -124,4 +126,4 @@ World data is in Appendix B; ships are in Appendix C.
 
 ---
 
-*Last updated: 2026-12-07*
+*Last updated: 2026-12-09*

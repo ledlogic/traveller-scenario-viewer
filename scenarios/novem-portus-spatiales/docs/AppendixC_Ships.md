@@ -1,8 +1,6 @@
 # TRAVELLER: NOVEM PORTUS SPATIALES
 ## Appendix C — Ships
 
----
-
 ## C.1 — THE *MARGINALIA*
 
 ***Marginalia*** (plural noun, pronounced mar-juh-NAY-lee-uh): notes, comments, doodles or decorations written or drawn in the margins of a book or document. It can also mean minor, nonessential details or side items that sit outside the main focus.
@@ -51,4 +49,4 @@ No statistics are needed: the *Cutwater* is scenery. On Schaut, her shuttle coun
 
 ---
 
-*Last updated: 2026-11-21*
+*Last updated: 2026-12-09*

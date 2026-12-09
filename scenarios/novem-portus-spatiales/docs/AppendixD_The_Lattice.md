@@ -1,8 +1,6 @@
 # TRAVELLER: NOVEM PORTUS SPATIALES
 ## Appendix D — The Lattice
 
----
-
 ## D.1 — WHAT IT IS
 
 On Cymbeline, in the Solomani Rim, volcanic gases and metal-metabolising bacteria etch natural semiconductor circuits into outcrops of crystalline silicon. Some of those circuits are alive, and a few are intelligent (SGK:35–36, SGK:42–44).
@@ -187,4 +185,4 @@ Read the final value against the endings in Chapter 6, §6.7.
 
 ---
 
-*Last updated: 2026-11-21*
+*Last updated: 2026-12-09*

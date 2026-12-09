@@ -18,12 +18,12 @@
 
 **Neural.AI image prompt:** *An exclusive restaurant aboard an orbital starport, every surface panelled in dark, ancient, richly grained wood, deep leather chairs, a long polished wooden bar, low amber lamps, a carved wooden panel of a vanished forest on one wall, and through a wide window a brown, dry planet and orbital shipyards against black space. Photorealistic, science fiction interior, no text, no logos.*
 
-Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccentrically dressed, and he is delighted by every one of them. He has read Lukas "Prof" Corr's appraisal of the Henneker navigation tables. He knows the *Marginalia*'s tonnage. He orders for the table and is right.
+Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccentrically dressed, and he is delighted by every one of them. He has read Lukas "Prof" Corr's appraisal of the Henneker navigation tables. He knows the *Marginalia*'s tonnage, 200 tons, a Type A Free Trader with 81 tons of cargo space (Appendix C, §C.1), and mentions it before anyone has told him. He orders for the table and is right.
 
 **What he tells them**
 
 - There are thousands of Torvald Builds, and he dismisses nearly all of them as "splash screens with delusions". He means the original fork, **the Big Splash**: a nine-Port control program from about 1090. Three copies are known, and by an odd chance all three are now in this system.
-- His copy came from **Andros Telver**, a collector on Veneet, who sold it to him last year and took his own life a week later. "A melancholy man. I think he sold it to be rid of it."
+- The **Baltic build** came from **Andros Telver**, a collector on Veneet, who sold it to him last year and took his own life a week later. "A melancholy man. I think he sold it to be rid of it."
 - The second is held by **Tobiah Fenn**, caretaker of a closed *Ostrander Lithic* research station on **Kell**, Pankow's moon.
 - The third is held by **Dame Ottoline Kesh**, Vaderwall's consul on Pankow, who keeps it in the consulate vault at the downport and dislikes him.
 - He wants to know which build is genuine. He suspects his own is not.
@@ -66,7 +66,7 @@ While the crew is aboard, the *Ostrander Lithic* ore hauler ***Cutwater***, regi
 
 **What is odd**
 
-- The sealed core in Lukas "Prof" Corr's cabin gets warm the moment the *Cutwater* is made fast. It cools again when she undocks.
+- The sealed core in Lukas "Prof" Corr's cabin, silent since the dinner, starts its cooling fans the moment the *Cutwater* is made fast: a thin, steady whine anyone in the cabin can hear, as if the boards inside were working hard at something. The fans run down and stop when she undocks.
 - **Average (8+) Electronics (sensors) check (INT):** faint, regular radio noise is coming from the hauler's hold. It is structured, and it is not on any band a ship uses.
 - A young shuttle technician off the *Cutwater*, **Irena Sabel**, wanders over to the *Marginalia*'s airlock and looks at the ship for a long time. If approached she is friendly and vague and asks what they are carrying. See Chapter 3.
 - **Anan "Strata" Petrosyan-Wu** recognises the hauler's livery: Schaut, the posting they were refused in 1109.
@@ -122,4 +122,4 @@ The *Marginalia* lifts for the highport. Behind them, within hours, Tobiah Fenn 
 
 ---
 
-*Last updated: 2026-11-21*
+*Last updated: 2026-12-09*

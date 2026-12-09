@@ -707,3 +707,6 @@ body.index-page { background: #0f1115; color: #d0d3db; }
 .name-red  { color: #c0392b; }
 body.dark .name-blue { color: #6fa3ff; }
 body.dark .name-red  { color: #ff7b6b; }
+
+/* ── Fair Use notice on the index page ─────────────────────────── */
+.index-legal { margin-top: 14px; font-size: 11px; color: #6a6f7a; }

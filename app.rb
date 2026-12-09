@@ -27,10 +27,10 @@ SCENARIOS_DIR = File.join(__dir__, 'scenarios')
 #   TRAVELLER_PDF_DIR="/some/other/path" bundle exec ruby app.rb
 PDF_DIR_CANDIDATES = [
   ENV['TRAVELLER_PDF_DIR'],
-  'G:/My Drive/Games/Traveller/Traveller Mongoose',
-  'G:\\My Drive\\Games\\Traveller\\Traveller Mongoose',
-  '/mnt/g/My Drive/Games/Traveller/Traveller Mongoose',        # WSL-mounted G:
-  File.expand_path('~/Google Drive/Games/Traveller/Traveller Mongoose')
+  'G:/My Drive/Games/M-Z/Traveller/Traveller Mongoose',
+  'G:\\My Drive\\Games\\M-Z\\Traveller\\Traveller Mongoose',
+  '/mnt/g/My Drive/Games/M-Z/Traveller/Traveller Mongoose',    # WSL-mounted G:
+  File.expand_path('~/Google Drive/Games/M-Z/Traveller/Traveller Mongoose')
 ].compact
 
 def pdf_reference_dir
@@ -485,6 +485,7 @@ get '/' do
       <footer class="index-footer">
         To add a scenario: create a folder under <code>scenarios/</code>
         with a <code>meta.json</code> and a <code>docs/</code> subfolder.
+        <p class="index-legal">The Traveller game in all forms is owned by Mongoose Publishing. Copyright 1977 - 2026 Mongoose Publishing.</p>
       </footer>
     </div>
     <script src="/app.js"></script>

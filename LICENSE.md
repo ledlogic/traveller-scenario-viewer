@@ -27,7 +27,7 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 The scenario documents and images under scenarios/ are unofficial fan material,
 shared free for non-commercial play. They may not be sold or used commercially.
 
-The Traveller game in all forms is owned by Mongoose Publishing. Copyright 1977–2024
+The Traveller game in all forms is owned by Mongoose Publishing. Copyright 1977–2026
 Mongoose Publishing. Traveller is a registered trademark of Mongoose Publishing.
 Mongoose Publishing permits web sites and fanzines for this game, provided it contains
 this notice, that Mongoose Publishing is notified, and subject to a withdrawal of
