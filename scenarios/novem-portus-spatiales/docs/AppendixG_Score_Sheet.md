@@ -27,9 +27,9 @@ Under clause 7 the completion fee is lodged at the highport bank whatever happen
 
 ## G.2 — THE PORTS
 
-| Build | Native Ports found (of 3) |
+| Build | Native Ports found |
 |---|---|
-| Baltic build (I, IV, IX) | ☐ ☐ ☐ |
+| Baltic build (I, IV; IX is forged) | ☐ ☐ |
 | Kell build (II, V, VII) | ☐ ☐ ☐ |
 | Tessel build (III, VI, VIII) | ☐ ☐ ☐ |
 
@@ -144,4 +144,4 @@ For conventions that rank tables, add up the points below.
 
 ---
 
-*Last updated: 2026-12-07*
+*Last updated: 2026-12-20*

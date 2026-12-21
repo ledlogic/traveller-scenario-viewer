@@ -13,6 +13,25 @@ The corporation that governs both Pankow and Schaut, and the reason there is a B
 | **Quarrying since** | 1091, the year after Torvald's survey made contact |
 | **Allegiance** | An Imperial company, headquartered on an Imperial world, working a quarry on a Confederation world since 1112 |
 
+**Size.** In Imperial terms *Ostrander Lithic* is the smallest kind of corporation, one "restricted to a single world or small number of worlds within a few parsecs of each other" (TI:55): two worlds, one parsec apart. It sells across Magyar but owns nothing beyond the Pankow system and Schaut. It is no sector power and nothing like a megacorporation, rich enough that an Imperial interdiction of Schaut would ruin it, and small enough that a scandal on two worlds could finish it.
+
+**The look.**
+
+- **The mark:** a single white faceted crystal, a hexagonal prism cut on the slant, on working orange. Plain and industrial, the mark of a quarry company. It is, without anyone outside the board knowing it, a picture of a piece of the Lattice.
+- **The wordmark:** OSTRANDER LITHIC in heavy block capitals.
+- **Two faces.** The workers wear orange: orange coveralls, orange hull panels on the *Cutwater*, an orange-and-grey company town on Pankow Downport. The board wears dark grey and dines in the *Lithic Club*'s ancient wood, with no orange anywhere.
+- **The motto:** *"Cut true."* The workers say it as a joke about their bosses. Once the players know what is being cut, it reads very differently.
+
+**Scale.** The figures below are estimates for the referee, not canon.
+
+| | Figure | How it is reached |
+|---|---|---|
+| **Crystal hauled** | About 3,400 tons a year | The *Cutwater* carries 201 tons a run, every three weeks: about 17 runs a year |
+| **Revenue** | About BCr3 a year | Roughly a tenth of the raw block becomes finished premium substrate, about 340 tons of chips, at around MCr10 a ton; highport fees, fuel and yard work add a little more |
+| **Payroll** | About BCr1 a year | 70,000 people on Pankow at roughly an average lifestyle, around Cr1,200 a month each. A company town costs a great deal to keep alive |
+| **Assets** | About BCr10 to 15 | Mostly the class A highport and orbital yards; then the downport and company town, Glasshouse Station and the Cut, the *Cutwater*, and the closed Outstation 3 |
+| **People** | About 70,000 on Pankow, about seventy on Schaut | Schaut's population code is 1: Glasshouse Station's seventy-odd staff, who also crew the Cut, are all there is (§6.2) |
+
 **What it owns in play**
 
 | Asset | Where | Notes |
@@ -67,4 +86,4 @@ None of these is named in the scenario. Name them only if the players ask.
 
 ---
 
-*Last updated: 2026-12-09*
+*Last updated: 2026-12-20*
