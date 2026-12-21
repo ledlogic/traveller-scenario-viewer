@@ -11,7 +11,7 @@
 
 The morning after Kell, the highport's company traffic channel carries a brief notice: the caretaker of Outstation 3 has died in an accident, and the station is sealed pending inspection.
 
-- **Average (8+) Admin or Streetwise check (INT):** the *Annotated* logged a departure from Kell two hours after the *Marginalia* did, and is docked at the highport again.
+- **Average (8+) Admin or Streetwise check (INT), or Electronics (comms) for Teodor "Slipknot" Varga, who reads traffic logs out of habit:** the *Annotated* logged a departure from Kell two hours after the *Marginalia* did, and is docked at the highport again.
 - **Irena Sabel** is still on the highport while the *Cutwater* turns round. She finds one of them alone and says, quietly, "Don't keep it switched on near the hauler. It can hear itself." She will not explain. She seems surprised to have said it.
 - **Lukas "Prof" Corr, Average (8+) Electronics (computers) check (INT):** if the core is powered while the *Cutwater* is docked, the noise from her hold falls into a rhythm that matches the header of Port I.
 
@@ -19,7 +19,7 @@ The morning after Kell, the highport's company traffic channel carries a brief n
 
 ## 5.2 — SCENE 2: RENKE
 
-Before the job, Marguerite "Margin" Okafor-Lindh left a **backup image of the Baltic build** (a copy of its committed code, the only kind of copy anyone can make) with an old friend on the highport, the ship broker **Oda Renke**, as insurance.
+Before the job, Marguerite "Margin" Okafor-Lindh left a **backup image of the Baltic build** (a copy of its committed code, the only kind of copy anyone can make) with an old friend on the highport, the ship broker **Oda Renke**, as insurance. Making it broke the charter (F.2, clause 4): the inspection panel cannot export, so she had Yusra lift the casing seal one night and copy the committed code through the service port behind it, then seal it again. Baltic learns of the breach the moment he finds the image in Renke's safe, which is how he knew where to look, and it gives him every excuse he needs to void the charter.
 
 **What they find**
 
@@ -31,7 +31,7 @@ Before the job, Marguerite "Margin" Okafor-Lindh left a **backup image of the Ba
 
 - **Average (8+) Investigate check (1D hours, INT):** Renke let her killer in. Two cups on the desk. She knew him, or he was expected.
 - **Difficult (10+) Streetwise check (INT):** a man from a private yacht was on the brokers' ring last night. "The kind you'd lend money to." The *Annotated* was back from Kell by then; Cade could have made the round trip and been on the ring in time.
-- **Average (8+) Medic check (EDU):** a single contact stunner burn at the neck, then asphyxiation. Careful work.
+- **Average (8+) Medic check (EDU), a job for Anan "Strata" Petrosyan-Wu:** a single contact stunner burn at the neck, then asphyxiation. Careful work.
 
 **If they confront Baltic about Fenn or Renke:** he says, "How dreadful," and returns to the subject of the Ports. He is not bothered at all. Let the players notice.
 
@@ -70,6 +70,8 @@ Before the job, Marguerite "Margin" Okafor-Lindh left a **backup image of the Ba
 
 ## 5.4 — SCENE 4: THE VAULT FLOODS
 
+**Dmitra "Brick" Aguilar, or anyone watching the exits, Average (8+) Recon check (INT), as they go down to the vault:** the vault has one door, sealed from a panel out in the hallway, and the only breather mask inside is the one on Kesh's chair. A traveller who notices keeps their own mask in hand. When the gas comes, they and anyone beside them are masked before it reaches them, and Cade cannot catch them from behind.
+
 As the comparison finishes:
 
 - **The ambush.** Whoever is nearest the door is hit from behind with a stunner (**Cade: Gun Combat (energy) 2, DEX +1; 2D+3, Stun**). If the group is too alert for this, Cade stays out of sight in the hallway.
@@ -79,7 +81,7 @@ As the comparison finishes:
 
 **The gas, by the book.** Treat the flooded vault as Atmosphere 2, Very Thin and Tainted, the same air as Schaut. A breather mask combines a respirator and a filter and protects fully (CR22:119, CR22:250). A traveller without one takes 1D damage from the taint (CR22:250); the suppressant is a heavy dose, so apply it every minute. A stunned or unconscious traveller cannot fit their own mask, but anyone beside them can do it for them.
 
-**Getting out.** The door is sealed from the hallway, and only Kesh's identity opens it from inside. The obvious move is to hold her chip to the reader. It fails: the suppressant has corrupted it, and the reader rejects it as unknown. The only other copy of Kesh's identity has already erased itself. The travellers must override the panel with an **Average (8+) Electronics (computers) or Mechanic check (1D minutes, INT)**, with the gas rule above running for anyone unmasked.
+**Getting out.** The door is sealed from the hallway, and only Kesh's identity opens it from inside. The obvious move is to hold her chip to the reader. It fails: the suppressant has corrupted it, and the reader rejects it as unknown. The only other copy of Kesh's identity has already erased itself. The travellers must override the panel with an **Average (8+) Electronics (computers) or Mechanic check (1D minutes, INT)**, with the gas rule above running for anyone unmasked. Yusra "Torque" Halvard, with Mechanic 3, is the one to do it.
 
 **Afterwards** it looks like an old Vaderwall system failing in an old house. The vault's access log is keyed to Kesh's identichip, and with the chip corrupted the log cannot say who was inside or when. The only record that the travellers were in the vault is their own word, and Cade's.
 
@@ -134,7 +136,7 @@ She has chartered the highport's observation lounge for the evening and is stagi
 
 **Player options**
 
-- **Take the core first:** an opposed **Stealth** or **Deception** check against the Recension's ushers (skill 0), before Baltic arrives. If they succeed, Baltic reaches Schaut with six native Ports and only an image of the other three. He will run it anyway, and it will go worse (Appendix D, §D.5).
+- **Take the core first:** an opposed **Stealth** or **Deception** check against the Recension's ushers (skill 0), before Baltic arrives. If they succeed, Baltic reaches Schaut with six native Ports and only an image of the other three. He will run it anyway: he loads the image onto fresh Schaut-grade boards pulled from the *Annotated*'s own processors and boots it new. It runs, but with none of the twenty-two years of drift, and it will go worse (Appendix D, §D.5). It is also why the *Annotated* will not start afterwards (Appendix C, §C.2).
 - **Confront Baltic here:** he will talk. He is still friendly. He explains that the builds are "a salutation" and that he intends to be the one who delivers it. Cade is armed with an autopistol and a stunner. Baltic will not fight; he will leave.
 - **Follow him:** the *Annotated* undocks for the jump point within the hour. See §5.6.
 
@@ -157,4 +159,4 @@ The travellers know:
 
 ---
 
-*Last updated: 2026-12-07*
+*Last updated: 2026-12-20*

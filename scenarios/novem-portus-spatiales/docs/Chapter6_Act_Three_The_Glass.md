@@ -10,6 +10,7 @@
 The *Marginalia* comes out of jump to find Schaut's radio sky full. The noise from the flats is no longer faint. It is every Port header in sequence, over and over, with a gap where the ninth should be.
 
 - **Glasshouse Station** does not answer hails. The *Annotated* is on the apron.
+- **Teodor "Slipknot" Varga, Average (8+) Pilot (spacecraft) check (DEX):** setting down with no tower, the radio sky screaming and the instruments chattering. On a failure the *Marginalia* lands hard at the edge of the flats, a kilometre's walk from the station in breather masks.
 - **Electronics on approach:** every hour on or near Schaut, roll on the **Answer Table** (Appendix D, §D.4).
 - **Outside:** very thin, tainted air. Breather masks at all times. Atmosphere 2 calls for both a respirator and a filter, which a breather mask combines (CR22:119, CR22:250). A traveller who breathes the tainted air without one takes 1D damage every few minutes (CR22:250).
 
@@ -53,8 +54,24 @@ The *Marginalia* comes out of jump to find Schaut's radio sky full. The noise fr
 Three rooms under the mast:
 
 1. **The outer room.** Baltic's cases, a folding table, a half-finished meal. Cade, at the door.
-2. **The antenna room.** The old survey transmitter, rewired. Nine board slots on a bench, eight filled with boards from three builds, the ninth with a board from the Baltic core. Baltic is here.
+2. **The antenna room.** The old survey transmitter, rewired. Nine board slots on a bench: eight filled with the true native boards from all three builds, the ninth with the forged Port IX from the Baltic core. Baltic is here.
 3. **The sealed room.** A welded hatch behind the transmitter rack, marked in Torvald's hand: **IX**. Nobody has opened it since 1094.
+
+**The working set on the bench.** For quick reference, this is what Baltic has slotted, and where each board came from (Appendix A, §A.3):
+
+| Slot | Port | Board from | Kind | How it got here |
+|---|---|---|---|---|
+| I | Listen | Baltic build | **N** | The Baltic core, retaken at the Recension (§5.5) |
+| II | Carrier | Kell build | **N** | Cut from Outstation 3's rack on the hot-swap rig (§4.6) |
+| III | Key | Tessel build | **N** | Pulled from Kesh's vault on the hot-swap rig (§5.4) |
+| IV | Door | Baltic build | **N** | The Baltic core (§5.5) |
+| V | Turn | Kell build | **N** | Outstation 3 (§4.6) |
+| VI | Weigh | Tessel build | **N** | Kesh's vault (§5.4) |
+| VII | Yield | Kell build | **N** | Outstation 3 (§4.6) |
+| VIII | Witness | Tessel build | **N** | Kesh's vault (§5.4) |
+| IX | Name | Baltic build | **F** | The Baltic core: Torvald's forgery. The true IX is the crystal behind the hatch marked **IX** (§6.6) |
+
+Eight true Ports and one forgery: that is why the handshake works and is not what Baltic wanted (§6.4). Placing the crystal in slot IX completes the set honestly (§6.6, Regard +3). If the travellers kept the core at the Recension (§5.5), slots I, IV and IX hold boards cut from an image instead, and the handshake goes worse (Appendix D, §D.5). Track the boards on the score sheet (Appendix G, §G.3).
 
 **Cade** will hold the door as long as he is being paid and Baltic is giving orders. Statistics in Chapter 3.
 
@@ -128,6 +145,9 @@ The Lattice is bitter, not mad. It wants three things, in this order: the cuttin
 
 Director Vesk will try to collapse the Cut face on the densest part of the Lattice. Twelve charges will not kill a mind the size of a continent. They will kill the part of it that has learned to talk, and convince the rest. **Regard drops to 0.** Stopping him: he has four guards and no stomach for it; an **Average (8+) Persuade, Leadership or Advocate check** turns the guards.
 
+- **Finding the charges. Teodor "Slipknot" Varga, Average (8+) Electronics (sensors) check (INT):** from the *Marginalia* or a hand scanner, he picks out the twelve detonators' carrier signals in the Cut. Knowing where they are gives DM+2 to any attempt to stop the blast.
+- **Facing Vesk. Dmitra "Brick" Aguilar:** the 1112 switch stranded her homeworld, Otha, and Vesk's company did it. She is the natural one to stand in front of him and his four guards. Her **Average (8+) Tactics (military) check (INT)** sets them up for the Persuade, Leadership or Advocate check, as the first step of a task chain (CR22:63).
+
 ---
 
 ## 6.7 — ENDINGS
@@ -149,4 +169,4 @@ Director Vesk will try to collapse the Cut face on the densest part of the Latti
 
 ---
 
-*Last updated: 2026-12-07*
+*Last updated: 2026-12-20*

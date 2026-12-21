@@ -71,10 +71,11 @@ Terms invented for this scenario, in the order the players will meet them.
 | **Schaut-grade** | Processor substrate cut from Schaut's white crystal flats by *Ostrander Lithic* and finished into chips in the Pankow yards. The trade sells it as premium, the expensive kind. Nobody outside the company knows that every Schaut-grade chip is a living piece of the Lattice, still faintly awake and faintly connected to the rest of it, wherever it ends up. The builds run on it, and on Schaut the Lattice can reach any device that contains it (Appendix D, §D.4). |
 | **Build** | One complete copy of Torvald's nine-Port control program together with the hardware it runs on: nine Schaut-grade boards, one per Port, kept powered. A build is a running machine, not a file (Appendix A, §A.1). |
 | **Torvald Builds** | Thousands of forks of a nine-Port program Dr. Ilse Torvald wrote around 1090. Nearly all of them are junk. |
-| **The Big Splash** | Developers' name for the original fork. Three copies exist, all in the Pankow system. Most take the name for a joke about splash screens. |
+| **The Big Splash** | Developers' name for the original fork: Torvald's 1094 release, minor version 45, named **For an Angel** and known affectionately as ".45". Those who know it count it an **e-werk**, a total work: a manifesto of digital technology that is also philosophy, literature, music and computer science (Appendix A, §A.1). Three copies exist, all in the Pankow system. Most take the name for a joke about splash screens. |
 | **Port** | One of the nine pieces of a build, I to IX. Capital P; a starport is always called a starport. |
 | **Native (N) and imitation (T) Ports** | Native Ports are transcriptions of the Lattice's own signal. Imitations are Torvald's own code, written to fill the gaps. Each build holds three native Ports (Appendix A). |
 | **Ref hash ID** | The author stamp in every Port header and every commit. The registry shows three registered identities for Torvald, male, female and neuter; the neuter one is the Lattice. |
+| **Merkle tree** | A fingerprint of a build's committed code: one hash per Port, combined up to a single root hash. Matching roots mean identical code; comparing branches shows which Ports differ. It covers committed code only, never the running program (Appendix A, §A.1). |
 | **Running build** | A build that has run without a break since 1094. It has drifted far from its committed code and exists only while its Schaut-grade hardware keeps power (Appendix A, §A.2). |
 | **The Lattice, the Glass** | The silicon intelligence that is Schaut's crystal flats. Staff call the ground the Glass (Appendix D). |
 | **Regard** | The 0 to 9 track of what the Lattice decides about the travellers in Act Three, which sets the ending (Appendix D, §D.5). |
@@ -126,4 +127,4 @@ World data is in Appendix B; ships are in Appendix C.
 
 ---
 
-*Last updated: 2026-12-09*
+*Last updated: 2026-12-18*

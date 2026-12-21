@@ -23,18 +23,21 @@
 
 Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccentrically dressed, and he is delighted by every one of them. He has read Lukas "Prof" Corr's appraisal of the Henneker navigation tables (below). He knows the *Marginalia*'s tonnage, 200 tons, a Type A Free Trader with 81 tons of cargo space (Appendix C, §C.1), and mentions it before anyone has told him.
 
-**The Henneker navigation tables.** A set of jump-plot tables compiled around 1040 by a Scout navigator named Henneker for the shallow-gravity routes through Voyager subsector. They were copied, patched and resold for decades, and by the 1100s hundreds of "original" copies were in circulation. A collector on Vaderwall paid Lukas to appraise one; working from its commit history, he proved it was a later rework with Henneker's name added, and his appraisal ran in a small trade journal. It is the best work he has done, and almost nobody read it. Baltic did. When he quotes it, the crew learns why he wanted Lukas: for telling a true copy from a reworked one, which is exactly what this job needs.
+**Dinner.** He orders for the table, and orders each traveller their favourite dish: not something they would like, but the one they have eaten most often over the past year, in whatever port. He is right every time. The waiters come and go without interrupting; plates arrive and vanish, glasses are filled, and the conversation never once breaks. It is all very smooth, and it means he has been looking into each of them for a year.
+
+**The table becomes a map.** When the meal is over, Baltic makes a slight, almost imperceptible gesture, and the staff remove all of the silverware and remaining dishes, pulling the travellers' 1,000+ weave cloth napkins away mid-wipe. The tablecloth is drawn into the corners by an air vacuum system, and a glossy glass screen across the whole huge table shimmers into a starfield: the Pankow system, with Pankow and its highport, the moon Kell, and the jump-lane toward Schaut. As he talks, Baltic touches each place he names, and it brightens under his finger.
+
+**The Henneker navigation tables.** A set of jump-plot tables compiled around 1040 by a Scout navigator named Henneker for the shallow-gravity routes through Voyager subsector, where small worlds and dim stars put the 100-diameter jump limit close in (CR22:157) and a ship saves days getting clear. They were copied, patched and resold for decades, and by the 1100s hundreds of "original" copies were in circulation. A collector on Vaderwall paid Lukas to appraise one; working from its commit history, he proved it was a later rework with Henneker's name added, and his appraisal ran in a small trade journal. It is the best work he has done, and almost nobody read it. Baltic did. When he quotes it, the crew learns why he wanted Lukas: for telling a true copy from a reworked one, which is exactly what this job needs.
 
 **What he tells them**
 
-- **Dinner.** He orders for the table, and orders each traveller their favourite dish: not something they would like, but the one they have eaten most often over the past year, in whatever port. He is right every time. The waiters come and go without interrupting; plates arrive and vanish, glasses are filled, and the conversation never once breaks. It is all very smooth, and it means he has been looking into each of them for a year.
-- There are thousands of Torvald Builds, and he dismisses nearly all of them as "splash screens with delusions". He means the original fork, **the Big Splash**: a nine-Port control program from about 1090. Three copies are known, and by an odd chance all three are now in this system.
+- There are thousands of Torvald Builds, and he dismisses most of them as "splash screens with delusions about vector storage". He means the original fork, **the Big Splash**: a nine-Port control program from about 1090. Three copies are known, and by an odd chance all three are now in this system.
 - The **Baltic build** came from **Andros Telver**, a collector on Veneet, who sold it to him last year and took his own life a week later. "A melancholy man. I think he sold it to be rid of it."
 - The second is held by **Tobiah Fenn**, caretaker of a closed *Ostrander Lithic* research station on **Kell**, Pankow's moon.
 - The third is held by **Dame Ottoline Kesh**, Vaderwall's consul on Pankow, who keeps it in the consulate vault at the downport and dislikes him.
 - He wants to know which build is genuine. He suspects his own is not.
 
-**What he hands over:** a sealed, armoured portable core holding the **Baltic build**, running, a letter of credit, and the signed charter (handout, Appendix F, §F.2). He is very particular about one thing: the core has never been switched off, and it must not be. It has a backup power cell good for 72 hours away from ship or station power, and no backup storage at all. If it loses power, his copy is gone (Appendix A, §A.2).
+**What he hands over:** a sealed, armoured portable core holding the **Baltic build**, running, a letter of credit, and the signed charter (handout, Appendix F, §F.2). He is very particular about one thing: the core has never been switched off, and it must not be. It has a backup power cell good for 72 hours away from ship or station power, and no backup storage at all. If it loses power, his copy is gone (Appendix A, §A.2). Set into the casing is a small **inspection panel**, a screen and keypad, the same screen that shows Port IX's splash. It pages through each Port's header, ref hash ID, Merkle leaf and commit history, and shows the code line by line. It cannot write, export or connect to anything. Baltic taps it once: *"Read it all you like. You may not copy it."*
 
 **What he does not say:** that his yacht, the *Annotated*, is docked two rings away, and that he means to be wherever they are.
 
@@ -50,13 +53,13 @@ Baltic hosts. He is fifty-eight, silver-haired, immaculately and slightly eccent
 
 ## 4.2 — SCENE 2: A FIRST LOOK AT THE BALTIC BUILD
 
-Aboard the *Marginalia* at her berth, Lukas "Prof" Corr and anyone helping can examine the core.
+Aboard the *Marginalia* at her berth, Lukas "Prof" Corr and anyone helping can examine the core through its inspection panel (§4.1). Nothing leaves the core except what they read: the players' marks on the paper grid, Lukas's notebooks, and what his wafer jack and database record, ref hashes, Merkle leaves and commit dates, fingerprints of the code and never the code itself. That is how the builds are compared later without ever being connected.
 
 - **Lukas "Prof" Corr, first look:** he has appraised a dozen Torvald forks and every one was junk, and his database holds all their commit histories. **Average (8+) Electronics (computers) check (1D hours, EDU), DM+2 for Corr:** this one isn't. Its commit history runs straight back to 1094 without a single later developer's commit. It is the Big Splash.
 - **Reading the commits (Appendix A, §A.2):** the T Ports have long, chatty commit histories; the three neuter Ports each arrived in a single commit with no message at all.
 - **Average (8+) Electronics (computers) check (1D hours, EDU):** nine Ports, numbered I to IX, each with a ref hash ID in its header. The registry attributes all nine to Torvald, under three *registered* identities. Six Ports carry one of two human identities, one recorded as male and one as female. Three (I, IV and IX) carry an identity with no gender recorded at all.
 - **Difficult (10+) Electronics (computers) check (1D hours, INT):** those three neuter Ports are *different* underneath. Their ref hash validates, but the code inside is not written the way a person writes. No comments, no structure, no wasted instructions.
-- **Yusra "Torque" Halvard, Routine (6+) Mechanic check:** the core's processors are Schaut-grade substrate, the expensive kind. "Somebody paid a lot to run an old program." Its uptime counter reads twenty-two years.
+- **Yusra "Torque" Halvard, Routine (6+) Mechanic check:** the core's processors are Schaut-grade substrate, the expensive kind. "Somebody paid a lot to run an old program." Its chronometer reads twenty-two years.
 
 Hand out the blank grid from Appendix A and let the players mark the Baltic column. If anyone tries to debug a single Port, or asks why nobody has, see Appendix A, §A.7 and §A.8.
 
@@ -85,6 +88,14 @@ While the crew is aboard, the *Ostrander Lithic* ore hauler ***Cutwater***, regi
 
 **Kell** is Pankow's single moon: airless grey rock a few hours out at the *Marginalia*'s Thrust 1. Vacc suits outside; the station itself is pressurised and has a docking tube.
 
+**On the way out, Teodor "Slipknot" Varga, Average (8+) Electronics (sensors) check (INT):** the *Marginalia*'s sensor DM applies (Appendix C, §C.1). A small wedge-shaped hull is holding station well behind them, running dark. It does not close and does not hail. It is the *Annotated*, following them to Kell, and it will be on the second pad when they come back through the docking tube (§4.5).
+
+**If they hail her,** Baltic answers himself, after a pause just long enough to be rude, voice only:
+
+> *"My dear friends, how observant of you. Do forgive an old man his nerves; I could not bear to wait on the highport while my property went visiting. Carry on exactly as you were. I shan't be in the way. You won't even know I'm there."*
+
+He will not say more, will not turn back, and will not explain why a scholar's yacht is running dark. A **Difficult (10+) Electronics (comms) check (INT)** catches a second voice in the background before the channel closes, low and short: Cade, asking whether to keep the distance. If they push, Baltic simply stops answering.
+
 **Research Outstation 3**, run by *Ostrander Lithic*, closed in 1095. Fenn, once Torvald's junior technician, stayed on as caretaker and never left. The station is a half-buried run of laboratory units, most of them dark. He keeps one room powered: the machine room holding the **Kell build**.
 
 **Neural.AI image prompt (the station):** *A small abandoned research outpost half-buried in the wall of a crater on an airless grey moon: a low run of boxy prefabricated laboratory modules sunk into the dusty rock, two cratered landing pads with faded markings, a flexible docking tube reaching toward a small boxy trader settling onto one pad. Every window dark except one, glowing a faint cold white. A large brown, dry planet hangs low on the black horizon. Harsh shadows, no atmosphere, dust on everything. Realistic science fiction, worn industrial design, 1980s hard sci-fi aesthetic, cinematic wide shot, no text, no logos.*
@@ -99,6 +110,8 @@ While the crew is aboard, the *Ostrander Lithic* ore hauler ***Cutwater***, regi
 - She made three copies deliberately, "so that it would take three people who trusted each other. She did not think there would ever be three."
 - She did not die in a laboratory fire. He does not know how she died.
 - The machine room has been noisier this past week. Since about the day the *Marginalia* took the charter.
+
+**Why the machine room is noisier.** The Kell build's native boards, II, V and VII, are cut Schaut crystal, and like every piece of the Lattice they are faintly awake and faintly connected to every other piece (Appendix D). Until the charter the Baltic build sat sealed in Baltic's keeping. Since that day its core has ridden aboard the *Marginalia*, whose Schaut-grade sensor boards make the ship a good antenna (Appendix C, §C.1). The two builds' native Ports have been within reach of each other ever since, and the Kell rack works harder for it: its cooling fans run louder. When the *Marginalia* sets down on Kell's pad, the machine room's fans rise to a steady whine. Fenn notices, and says it has never done that before. Anyone who heard the core's fans when the *Cutwater* docked (§4.3) knows the sound. It is the first sign that the Ports answer each other, which is what the handshake on Schaut depends on.
 
 **Checks**
 
@@ -145,4 +158,4 @@ The Kell boards stay aboard the *Annotated* through Act Two, travel to Schaut, a
 
 ---
 
-*Last updated: 2026-12-09*
+*Last updated: 2026-12-20*

@@ -7,6 +7,10 @@
 
 **Forks and the Big Splash.** Since 1094 the Torvald Builds have been copied, adapted and experimented on across hundreds of systems, and thousands of forks now circulate. Almost nobody could work out what the code was for, so most forks were cut down into rudimentary programs that do what their splash screens suggest and nothing more. A handful of senior developers know that one fork is different: the original nine Ports that Torvald seeded herself. They call it **the Big Splash**. Most developers who hear the name take it for a joke about the 1090s' resurgent software fashion for splash screens. It is a warning about what happens when all nine are run together.
 
+**Release .45, "For an Angel".** The Big Splash is Torvald's last release, tagged in 1094 as minor version **45**. Developers who know it call it simply ".45", affectionately, the way old hands name a favourite release. Its release tag carries a name, **For an Angel**. Nobody outside the three builds' keepers has wondered who the angel was. Every fork in circulation descends from .45, so finding the tag proves nothing on its own; the junk forks carry it too.
+
+**An e-werk.** Among those who have read it closely, .45 is counted an **e-werk**: an electronic total work, in the old sense of a work that joins every art into one. It is at once a manifesto of digital technology and a work of philosophy, literature, music and computer science. Its comments read as essays; its commit messages as a diary; its Port headers, chanted, keep time like a score; its splash screens are a cycle of nine drawings; and its code is beautiful enough that developers study it for the craft alone. That is why the Big Splash has collectors, a society that chants it, and a scholar willing to kill for it. None of them knows that the parts they most admire, the music in the headers and the strangeness in the structure, are the parts Torvald did not write.
+
 The three copies in the Pankow system are the Big Splash. Each is named in its own way, after its owner, its moon or its house:
 
 | Build | Named after | Custodian | Location |
@@ -33,6 +37,12 @@ Each is nine Ports, I to IX, and each Port is one of two kinds:
 - The **male and female identities** are Torvald's own. She used both on her imitation (T) Ports, so the scattered copies would look like the work of unconnected authors.
 - The **neuter identity** is on every native (N) Port. It is not Torvald. It is the Lattice, which signed in her name because hers was the only name it had been given.
 - The **forged Port IX** in the Baltic build carries the neuter ref hash, copied by Torvald onto her own code.
+
+**Merkle trees.** Every build also carries a Merkle tree: a fingerprint of its committed code. Each Port's code, without its header, is hashed; those nine hashes are the tree's leaves; pairs of hashes are hashed together up to a single **root hash** for the whole build. Two builds with the same root have identical committed code. If the roots differ, comparing the tree branch by branch shows which Ports differ in a few steps, without reading a line of code. Torvald's T copies of any one Port are identical in every build that holds one, so their leaves match.
+
+- **What it shows.** Compared leaf by leaf, the Baltic and Kell trees differ at Ports I, II, IV, V and VII: every Port where one build has an N. It does not say which side is N; that still takes the ref hashes and the Difficult (10+) reading.
+- **What it gives away.** Port IX's leaf is the same in all three builds. The Baltic IX carries the neuter ref hash, but its header is not part of the leaf, and its code is Torvald's T code, the same as the Kell and Tessel IX. It is the only "native" Port whose leaf matches a T copy. That is the forgery, found by arithmetic rather than by eye.
+- **What it cannot show.** A root hash covers only committed code. The running program has drifted for twenty-two years and cannot be hashed (§A.2), so a matching root proves the committed code is the Big Splash and says nothing about what is actually running.
 
 **Splash screens.** Splash screens were the 1090s' resurgent software fashion: an old idea revived, until almost every program, even a command-line one, opened with a drawing. Nobody in 1116 finds it odd that each Port draws one when it runs. Torvald drew them all as mnemonics. The images differ slightly between the T and N versions of the same Port. Only three are drawn as handouts: Port III, the Key, Port IV, the Door, and Port IX, the Tower; the other six are described in words. In the N Door the door stands open; in the T Door it is bricked up. In the T Key a figure holds the key in one hand, poised over a keyboard. In the N Key the key hangs on a cord at the figure's neck, and both hands are free over a mouse and digitising pad. Torvald always worked at the keyboard and disliked the mouse, so anyone who knew her habits sees at once that she would not have drawn the N version that way. Port IX's tower is the same in every build, the forged IX included, because Torvald drew the forgery herself.
 
@@ -71,7 +81,7 @@ A program in 1116 carries three layers of its authors' handwriting, and the Big 
 |---|---|---|---|---|---|
 | I | Listen | A figure with a finger to its lips | **N** | T | T |
 | II | Carrier | A walker on a road with no end | T | **N** | T |
-| III | Key | A hand holding a key | T | T | **N** |
+| III | Key | A figure with a key, seated at a computer | T | T | **N** |
 | IV | Door | A seated figure before a door | **N** | T | T |
 | V | Turn | A wheel with nine spokes | T | **N** | T |
 | VI | Weigh | A balance with one empty pan | T | T | **N** |
@@ -79,7 +89,7 @@ A program in 1116 carries three layers of its authors' handwriting, and the Big 
 | VIII | Witness | An open eye over a plain | T | T | **N** |
 | IX | Name | A tower under two moons | **F** | T | T |
 
-**F** is the forgery: Torvald's imitation, dressed to pass as native. The true IX is the crystal in the sealed room on Schaut (Chapter 6, §6.6).
+**F** is the forgery: Torvald's imitation, dressed to pass as native. The true IX is the crystal in the sealed room on Schaut (Chapter 6, §6.6). Its Merkle leaf matches the T leaves for Port IX in the other two builds, which gives players a second route to the forgery besides the identical splash screen (§A.1).
 
 ---
 
@@ -95,6 +105,8 @@ A program in 1116 carries three layers of its authors' handwriting, and the Big 
 | Spot that Baltic IX is forged, from the code alone | Formidable (14+) Electronics (computers) (1D hours, INT) |
 | Spot that Baltic IX is forged, from its commit message, using Lukas "Prof" Corr's database | Difficult (10+) Electronics (computers) (1D hours, EDU): it is the only native Port with a message (§A.2) |
 | Trace a build's commit history back to 1094 | Average (8+) Electronics (computers) (1D hours, EDU); DM+2 with Lukas "Prof" Corr's database |
+| Compare two builds' Merkle trees, and find which Ports differ | Average (8+) Electronics (computers) (1D hours, EDU); DM+2 for Lukas "Prof" Corr, whose database holds Merkle roots for every fork he has appraised |
+| Spot that Baltic IX is forged, from its Merkle leaf matching the T copies | Difficult (10+) Electronics (computers) (1D hours, INT), once two builds' trees have been compared; Average (8+) for Lukas "Prof" Corr |
 | Spot it with all three grids completed | Difficult (10+): IX is the only N Port whose image is *identical* to the T versions |
 | Spot it after reading Kesh's page | Automatic: "I have kept the ninth to myself" |
 
@@ -387,4 +399,4 @@ Each Port's splash screen as a 1090s terminal would draw it. Use them as quick h
 
 ---
 
-*Last updated: 2026-12-09*
+*Last updated: 2026-12-20*
