@@ -334,6 +334,7 @@ def render_shell(opts = {})
         <div class="topbar-right">
           #{opts[:reader_href] ? "<a class=\"topbar-refs\" href=\"#{opts[:reader_href]}\" title=\"Plain reading mode, no sidebar\">Reader</a>" : ''}
           #{opts[:characters_href] ? "<a class=\"topbar-refs\" href=\"#{opts[:characters_href]}\" title=\"One character at a time, ready to print\">Characters</a>" : ''}
+          #{opts[:edit_href] ? "<a class=\"topbar-refs\" href=\"#{opts[:edit_href]}\" title=\"View and edit this document's markdown\">Edit</a>" : ''}
           <a class="topbar-refs" href="/references" title="Rulebook PDF reference library">References</a>
           <button id="refresh-btn" title="Auto-refresh: click to cycle Off, 15 sec, 1 min, 5 min">⟳ Off</button>
           <button id="print-btn">⎙ Print</button>
@@ -808,6 +809,7 @@ get '/s/:slug/:filename' do
     print_title:       label,
     reader_href:       "/s/#{s['slug']}/#{filename}/reader",
     characters_href:   characters_href(s, filename),
+    edit_href:         EDIT_ENABLED ? "/s/#{s['slug']}/#{filename}/edit" : nil,
   )
 end
 
@@ -911,4 +913,257 @@ class UploadWatcher
       say "  [#{slug}] prune: removed #{unlisted.size} unlisted file(s)"
     end
   end
+end
+
+# ── Edit mode: view and edit a document's markdown in the browser ──────
+# Enabled by default only when running locally. On Heroku (PORT set) it is
+# off unless ALLOW_EDIT=1, so a deployed viewer stays read-only.
+# Each save keeps the previous version in scenarios/<slug>/.backups/.
+# Note: a later zip upload overwrites docs with the zip's copies, so send
+# edited files back to wherever the zips are built before the next upload.
+EDIT_ENABLED = ENV.key?('ALLOW_EDIT') ? ENV['ALLOW_EDIT'] == '1' : !ENV['PORT']
+
+helpers do
+  # Resolves a doc for editing: must be a .md file inside the scenario's docs/.
+  def editable_doc(slug, filename)
+    halt 403, 'Editing is turned off on this server' unless EDIT_ENABLED
+    s = load_scenarios[slug]
+    halt 404, 'Scenario not found' unless s
+    halt 400, 'Bad filename' if filename.include?('/') || filename.include?('\\') || filename.include?('..')
+    halt 400, 'Not a markdown file' unless filename.end_with?('.md')
+    path = File.join(s['docs_dir'], filename)
+    halt 404, 'Document not found' unless File.exist?(path)
+    [s, path]
+  end
+
+  def doc_version(path)
+    File.mtime(path).to_f.to_s
+  end
+end
+
+# Raw markdown, as plain text
+get '/s/:slug/:filename/raw' do
+  s = load_scenarios[params[:slug]]
+  halt 404, 'Scenario not found' unless s
+  filename = params[:filename]
+  halt 400, 'Bad filename' if filename.include?('/') || filename.include?('..') || !filename.end_with?('.md')
+  path = File.join(s['docs_dir'], filename)
+  halt 404, 'Document not found' unless File.exist?(path)
+  content_type 'text/plain', charset: 'utf-8'
+  File.read(path, encoding: 'utf-8')
+end
+
+# Live preview of unsaved markdown
+post '/s/:slug/:filename/preview' do
+  editable_doc(params[:slug], params[:filename])
+  content_type 'text/html', charset: 'utf-8'
+  colorize_names(Kramdown::Document.new(params[:content].to_s, input: 'GFM').to_html)
+end
+
+# Save
+post '/s/:slug/:filename/save' do
+  s, path = editable_doc(params[:slug], params[:filename])
+  content_type 'application/json'
+
+  # Refuse if the file changed on disk since the editor loaded it
+  # (another tab, or the upload watcher syncing a zip).
+  if params[:version].to_s != doc_version(path)
+    status 409
+    return { ok: false, error: 'This document changed on disk since you opened it. Copy your text, reload the editor, and apply your changes again.' }.to_json
+  end
+
+  old  = File.binread(path).force_encoding('utf-8')
+  text = params[:content].to_s.gsub("\r\n", "\n")       # browsers send CRLF from textareas
+  text = text.gsub("\n", "\r\n") if old.include?("\r\n") # keep the file's own line endings
+
+  backups = File.join(s['dir'], '.backups')
+  FileUtils.mkdir_p(backups)
+  stamp = Time.now.strftime('%Y%m%d-%H%M%S')
+  File.binwrite(File.join(backups, "#{File.basename(path, '.md')}.#{stamp}.md"), old)
+
+  tmp = "#{path}.tmp"
+  File.binwrite(tmp, text)
+  File.rename(tmp, path)
+
+  { ok: true, version: doc_version(path), saved_at: Time.now.strftime('%H:%M:%S') }.to_json
+end
+
+# The editor page: markdown on the left, live preview on the right
+get '/s/:slug/:filename/edit' do
+  s, path = editable_doc(params[:slug], params[:filename])
+  filename = params[:filename]
+  raw  = File.read(path, encoding: 'utf-8').gsub("\r\n", "\n")
+  esc  = ->(x) { Rack::Utils.escape_html(x.to_s) }
+  base = "/s/#{s['slug']}/"
+  docs = s['docs'] || []
+  meta = docs.find { |d| d['file'] == filename }
+  label = meta ? meta['label'] : filename.sub('.md', '').gsub('_', ' ')
+  accent = s['color'] || '#c8a96e'
+
+  content_type 'text/html'
+  <<~HTML
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit: #{esc.(label)} - #{esc.(s['title'])}</title>
+    <base href="#{base}">
+    <style>
+      :root { --accent: #{accent}; color-scheme: light; }
+      body.dark { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; }
+      body { display: flex; flex-direction: column; background: #f5f4f0; color: #1a1a1a; font: 14px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, sans-serif; }
+      header { display: flex; align-items: center; gap: 10px; padding: 8px 14px; background: #13151a; color: #d8dae0; flex-shrink: 0; }
+      header .title { color: var(--accent); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      header .file { color: #777; font-size: 12px; }
+      header .spacer { flex: 1; }
+      header a, header button { font: inherit; font-size: 13px; color: #8a8f9a; background: none; border: 1px solid #2a2d35; border-radius: 4px; height: 28px; padding: 0 12px; text-decoration: none; display: inline-flex; align-items: center; cursor: pointer; }
+      header a:hover, header button:hover { color: #e0e2e8; border-color: var(--accent); }
+      header button.primary { color: #14161a; background: var(--accent); border-color: var(--accent); font-weight: 600; }
+      header button.primary:disabled { opacity: .45; cursor: default; }
+      #status { font-size: 12px; color: #8a8f9a; min-width: 9em; text-align: right; }
+      #status.dirty { color: #e0a040; }
+      #status.error { color: #ff7b6b; }
+      main { flex: 1; display: flex; min-height: 0; }
+      #src { flex: 1; resize: none; border: 0; border-right: 1px solid #ddd9d0; padding: 16px 18px; margin: 0; font: 13px/1.55 'Fira Code', Consolas, 'Courier New', monospace; background: #fff; color: inherit; outline: none; tab-size: 2; }
+      #preview { flex: 1; overflow-y: auto; padding: 24px 32px 60px; background: #fff; font-family: Georgia, 'Times New Roman', serif; }
+      #preview h1, #preview h2, #preview h3, #preview h4 { font-family: -apple-system, 'Segoe UI', Helvetica, sans-serif; line-height: 1.25; }
+      #preview h2 { border-bottom: 1px solid #ddd9d0; padding-bottom: .2em; }
+      #preview img { max-width: 30%; height: auto; }
+      #preview table { border-collapse: collapse; font: 13px/1.4 -apple-system, 'Segoe UI', Helvetica, sans-serif; margin: 1em 0; display: block; overflow-x: auto; }
+      #preview th, #preview td { border: 1px solid #ddd9d0; padding: 4px 8px; text-align: left; vertical-align: top; }
+      #preview blockquote { border-left: 3px solid var(--accent); margin: 1em 0; padding: .5em 1em; background: #f7f4ec; }
+      #preview pre { background: #f0ede5; padding: 10px; overflow-x: auto; }
+      #preview hr { border: 0; border-top: 1px solid #ddd9d0; }
+      .name-blue { color: #2f6fd6; } .name-red { color: #c0392b; }
+      body.preview-off #preview { display: none; }
+      body.dark { background: #111316; color: #dde1eb; }
+      body.dark #src, body.dark #preview { background: #181b21; }
+      body.dark #src { border-right-color: #2a2e38; border-bottom-color: #2a2e38; }
+      body.dark #preview th, body.dark #preview td, body.dark #preview h2, body.dark #preview hr { border-color: #2a2e38; }
+      body.dark #preview blockquote { background: #1b1e24; }
+      body.dark #preview pre { background: #1f232b; }
+      body.dark .name-blue { color: #6fa3ff; } body.dark .name-red { color: #ff7b6b; }
+      @media (max-width: 800px) { main { flex-direction: column; } #src { border-right: 0; border-bottom: 1px solid #ddd9d0; } }
+    </style>
+    </head>
+    <body>
+    <header>
+      <span class="title">#{esc.(label)}</span>
+      <span class="file">#{esc.(filename)}</span>
+      <span class="spacer"></span>
+      <span id="status">Saved</span>
+      <button type="button" id="theme-toggle" title="Light or dark theme">☾</button>
+      <button type="button" id="toggle-preview" title="Show or hide the preview">Preview</button>
+      <a href="#{base}#{filename}/raw" target="_blank" rel="noopener" title="Raw markdown in a new tab">Raw</a>
+      <a href="#{base}#{filename}" id="close" title="Back to the viewer">Close</a>
+      <button type="button" id="save" class="primary" title="Save (Ctrl+S)" disabled>Save</button>
+    </header>
+    <main>
+      <textarea id="src" spellcheck="true" wrap="soft">#{esc.(raw)}</textarea>
+      <article id="preview" class="document"></article>
+    </main>
+    <script>
+    (function () {
+      var src = document.getElementById('src');
+      var preview = document.getElementById('preview');
+      var saveBtn = document.getElementById('save');
+      var statusEl = document.getElementById('status');
+      var version = #{doc_version(path).to_json};
+      var saved = src.value;
+      var timer = null;
+      var base = #{"#{base}#{filename}".to_json};
+
+      function setStatus(text, cls) { statusEl.textContent = text; statusEl.className = cls || ''; }
+      function dirty() { return src.value !== saved; }
+      function refreshState() {
+        saveBtn.disabled = !dirty();
+        if (dirty()) setStatus('Unsaved changes', 'dirty');
+      }
+
+      function renderPreview() {
+        if (document.body.classList.contains('preview-off')) return;
+        var body = new URLSearchParams({ content: src.value });
+        fetch(base + '/preview', { method: 'POST', body: body })
+          .then(function (r) { return r.text(); })
+          .then(function (html) { preview.innerHTML = html; })
+          .catch(function () {});
+      }
+
+      function save() {
+        if (!dirty()) return;
+        saveBtn.disabled = true;
+        setStatus('Saving…');
+        var body = new URLSearchParams({ content: src.value, version: version });
+        fetch(base + '/save', { method: 'POST', body: body })
+          .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+          .then(function (res) {
+            if (res.ok && res.j.ok) {
+              version = res.j.version;
+              saved = src.value;
+              setStatus('Saved ' + res.j.saved_at);
+              saveBtn.disabled = true;
+            } else {
+              setStatus('Not saved', 'error');
+              saveBtn.disabled = false;
+              alert(res.j.error || 'Save failed.');
+            }
+          })
+          .catch(function () { setStatus('Not saved', 'error'); saveBtn.disabled = false; });
+      }
+
+      src.addEventListener('input', function () {
+        refreshState();
+        clearTimeout(timer);
+        timer = setTimeout(renderPreview, 400);
+      });
+
+      // Tab inserts two spaces instead of leaving the textarea
+      src.addEventListener('keydown', function (e) {
+        if (e.key === 'Tab' && !e.shiftKey) {
+          e.preventDefault();
+          var s = src.selectionStart, en = src.selectionEnd;
+          src.setRangeText('  ', s, en, 'end');
+          src.dispatchEvent(new Event('input'));
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') { e.preventDefault(); save(); }
+      });
+
+      saveBtn.addEventListener('click', save);
+      document.getElementById('toggle-preview').addEventListener('click', function () {
+        document.body.classList.toggle('preview-off');
+        try { localStorage.setItem('tv-edit-preview', document.body.classList.contains('preview-off') ? 'off' : 'on'); } catch (e) {}
+        renderPreview();
+      });
+      try { if (localStorage.getItem('tv-edit-preview') === 'off') document.body.classList.add('preview-off'); } catch (e) {}
+
+      // Light or dark theme, shared with the viewer's own toggle
+      var themeBtn = document.getElementById('theme-toggle');
+      function applyTheme(dark) {
+        document.body.classList.toggle('dark', dark);
+        themeBtn.textContent = dark ? '☀' : '☾';
+      }
+      try { applyTheme(localStorage.getItem('tv-theme') === 'dark'); } catch (e) { applyTheme(false); }
+      themeBtn.addEventListener('click', function () {
+        var dark = !document.body.classList.contains('dark');
+        applyTheme(dark);
+        try { localStorage.setItem('tv-theme', dark ? 'dark' : 'light'); } catch (e) {}
+      });
+
+      window.addEventListener('beforeunload', function (e) {
+        if (dirty()) { e.preventDefault(); e.returnValue = ''; }
+      });
+
+      renderPreview();
+      src.focus();
+    })();
+    </script>
+    </body>
+    </html>
+  HTML
 end
