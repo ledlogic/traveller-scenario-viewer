@@ -191,6 +191,8 @@ Also carries: a breather mask.
 
 **Equipment:** An Electronics (computers) toolkit for the machine room (TL7, 2kg, Cr2,000) and a Mechanical toolkit for everything else on the station (TL5, 12kg, Cr1,000; both CR22:120); a rescue bubble kept by the airlock in case Kell's vacuum gets in (TL9, 2kg, Cr600, CR22:118); and the station's ring of old physical keys, which still open doors the computer has forgotten. He also wears a patched cardigan and keeps a kettle on the machine-room bench.
 
+**The raw-sample carriers.** Outstation 3 was where Torvald's team tested raw Schaut crystal before the Pankow yards finished it into chips. One of Fenn's jobs was making **raw-sample carriers**: board-sized frames with spring contact pins that clamp an uncut crystal and present it to a standard board slot, so a raw piece can be run like a finished chip. He made a dozen. Torvald took the best one to Schaut in 1094; the rest are in a drawer in the machine room, dusty, a few with bent pins. *"She had me make a dozen of these. She only ever used one."*
+
 **Playing notes:**
 
 - Lonely, courteous and afraid of the machine room.
@@ -398,4 +400,4 @@ None of these people want to die for their employer. Any group that loses half i
 
 ---
 
-*Last updated: 2026-12-09*
+*Last updated: 2026-12-20*

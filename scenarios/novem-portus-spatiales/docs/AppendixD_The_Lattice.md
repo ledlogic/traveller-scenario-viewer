@@ -173,6 +173,19 @@ The Lattice does not have a body to fight. Travellers who look for one should fi
 | Baltic offering himself as the ninth | –2 |
 | The charges detonating | set to 0 |
 
+**Where each step happens.**
+
+- **The crystal (+3):** the sealed room behind the hatch marked IX; it slides into slot IX in Fenn's raw-sample carrier (Chapter 6, §6.6).
+- **Vesk's charges (+2, or set to 0):** the Cut. Teodor "Slipknot" Varga's sensors find them; Dmitra "Brick" Aguilar's Tactics sets up the Persuade, Leadership or Advocate check that turns the guards (§6.6).
+- **Honest answers (+1 each), lies (−1 each):** whenever the Answer Table rolls 4, **Voice** (§D.4).
+- **The offer in Port terms (+1):** Anan "Strata" Petrosyan-Wu's or Lukas "Prof" Corr's moment (§6.6, Talk).
+- **Returning Schaut-grade hardware (+1):** Yusra "Torque" Halvard's box of boards, or the *Marginalia*'s two sensor boards (Appendix C, §C.1).
+- **Harming Sabel (−2):** Chapter 3, Irena Sabel.
+- **Baltic as the ninth (−2):** only if he is left alone with the transmitter (§6.5). It kills him.
+- **Lost boards (−1 each to the start):** tracked on the score sheet (Appendix G, §G.3); the forged IX costs nothing.
+
+**Reading the result.** 7+ is **Contact**, 4 to 6 **Truce**, 1 to 3 **Refusal**, and 0 **The Answer** (Chapter 6, §6.7). From a start of 2, the crystal alone reaches 5, a Truce; the crystal and stopping Vesk together reach 7, Contact. The two big moves in §6.6 decide most endings, and the +1 steps let a table that misses one of them claw back.
+
 Read the final value against the endings in Chapter 6, §6.7.
 
 ---
@@ -185,4 +198,4 @@ Read the final value against the endings in Chapter 6, §6.7.
 
 ---
 
-*Last updated: 2026-12-09*
+*Last updated: 2026-12-20*

@@ -133,8 +133,9 @@ He does not rant. He sits down on the floor of the antenna room with the ninth b
 **1. Find the true ninth.**
 
 - The sealed room: **Average (8+) Mechanic check (1D × 10 minutes)** to cut the weld, or one demolition charge and an **Average (8+) Explosives check**.
-- Inside: Torvald's field bench, her last notebook, and a single uncut crystal the size of a hand in a padded case, still warm. This is Port IX: not a recording, but a living piece the Lattice gave her.
+- Inside: Torvald's field bench, her last notebook, and a single uncut crystal the size of a hand in a padded case, still warm. This is Port IX: not a recording, but a living piece the Lattice gave her. It is already clamped in one of Fenn's raw-sample carriers (Chapter 3, §3.4), the best of the dozen he made, set in the case by Torvald in 1094. She meant someone to finish the set honestly.
 - The notebook's last line: *"It told me its name and I wrote it down. Then I gave them the map. I am keeping the name."*
+- **Installing it.** Pull the forged IX from slot IX and slide the carrier in. No check is needed. If the carrier was damaged (the case dropped, or Vesk's charges went off nearby), use a spare from Fenn's drawer (§4.4), or rig a new one: Yusra "Torque" Halvard from a board in her box of Schaut-grade boards, or Irena Sabel with her Electronics toolkit, **Difficult (10+) Mechanic or Electronics (computers) check (1D × 10 minutes, DEX)**.
 - Placing the crystal on the transmitter bench completes the handshake honestly. **Regard +3.**
 
 **2. Talk.**
