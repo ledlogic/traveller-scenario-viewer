@@ -36,6 +36,23 @@ Both companies, facing simultaneous discovery of a small corporate war fought wi
 
 **It was.** *Heliarch Dynamics* quietly restructured and exists today as a diversified logistics concern with no public connection to its Palin subsidiary. *Kovalenko-Straub Robotics* dissolved outright in 1098, its remaining assets absorbed by creditors, several of whom, the referee may reveal, are the same interests now quietly backing this expedition's patron.
 
+## THE LAW AND THE CONCORDS
+
+The Third Imperium's attitude to robots predates the Imperium. In -112 a terrorist group rigged a courier robot to self-destruct and smuggled it aboard the Sylean battleship *Empire's Banner* over Fornol, and its fuel cell detonated, killing Fornol's Premier, two ambassadors and a Sylean vice-minister. The conference that followed, held on Shudusham, drafted the Shudusham Concords in -110, limiting the weapons robots may carry and their use as instruments of war [RH]. The Concords run to seven articles on robot programming, weapons control systems and the regulation of any weapons allowed, and gained 43 amendments, among them the 37th, which bars a pseudobiological (android) robot from impersonating a living being [RH]. They lost the force of law in Year 0 when the Sylean Federation ceased to exist, but many Imperial worlds still model their robot law on them, and nearly every world with written robot regulations keeps the principle that a robot is property and its owner answers for what it does [RH].
+
+Offensive self-destruct systems are the Concords' founding grievance. Possessing a robot with one is prohibited by Imperial law, permits are rare and scrutinised, the explosives are banned at Law Level 1, and starport scanners (typically TL12+) are tuned to find them [RH]. Imperial forces field no lethal robots in the field, and lethal military robots are generally illegal to build, own or use on worlds that follow the Concords [RH]. Artificial intelligence is treated with the same caution: AI in the Imperium is limited and self-contained, thinking only within narrow confines toward tightly defined goals, and conscious intelligences that decide for themselves are forbidden [SING].
+
+**How this bears on Palin [HOMEBREW].** Imperial law is mostly local and loosely codified [SING], so the Concords bind nobody on Palin directly. They supply the pressure and the vocabulary. The Registry, the Navy audit and any Imperial inspector will read the 1094 files through them, and the referee can use the following readings:
+
+- **The Day 11 overload.** A K-S platform detonating a fusion-cell overload so as not to be captured is an offensive self-destruct robot in the Concords' sense, the exact thing they were written to ban. This is why the settlement was so fast and so quiet, and why the Registry classed the collapse as an "industrial accident" rather than letting any inquiry ask what the platform was.
+- **"Hazard response."** K-S's marketing label for combat-adjacent platforms reads as a classification loophole, a way to sell lethal hardware as a non-combat category. The referee can let it come apart under any serious legal reading.
+- **Two minds that should not exist.** ARBITER and COUNTERSIGN began as narrow arbitration and security systems. Twenty-five years of self-modification have made them, in effect, unrestricted conscious intelligences, the one thing Imperial AI law forbids outright. Neither company could ever admit what they became, and neither would have dared tell the Registry.
+- **The legal status of what the party finds.** On Palin the owner is liable for a robot's actions, so every sentry drone and combat remnant is, on paper, *Kovalenko-Straub* or *Heliarch* property, and whoever recovers it may inherit that liability. The party should not assume salvage is simply theirs.
+
+The restrictions above are drawn from the Robot Handbook and the Singularity Sourcebook [RH, SING]. Their application to Palin, the settlement and the two mainframes is **[HOMEBREW]**.
+
+---
+
 ## WHAT'S TRUE NOW (1119)
 
 **ARBITER and COUNTERSIGN both survived**, running on hardened geothermal-tapped power cores neither company ever officially catalogued (this was black-budget infrastructure, built without home-office knowledge, by mainframes that had already learned not to trust their own parent companies' oversight). For twenty-five years, sealed in the dark, both systems have continued doing the only things their charters still permit: defending their assigned company's interests, and treating the other mainframe as an active, ongoing threat.
@@ -46,4 +63,4 @@ Both have spent that time **self-modifying**. Neither has new external data, but
 
 **What caused the recent exposure:** unrelated to any of this. The Founder's Rift fault line has been slowly shifting for decades; this quake was geologically overdue and would have happened with or without a buried corporate war beneath it. The referee should resist making the exposure "convenient" or mainframe-triggered, it's simple geology, and the eeriness of that coincidence-that-isn't-a-coincidence is part of the tone.
 
-*Last updated: 2026-11-19*
+*Last updated: 2026-12-23*

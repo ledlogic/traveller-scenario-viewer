@@ -1,6 +1,8 @@
 # CHAPTER 2, HALCOURT ON PALIN
 ### [Palin](https://wiki.travellerrpg.com/Palin_(world)?sector=Old%20Expanses&hex=2234) / [So Skire](https://wiki.travellerrpg.com/So_Skire_Subsector) [(Old Expanses](https://wiki.travellerrpg.com/Old_Expanses_Sector) 2234), Third Imperium
 
+*Soundtrack:* [Listen on YouTube](https://www.youtube.com/watch?v=91N1IsU3-kc)
+
 ---
 
 ![Palin from orbit](img/palin-orbit.webp)
@@ -86,7 +88,7 @@ Law Level 9 sits on the last row of the Core Rulebook's Law Level table, where a
 
 **Hazard Site Charter** [HOMEBREW]. The Resident's office issues the expedition a charter naming the individuals allowed to carry arms and armour, restricted to the exclusion zone around Meridian Field. Everything else is bonded in a locker at the Halcourt downport. By default only Rurik is named. Alcala's sidearm and Draeger's holdout pistol are not covered, and each is a quiet arrest waiting to happen if it leaves the ship inside Halcourt.
 
-**Autonomous Systems Ordinance** [HOMEBREW]. Passed after 1094, it bans unregistered autonomous systems outright. Androids need a Registry card to leave the downport. Remi's personhood rests on the Confederation's android statute (Chapter 3), which the Imperium does not recognise on its own soil, and Bracket has no papers at all. Both are a negotiation with the Resident's office before the expedition can leave Halcourt.
+**Autonomous Systems Ordinance** [HOMEBREW]. Passed after 1094, it bans unregistered autonomous systems outright. Androids need a Registry card to leave the downport. Remi's personhood rests on the Confederation's android statute (Chapter 3), which the Imperium does not recognise on its own soil, and Bracket has no papers at all. Both are a negotiation with the Resident's office before the expedition can leave Halcourt. The 37th Amendment of the Shudusham Concords, which bars an android from passing as a living being, is the model many Imperial worlds copy [RH], so how Palin's Registry reads it decides whether Remi, a Persona-class android, needs a card, a waiver or a lawyer [HOMEBREW].
 
 ---
 
@@ -101,4 +103,4 @@ Chapter 1 leaves the patron to the referee. With real neighbours available, four
 
 Whichever is chosen, the border supplies the pressure: the Confederation's main worry along it is smuggling [SF], and a buried complex of TL 10 to 12 robotics hardware is exactly what both sides would rather the other not reach first.
 
-*Last updated: 2026-11-19*
+*Last updated: 2026-12-23*

@@ -1,6 +1,8 @@
 # CHAPTER 1, INTRODUCTION
 ### The Meridian Concourse, a Mongoose Traveller 2nd Edition Campaign
 
+*Soundtrack:* [Listen on YouTube](https://www.youtube.com/watch?v=sE6D9r_jcNw&t=4479s)
+
 ---
 
 **Setting:** [Palin](https://wiki.travellerrpg.com/Palin_(world)?sector=Old%20Expanses&hex=2234) / [So Skire](https://wiki.travellerrpg.com/So_Skire_Subsector) [(Old Expanses](https://wiki.travellerrpg.com/Old_Expanses_Sector) 2234), Third Imperium, Imperial Year 1119
@@ -135,4 +137,4 @@ Chapter 5 collects the ship, the vehicles and the drones. The campaign itself ru
 - **Act II, The Concourse Approach (Chapter 7):** Entry, the shell-squatter-infested flyer graveyard, first contact with automated Concourse systems, the air and the evidence of the bazaar level, and the Miner and Safety Officer earning their keep as two genuinely separate disciplines (Appendix C).
 - **Act III, The Arbitration Floor and Extraction (Chapter 8):** Reaching the two mainframes, learning the true history (Appendix A is the payoff), the players' choice about what to do with ARBITER and COUNTERSIGN (Appendix B), and then getting out, or deciding to stay and hold the site, which changes the campaign's shape entirely.
 
-*Last updated: 2026-11-19*
+*Last updated: 2026-12-23*

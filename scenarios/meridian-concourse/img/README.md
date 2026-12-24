@@ -22,6 +22,14 @@ Naming convention: lowercase, .webp. Drop the files in this folder. Served at /s
 - sentry-drone.webp     (ARBITER's refurbished sentry, optional)
 - combat-remnant.webp   (COUNTERSIGN's rebuilt combat unit, optional)
 
+## Maps (Chapters 5 to 8)
+
+Plain PNG exports of the Starship CAD maps. Their `.tc3` sources are in the scenario's `maps/` folder.
+- meridian-sedimental-value.png (Chapter 5, the deck plan)
+- meridian-halcourt-apron.png, meridian-dropship-locker.png (Chapter 6)
+- meridian-section.png, meridian-zone1-apron.png, meridian-zone2-concourse.png (Chapter 7)
+- meridian-zone3-infrastructure.png (Chapter 8)
+
 # Image prompts
 
 The ten character portrait prompts are in each character's entry in Chapter 3. The prompts below cover the other thirteen images. They share one look so the set matches: hard-science-fiction realism, red-toned light from two red dwarf suns, dust, worn industrial hardware.

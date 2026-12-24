@@ -1,5 +1,7 @@
 # CHAPTER 4, NPCS
 
+*Soundtrack:* [Listen on YouTube](https://www.youtube.com/watch?v=1A_FMeEZO6s)
+
 The people the party meets, or is told about, on Palin. Everything in this chapter is **[HOMEBREW]** except where a name comes from the So Skire table (Palin's Knight, Chapter 2). Statistics are left light on purpose: only the ship's officers and the mainframes matter in play for more than a scene, and the mainframes are built out in Appendix B.
 
 ## 4.1: AT A GLANCE
@@ -91,4 +93,4 @@ Whichever agent the roll gives, the agent briefs the crew in Chapter 6, hands ov
 
 None of these characters needs more than a name, a want and a voice at the table. The strongest scenes are the ones where an NPC says something the player does not yet know is important: the clerk's offhand mention of the archive, the Resident's refusal to meet anyone's eyes about 1094, Oyelaran's quiet account of exactly when the officers went down.
 
-*Last updated: 2026-11-19*
+*Last updated: 2026-12-23*

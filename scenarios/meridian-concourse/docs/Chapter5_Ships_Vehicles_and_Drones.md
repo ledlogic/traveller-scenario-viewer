@@ -1,5 +1,7 @@
 # CHAPTER 5, SHIPS, VEHICLES AND DRONES
 
+*Soundtrack:* [Listen on YouTube](https://www.youtube.com/watch?v=by2pM_0Sf8c)
+
 The machines in the campaign: the chartered ship that carries the party, the flyers and haulers they may find or use on Palin, and the drones that serve the party and oppose it. Stat blocks use the Core Rulebook's robot format (Core Rulebook Update 2022). Everything here is **[HOMEBREW]** unless a line says otherwise.
 
 ## 5.1: THE SHIP, *SEDIMENTAL VALUE* (Modified Far Trader, TL12)
@@ -9,6 +11,8 @@ The machines in the campaign: the chartered ship that carries the party, the fly
 **Image prompt:** *A modified 200-ton far trader on a rough landing field, squat streamlined hull with extra cargo winching gear on the dorsal side, reinforced landing legs, a small open drone bay on the underside, scuffed hull plates, red desert dust around the landing legs, two red suns low in the sky, grounded hard-sci-fi ship portrait.*
 
 A chartered 200-ton far trader, refitted for survey/salvage work: extra cargo winching gear, a small drone bay, and reinforced landing gear for rough-field work on worlds like Palin. Owned and operated by an independent charter contractor out of Halcourt, hired for this run by the expedition's patron. Full stats are left to the referee's preferred trader template (Core Rulebook Update 2022 has a suitable baseline); what matters for this campaign is the crew roster and the one system modification below.
+
+![Deck plan of the Sedimental Value](img/meridian-sedimental-value.png)
 
 **Standard crew (NPCs) at expedition start:** Captain and Senior Pilot Aveline Devereux-Sato, Senior Engineer Bram Voskuijlen and Medic and Steward Hana Oyelaran. All three are described in **Chapter 4**.
 
@@ -103,4 +107,4 @@ Options         Transceiver (short range, COUNTERSIGN network only),
 
 ---
 
-*Last updated: 2026-11-19*
+*Last updated: 2026-12-23*

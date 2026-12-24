@@ -1,5 +1,7 @@
 # CHAPTER 6, ACT I: ARRIVAL AND THE SILENCE
 
+*Soundtrack:* [Listen on YouTube](https://www.youtube.com/watch?v=2y2NPW2Ls_A)
+
 ## 6.1: ACT OVERVIEW
 
 Act I takes the party from the Halcourt downport to a ship that is suddenly theirs alone. It has four beats: arrival and the Hazard Site Charter, hiring and prep, the flight out to the sinkhole, and the incident that takes the senior crew out of the campaign. The act ends on the campaign's first fork, covered at the end of this chapter.
@@ -20,6 +22,8 @@ Walking in from the ramp, the party crosses the downport apron, and the hulls on
 | 9 | Courier *Ginger Hollow* | IISS-Y-0442 | Imperial | A Scout Service courier in transit, refuelling and leaving. |
 | 11 | Fat trader *Pale Meridian* | SC-1834-5509 | Confederation | Peart hex, Confederation prefix. Scraped Imperial stencilling shows under the new paint. |
 | 14 | Halcourt lighter | PAL-0003 | Local | A shuttle for the dome. Palin's own tag, belonging to no empire. |
+
+![The Halcourt downport apron](img/meridian-halcourt-apron.png)
 
 A Solomani PC (Rurik, Draeger, Alcala or Vidkun) who studies the apron can read the pattern. Make an **Admin or Recon check, Average (8+)**, with **DM+2** for those four. Success shows that *Pale Meridian* has changed flag, and that *Last Honest Debt* is halfway through changing hers. The Registry does not mind either way.
 
@@ -66,6 +70,8 @@ This is the campaign's first real fork: **does the party send the ship back with
 
 At the edge of the exclusion zone, a short walk from where the party sets down on the plateau, the hulk of a Solomani Confederation Army dropship lies half-buried in drifted dust, left behind after one of the skirmishes fought on Palin. Its hull is scorched and its ramp is jammed open, but the equipment locker bolted under the troop deck is still sealed. How long it has sat there is the referee's call, and nobody in Halcourt will own to knowing. Everything inside is standard Confederation Army issue, and none of it should be on Palin.
 
+![The dropship wreck and its locker](img/meridian-dropship-locker.png)
+
 The locker is inside the line of the Hazard Site Charter (Chapter 2), which names only Rurik. Anyone else who arms from it is in breach of the Charter the moment they return to Halcourt, where everything must be handed in to the bonded locker at the downport. Nobody on the plateau can enforce that, and it is a thread the referee can pull later, or ignore.
 
 ### The luck roll
@@ -108,4 +114,4 @@ Gauss weapons are TL12 and TL13, well above Palin's TL10 baseline, so any local 
 
 The dropship is a sign of the Confederation's growing presence on Palin. If the luck roll came up **Stripped** or **Raided**, the boot tracks and the missing gauss weapons lead back to Captain Ankrum's crew from *Quiet Arithmetic* (section 6.2), who have been stripping the wreck for months. If it came up **Disturbed**, someone has been taking a few items at a time, and Ankrum's crew is the likeliest culprit. If it came up **Untouched**, Ankrum has not yet found it, and the party now holds something he would pay well for. In every case Ankrum would rather buy than steal, and he never asks what the party plans to do with the rest. The cache and the *Heliarch* connection are the same story, which is that the Confederation has been looking for a way into the Concourse since long before the quake opened one.
 
-*Last updated: 2026-11-19*
+*Last updated: 2026-12-23*

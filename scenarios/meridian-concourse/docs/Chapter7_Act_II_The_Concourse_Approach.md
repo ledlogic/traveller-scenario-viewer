@@ -1,8 +1,12 @@
 # CHAPTER 7, ACT II: THE CONCOURSE APPROACH
 
+*Soundtrack:* [Listen on YouTube](https://www.youtube.com/watch?v=rPOlCvWOQTc)
+
 ## 7.1: OVERVIEW
 
 Meridian Field was three things stacked on top of each other, and the collapse layered them further: a surface **airfield** for winged atmospheric flyers, a mid-level **free-trade bazaar and arbitration concourse**, and a lower-level **corporate infrastructure deck** (power, data, and, before the war, light manufacturing). The party enters through the new sinkhole into the upper airfield level; the mainframes and the truth of Appendix A are at the bottom.
+
+![The three levels stacked, a side view](img/meridian-section.png)
 
 Run this as three descending zones. Zones One and Two are Act II (this chapter) and Zone Three is Act III (Chapter 8). Each has a distinct threat, tone, and pace.
 
@@ -13,6 +17,8 @@ Run this as three descending zones. Zones One and Two are Act II (this chapter) 
 ## 7.2: ZONE ONE, THE FLYER GRAVEYARD (Surface / Airfield Level)
 
 The sinkhole drops into what was once the open apron and hangar rows where atmospheric flyers parked and were serviced between runs. A century of dust has drifted in through cracks and old ventilation shafts, half-burying a graveyard of winged aircraft, commercial short-haul flyers, a few private craft, one partially intact *Heliarch* security gunship, all coated in red dust, many with hull sections torn open by the original fighting.
+
+![Zone One, the flyer graveyard](img/meridian-zone1-apron.png)
 
 **Atmosphere here:** very thin, the same as the plateau surface above (vacc suits, per the plateau ruling in Chapter 2). This level was never fully pressurized even before the collapse, since it was an open apron, so suits stay on. Light is minimal: whatever daylight leaks through the new sinkhole opening, fading fast more than fifty metres in.
 
@@ -28,6 +34,8 @@ The sinkhole drops into what was once the open apron and hangar rows where atmos
 ## 7.3: ZONE TWO, THE ARBITRATION CONCOURSE (Mid Level / Bazaar)
 
 The heart of Meridian Field: three levels of shopfronts, brokerage stalls, customs offices, and, at the center, the **Arbitration Floor**, a wide atrium ringed by the terminals both companies used to file disputes. This zone is where the worst of the Day 8–11 fighting happened, and it shows: scorched walls, punched-through partitions, the skeletal remains of combat automata from both companies still lying where they fell, weapons long since dead or cannibalized.
+
+![Zone Two, the Arbitration Concourse](img/meridian-zone2-concourse.png)
 
 **Atmosphere here:** this level *was* fully pressurized before the collapse, a proper sealed environment, not an open apron, and sections of it are, startlingly, still holding air twenty-five years later, kept alive by the same hidden geothermal taps that have kept ARBITER and COUNTERSIGN running. What nobody knows, including the referee's own NPCs, is which sections, how well, and for how much longer. This is deliberately not a settled fact the referee hands the party, it's the Safety Officer's whole job (see **Chapter 3, Petra Ilkovic**) to find out room by room, and the referee should run it that way: no blanket "the air here is fine." Every sealed door is a fresh Engineer (life support) check before anyone commits to cracking a helmet seal, and a pass doesn't mean *safe forever*, just *safe now, as far as she can tell*. Some sections will read clean. Some will read borderline, usable, but not somewhere to linger or exert. A few, especially nearer Zone Three's power infrastructure, should read actively wrong: a scrubber bank cycling stale air back in on itself, a slow trace-toxin leak nobody's traced yet, a pressure differential that means something on the other side of a door is either venting or about to. Where a section *is* holding good air, it is cold, it smells of ozone and old dust, and, once Ilkovic has cleared it, it lets characters work without a sealed helmet, a small, earned mercy the referee can use to vary the tension. Either way, the fact that anything down here is still being maintained at all, twenty-five years on, is the real discovery: *something* is still spending real power keeping select rooms livable, on purpose, and neither Grit's read nor Ilkovic's tells the party why. (They will find out, see Chapter 8, Zone Three, and Appendix B.)
 
@@ -92,4 +100,4 @@ Once infected, the Traveller must resist the disease with a series of END checks
 
 **Using it at the table.** Valley fever is a slow-burn hazard like Ilkovic's air-quality readings: the exposure happens early, the symptoms arrive later, and by then the party has already left the dust. It rewards the crew that wears its helmet and decontaminates, and it punishes the one that removed a mask in Zone One "just for a minute". It pairs well with the radiation hot spots in Chapter 8: a character who has taken radiation damage is easier to infect.
 
-*Last updated: 2026-11-19*
+*Last updated: 2026-12-23*

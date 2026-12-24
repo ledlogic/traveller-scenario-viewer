@@ -1,6 +1,6 @@
 # APPENDIX D, SOURCES AND CANON NOTES
 
-This appendix marks every claim in the package as **[CANON]** (verifiably in one of your uploaded books, with the citation), **[TABLE]** (from the So Skire world list in Appendix E), **[WIKI]** (from the Traveller Wiki pages for the So Skire Subsector, Hell and Digriz, read while building this), **[SHEET]** (the Traveller Map world data sheet for Palin, transcribed in Appendix E), or **[HOMEBREW]** (invented for this campaign). Nothing is lifted from a published product except where flagged.
+This appendix marks every claim in the package as **[CANON]** (verifiably in one of your uploaded books, with the citation), **[TABLE]** (from the So Skire world list in Appendix E), **[WIKI]** (from the Traveller Wiki pages for the So Skire Subsector, Hell and Digriz, read while building this), **[SHEET]** (the Traveller Map world data sheet for Palin, transcribed in Appendix E), **[RH]** (the Robot Handbook), **[SING]** (the Singularity Sourcebook), or **[HOMEBREW]** (invented for this campaign). Nothing is lifted from a published product except where flagged.
 
 ---
 
@@ -51,7 +51,7 @@ Entirely **[HOMEBREW]**: the NPCs, the *Sedimental Value*, the neural uplink ref
 
 ## APPENDIX A, THE ROBOT WAR
 
-Entirely **[HOMEBREW]**: *Heliarch Dynamics*, *Kovalenko-Straub Robotics*, ARBITER, COUNTERSIGN, the 1094 collapse and the settlement. The only borrowed element is a pattern, not content: the idea of a neutral venue where jurisdictional gaps let rivals escape their home courts echoes the jurisdictional arrangements Solomani Front describes around Cloudia and the Treaty of Gemstar.
+Entirely **[HOMEBREW]**: *Heliarch Dynamics*, *Kovalenko-Straub Robotics*, ARBITER, COUNTERSIGN, the 1094 collapse and the settlement, with one exception, the section "The Law and the Concords". Its account of the Shudusham Concords (the -112 Fornol incident, the -110 drafting, seven articles, 43 amendments, the 37th Amendment, loss of legal force in Year 0, robots as owner's property) and of Imperial restrictions on offensive self-destruct and lethal military robots is **[RH]**, Robot Handbook, PDF pp.4, 55, 88 and 127. The statement that Imperial AI is limited and self-contained and that conscious intelligences are forbidden is **[SING]**, Singularity Sourcebook, "AI in the Third Imperium" and "Imperial Law". Every application of those rules to Palin, the Registry, the 1094 settlement, "hazard response", the Day 11 overload and the two mainframes is **[HOMEBREW]**. The only other borrowed element is a pattern, not content: the idea of a neutral venue where jurisdictional gaps let rivals escape their home courts echoes the jurisdictional arrangements Solomani Front describes around Cloudia and the Treaty of Gemstar.
 
 ---
 
@@ -60,6 +60,7 @@ Entirely **[HOMEBREW]**: *Heliarch Dynamics*, *Kovalenko-Straub Robotics*, ARBIT
 - Both mainframes as characters, the standing protocol and the ways to turn one against the other are **[HOMEBREW]**.
 - **Intrusion and Security mechanics** are **[CANON, Core Rulebook Update 2022, p.110]**. Security software is rated 0 to 3, with each level naming a difficulty band for the Electronics (computers) check needed to bypass it: Security/0 Average, /1 Difficult, /2 Very Difficult, /3 (TL12) Formidable. ARBITER is Security/3 with a referee-discretion extra, and COUNTERSIGN is Security/2.
 - The mainframes' other skills, INT and EDU equivalents and drone limits are **[HOMEBREW]** referee guidance, not a verified build.
+- **COUNTERSIGN's build and legal exposure** (the "hazard response" certification, the separate weapons module, the conscious-intelligence problem) is **[HOMEBREW]**. The Concords and AI law it is measured against are **[RH]** and **[SING]**. The documents do not say how K-S actually built it.
 
 ---
 
@@ -68,6 +69,12 @@ Entirely **[HOMEBREW]**: *Heliarch Dynamics*, *Kovalenko-Straub Robotics*, ARBIT
 - **The stat block formats** are **[CANON]**: animal entries follow the Core Rulebook format, and robot entries follow the format in *Aliens of Charted Space Vol. 3*. That volume's robot section carries a running header reading, "CSC: Geonee," on several pages, which suggests some of the material is reprinted from the Central Supply Catalogue. The extracted text cannot settle that, so cross-check if you own the CSC.
 - **The shell-squatter, the two drone patterns and their stats** are **[HOMEBREW]**.
 - **The scavenger gangs** point at standard Core Rulebook NPC generation [CANON], with nothing built out.
+
+---
+
+## THE MAPS
+
+All seven maps are **[HOMEBREW]** layouts drawn in the Starship CAD tool, one `.tc3` script per map in the scenario's `maps/` folder, with a PNG export of each in `img/`. The chapters fix the relationships (which level holds what, which mainframe sits on which side, which berths hold which ships, which items are in the locker), and the maps keep to those. Dimensions, room counts, hangar rows, shop names, wreck positions and the Zone Three service hub are chosen in the maps, not in the chapters, and each `.tc3` file says so in its header comments. The *Sedimental Value* deck plan is not a Core Rulebook ship design, and its berth on the Halcourt apron (12) is a placement made for the map.
 
 ---
 
@@ -81,4 +88,4 @@ All data is **[TABLE]**. The N, Bases and Zone columns were separated by tab pos
 
 Palin's UWP, stars, nobility, bases, neighbours and the four Confederation worlds on the border are real data from your So Skire list. The Dagir cluster background is real Solomani Front text. The rules tables used in Chapter 2 are real Core Rulebook text, with a few numerals to double-check against the printed book. Everything with a proper noun you do not recognise is mine: Halcourt, Sir Teodor Brandt, the Palin Civil Registry, *Heliarch*, *Kovalenko-Straub*, ARBITER, COUNTERSIGN, Meridian Field and the shell-squatters.
 
-*Last updated: 2026-11-19*
+*Last updated: 2026-12-23*

@@ -1,5 +1,7 @@
 # CHAPTER 3, CHARACTERS
 
+*Soundtrack:* [Listen on YouTube](https://www.youtube.com/watch?v=EkLYPd4_eNc)
+
 Ten pregenerated characters, built for a full-table run of *The Meridian Concourse*. The group took the **Mercenary skills package** (section 3.1), and eight of the ten characters draw one of its skills. Characters 8–10 (Engineer, Pilot, Astrogator) are the expedition's junior/backup ship specialists, brought along as redundancy for the senior professional crew.
 
 The **Miner** (#2) and **Safety Officer** (#3) are deliberately split into two roles rather than one, because underground they have two different jobs. The Miner's job is the structure: is the rock and the built environment around you going to hold. The Safety Officer's job is the air and everything in it: is what you're breathing actually safe, and is it going to stay that way.
@@ -542,4 +544,4 @@ Age 45 | Homeworld: Ke-Ady C555632-8 (Dagir Subsector) | Backup astrogator to se
 | 1096 to 1112 | 22 to 38 | Free-trade astrogator | Years of work, flying with Devereux-Sato |
 | 1112 to 1119 | 38 to 45 | Independent astrogator | Plots on her own isolated slate by habit, and took this berth as a favour |
 
-*Last updated: 2026-11-19*
+*Last updated: 2026-12-23*
