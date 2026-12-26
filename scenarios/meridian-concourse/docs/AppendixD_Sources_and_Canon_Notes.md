@@ -1,6 +1,6 @@
 # APPENDIX D, SOURCES AND CANON NOTES
 
-This appendix marks every claim in the package as **[CANON]** (verifiably in one of your uploaded books, with the citation), **[TABLE]** (from the So Skire world list in Appendix E), **[WIKI]** (from the Traveller Wiki pages for the So Skire Subsector, Hell and Digriz, read while building this), **[SHEET]** (the Traveller Map world data sheet for Palin, transcribed in Appendix E), **[RH]** (the Robot Handbook), **[SING]** (the Singularity Sourcebook), or **[HOMEBREW]** (invented for this campaign). Nothing is lifted from a published product except where flagged.
+This appendix marks every claim in the package as **[CANON]** (verifiably in one of your uploaded books, with the citation), **[TABLE]** (from the So Skire world list in Appendix E), **[WIKI]** (from the Traveller Wiki pages for the So Skire Subsector, Hell and Digriz, read while building this), **[SHEET]** (the Traveller Map world data sheet for Palin, transcribed in Appendix E), **[GEN]** (the seed-based system and world map generator, run on Palin's UWP), **[RH]** (the Robot Handbook), **[SING]** (the Singularity Sourcebook), or **[HOMEBREW]** (invented for this campaign). Nothing is lifted from a published product except where flagged.
 
 ---
 
@@ -9,6 +9,7 @@ This appendix marks every claim in the package as **[CANON]** (verifiably in one
 - **Ashkeep never existed.** The first versions set the campaign on a world called Ashkeep (hex 1608), which I invented. It was not in any of your books or on your So Skire list. It has been replaced everywhere by **Palin (2234)**, a real entry in the So Skire list, and its invented UWP, Law Level, Tech Level and Government are gone.
 - **So Skire is not an unrelated sector.** An earlier version of this appendix said the Old Expanses So Skire Subsector was geographically unrelated to your Alpha Crucis and Solomani Rim campaign region. That was wrong. The Dagir Subsector map in Solomani Front carries a label reading, "To So Skire," and the table you supplied (with the four Confederation worlds on its southern edge) is that neighbouring subsector.
 - **Hell was not shown to be a Rim War prison.** An earlier version said Hell (2237) was established as an Imperial prison during the Solomani Rim War. The wiki page I read this session says only that Hell hosts a prison world, exile camp or prison camp, and it does not mention the Rim War. The Px trade code in your table agrees with the prison function. The Rim War link was unsupported and has been removed.
+- **Palin is a moon, not a planet.** The generator's system view places the mainworld as a satellite of the innermost gas giant, and Chapter 2 now says so, with the tidal lock and sky effects as [HOMEBREW] consequences. When the generator was forced to treat Palin as a planet it came out locked and lost its poles, so the moon version is the canon one.
 - **Gravity was wrong.** An earlier Chapter 2 said Palin's gravity was roughly a third of a G. The data sheet gives 0.50 g, and the chapter now says so.
 
 ---
@@ -84,8 +85,14 @@ All data is **[TABLE]**. The N, Bases and Zone columns were separated by tab pos
 
 ---
 
+## APPENDIX F, THE HAZARD SITE CHARTER
+
+Entirely **[HOMEBREW]**: the charter's terms, the schedule, the zone boundary, fees, bond, checks, penalties and term. The only sourced elements are Law Level 9's ban on all weapons and armour and the 2D Law and Travellers procedure, both **[CR]**, and the arithmetic that gives five rolls in six.
+
+---
+
 ## THE SHORT VERSION
 
 Palin's UWP, stars, nobility, bases, neighbours and the four Confederation worlds on the border are real data from your So Skire list. The Dagir cluster background is real Solomani Front text. The rules tables used in Chapter 2 are real Core Rulebook text, with a few numerals to double-check against the printed book. Everything with a proper noun you do not recognise is mine: Halcourt, Sir Teodor Brandt, the Palin Civil Registry, *Heliarch*, *Kovalenko-Straub*, ARBITER, COUNTERSIGN, Meridian Field and the shell-squatters.
 
-*Last updated: 2026-12-23*
+*Last updated: 2026-12-24*

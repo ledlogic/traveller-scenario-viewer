@@ -12,16 +12,17 @@ The party lands at the Halcourt downport, a class B starport under a dome. Law L
 
 ### The apron, a mixed field [HOMEBREW]
 
-Walking in from the ramp, the party crosses the downport apron, and the hulls on it show who is doing business on Palin now. Imperial hulls carry a bare registry stencilled on the bow beside the Imperial sunburst, in the form subsector letter, world hex, serial. Confederation hulls carry the prefix SC, then the world hex and serial, beside a sun-and-Earth roundel. The Registry takes berth fees from every one of them, and nobody on the apron looks twice.
+Walking in from the ramp, the party crosses the downport apron, and the hulls on it show who is doing business on Palin now. Imperial hulls carry a bare registry stencilled on the bow beside the Imperial sunburst, in the form subsector letter, world hex, serial. Confederation hulls carry the prefix SC, then the world hex and serial, beside a sun-and-Earth roundel. Each ship takes two berths, its own and a neighbour, and the one hull too big for the dome sits on open ground outside it. The Registry takes berth fees from every one of them, and nobody on the apron looks twice.
 
 | Berth | Vessel | Marking | Flag | What the party sees |
 |---|---|---|---|---|
-| 3 | Free trader *Patient Margin* | O-2236-0418 | Imperial | A regular from Di Meola, rented berth, crew bored and friendly. |
-| 5 | Free trader *Quiet Arithmetic* | SC-2440-1187 | Confederation | Registered at Digriz. The hull is clean and the paint is fresh. See Captain Ankrum, below. |
-| 7 | Far trader *Last Honest Debt* | O-1834-2290 | Imperial | A Peart hull, but the sunburst has been repainted, and the number is slightly off true. |
-| 9 | Courier *Ginger Hollow* | IISS-Y-0442 | Imperial | A Scout Service courier in transit, refuelling and leaving. |
-| 11 | Fat trader *Pale Meridian* | SC-1834-5509 | Confederation | Peart hex, Confederation prefix. Scraped Imperial stencilling shows under the new paint. |
+| 2 and 3 | Free trader *Patient Margin* | O-2236-0418 | Imperial | A regular from Di Meola, rented berth, crew bored and friendly. |
+| 4 and 5 | Free trader *Quiet Arithmetic* | SC-2440-1187 | Confederation | Registered at Digriz. The hull is clean and the paint is fresh. See Captain Ankrum, below. |
+| 6 and 7 | Far trader *Last Honest Debt* | O-1834-2290 | Imperial | A Peart hull, but the sunburst has been repainted, and the number is slightly off true. |
+| 8 and 9 | Courier *Ginger Hollow* | IISS-Y-0442 | Imperial | A Scout Service courier in transit, refuelling and leaving. |
+| 12 and 13 | Far trader *Sedimental Value* | Chartered, Halcourt | Expedition ship | The party's own ship, a modified far trader chartered from an independent contractor out of Halcourt (Chapter 5). |
 | 14 | Halcourt lighter | PAL-0003 | Local | A shuttle for the dome. Palin's own tag, belonging to no empire. |
+| Outside the dome | Fat trader *Pale Meridian* | SC-1834-5509 | Confederation | Too big for the dome berths, so she sits on open ground east of the shipyard. Peart hex, Confederation prefix. Scraped Imperial stencilling shows under the new paint. |
 
 ![The Halcourt downport apron](img/meridian-halcourt-apron.png)
 
@@ -114,4 +115,4 @@ Gauss weapons are TL12 and TL13, well above Palin's TL10 baseline, so any local 
 
 The dropship is a sign of the Confederation's growing presence on Palin. If the luck roll came up **Stripped** or **Raided**, the boot tracks and the missing gauss weapons lead back to Captain Ankrum's crew from *Quiet Arithmetic* (section 6.2), who have been stripping the wreck for months. If it came up **Disturbed**, someone has been taking a few items at a time, and Ankrum's crew is the likeliest culprit. If it came up **Untouched**, Ankrum has not yet found it, and the party now holds something he would pay well for. In every case Ankrum would rather buy than steal, and he never asks what the party plans to do with the rest. The cache and the *Heliarch* connection are the same story, which is that the Confederation has been looking for a way into the Concourse since long before the quake opened one.
 
-*Last updated: 2026-12-23*
+*Last updated: 2026-12-26*

@@ -11,7 +11,7 @@
 
 ---
 
-## 2.1: THE UWP, DIGIT BY DIGIT
+## 2.1: THE UWP, DIGIT BY DIGIT, B430489-A
 
 | Code | Meaning | What it means at the table |
 |---|---|---|
@@ -28,9 +28,13 @@
 
 ## 2.2: THE SYSTEM
 
-Palin's primary is a pair of M1 V red dwarfs [TABLE], called **Palin A** and **Palin B** here. Orbits are the referee's choice. A good default is that the mainworld circles Palin A closely while Palin B hangs in the sky as a smaller, dimmer second sun, so everything on the surface is lit in two shades of dull red.
+Palin's primary is a pair of M1 V red dwarfs [TABLE], called **Palin A** and **Palin B** here. The map generator's layout for this system [GEN] puts Palin A at the centre with the mainworld as a moon of the innermost gas giant, and Palin B as a distant secondary system at 0.76 AU, so Palin B shows as a small, dim second sun and everything on the surface is lit in two shades of dull red.
 
 The table gives the system 8 worlds with a PBG of 214 [TABLE]. Beyond the mainworld that means one planetoid belt, four gas giants, and two further minor worlds that nothing describes. The four gas giants make unrefined fuel trivial to skim, and the belt, which locals call the Cinders [HOMEBREW], explains the Economic extension's Resources value of B, abundant [TABLE, SHEET]. Read together, the data describes a world rich in rock and short of people: Resources abundant, Labour in the thousands, Infrastructure very limited, Efficiency good [SHEET]. That is the economic reason Meridian Field mattered so much to Halcourt, and the reason Grit's profession is worth hiring.
+
+**Palin is a moon.** The mainworld is not a planet. It is the satellite of the innermost gas giant, a Large Gas Giant with a ring system at 0.18 AU from Palin A, which sits inside the habitable zone of an M1 V star [GEN]. The generator seats the mainworld in the giant's orbit "gee", 564,386 km from it, and names that body nothing, so here the gas giant is simply **the Giant**, and "Palin" always means the moon. The moon's 6,417 km diameter agrees with the 6,400 km of Size 4 [GEN, SHEET]. The generator's gravity of 0.32 g comes from an assumed density, and this package keeps the data sheet's 0.50 g [SHEET].
+
+**Tidal lock and the sky [HOMEBREW].** The moon circles the Giant once every 1 day, 21 hours, 41 minutes and 45 seconds and rotates in the same 45.69 hours, so it is locked to the Giant [GEN]. One hemisphere always faces the Giant and the other never sees it. Halcourt and Meridian Field are on the near side, so the Giant hangs almost fixed in the sky, going through phases once per orbit and sometimes passing between the moon and Palin A. The Giant orbits Palin A in roughly 40 days (assuming a half-solar-mass star), so the stars rise and set about every two days, not every 46 hours, and each orbit can bring a long dim stretch in the Giant's shadow. The poles survive because the lock is to the Giant, not to the star, and the generator's map keeps its polar ice caps and wastelands. The generator also shows a 45 degree axial tilt, which the referee may ignore. The far side is a good place for anything the party is not meant to find yet.
 
 ---
 
@@ -86,7 +90,7 @@ Palin itself is deep in Imperial space and unwatched in the way only a backwater
 
 Law Level 9 sits on the last row of the Core Rulebook's Law Level table, where all weapons and all armour are banned [CR]. The data sheet words the same level as possession of weapons outside the home being prohibited [SHEET], so the practical rule is that nothing is carried in public. Under the Law and Travellers procedure in the World Creation chapter, the authorities take an interest whenever a 2D roll comes in at or below the Law Level, so at Law 9 that is five rolls in six [CR, arithmetic]. The expedition cannot simply walk off the downport armed.
 
-**Hazard Site Charter** [HOMEBREW]. The Resident's office issues the expedition a charter naming the individuals allowed to carry arms and armour, restricted to the exclusion zone around Meridian Field. Everything else is bonded in a locker at the Halcourt downport. By default only Rurik is named. Alcala's sidearm and Draeger's holdout pistol are not covered, and each is a quiet arrest waiting to happen if it leaves the ship inside Halcourt.
+**Hazard Site Charter** [HOMEBREW]. The Resident's office issues the expedition a charter naming the individuals allowed to carry arms and armour, restricted to the exclusion zone around Meridian Field. Everything else is bonded in a locker at the Halcourt downport. By default only Rurik is named. Alcala's sidearm and Draeger's holdout pistol are not covered, and each is a quiet arrest waiting to happen if it leaves the ship inside Halcourt. The full terms, including how to add names, the fees and the penalties, are in **Appendix F**.
 
 **Autonomous Systems Ordinance** [HOMEBREW]. Passed after 1094, it bans unregistered autonomous systems outright. Androids need a Registry card to leave the downport. Remi's personhood rests on the Confederation's android statute (Chapter 3), which the Imperium does not recognise on its own soil, and Bracket has no papers at all. Both are a negotiation with the Resident's office before the expedition can leave Halcourt. The 37th Amendment of the Shudusham Concords, which bars an android from passing as a living being, is the model many Imperial worlds copy [RH], so how Palin's Registry reads it decides whether Remi, a Persona-class android, needs a card, a waiver or a lawyer [HOMEBREW].
 
@@ -103,4 +107,4 @@ Chapter 1 leaves the patron to the referee. With real neighbours available, four
 
 Whichever is chosen, the border supplies the pressure: the Confederation's main worry along it is smuggling [SF], and a buried complex of TL 10 to 12 robotics hardware is exactly what both sides would rather the other not reach first.
 
-*Last updated: 2026-12-23*
+*Last updated: 2026-12-24*
