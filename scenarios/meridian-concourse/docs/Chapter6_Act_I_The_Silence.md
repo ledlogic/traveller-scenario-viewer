@@ -1,4 +1,4 @@
-# CHAPTER 6, ACT I: ARRIVAL AND THE SILENCE
+# CHAPTER 6, ACT I: THE SILENCE
 
 *Soundtrack:* [Listen on YouTube](https://www.youtube.com/watch?v=2y2NPW2Ls_A)
 

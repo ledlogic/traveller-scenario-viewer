@@ -34,7 +34,9 @@ The table gives the system 8 worlds with a PBG of 214 [TABLE]. Beyond the mainwo
 
 **Palin is a moon.** The mainworld is not a planet. It is the satellite of the innermost gas giant, a Large Gas Giant with a ring system at 0.18 AU from Palin A, which sits inside the habitable zone of an M1 V star [GEN]. The generator seats the mainworld in the giant's orbit "gee", 564,386 km from it, and names that body nothing, so here the gas giant is simply **the Giant**, and "Palin" always means the moon. The moon's 6,417 km diameter agrees with the 6,400 km of Size 4 [GEN, SHEET]. The generator's gravity of 0.32 g comes from an assumed density, and this package keeps the data sheet's 0.50 g [SHEET].
 
-**Tidal lock and the sky [HOMEBREW].** The moon circles the Giant once every 1 day, 21 hours, 41 minutes and 45 seconds and rotates in the same 45.69 hours, so it is locked to the Giant [GEN]. One hemisphere always faces the Giant and the other never sees it. Halcourt and Meridian Field are on the near side, so the Giant hangs almost fixed in the sky, going through phases once per orbit and sometimes passing between the moon and Palin A. The Giant orbits Palin A in roughly 40 days (assuming a half-solar-mass star), so the stars rise and set about every two days, not every 46 hours, and each orbit can bring a long dim stretch in the Giant's shadow. The poles survive because the lock is to the Giant, not to the star, and the generator's map keeps its polar ice caps and wastelands. The generator also shows a 45 degree axial tilt, which the referee may ignore. The far side is a good place for anything the party is not meant to find yet.
+**Tidal lock and the sky [HOMEBREW].** The moon circles the Giant once every 1 day, 21 hours, 41 minutes and 45 seconds and rotates in the same 45.69 hours, so it is locked to the Giant [GEN]. One hemisphere always faces the Giant and the other never sees it. Halcourt and Meridian Field are on the near side, so the Giant hangs almost fixed in the sky, a banded disc about 10.5 degrees across (the Giant is 103,756 km in diameter, roughly twenty times the width of Earth's moon in our sky), going through phases once per orbit. Palin A is a pinpoint by comparison, about 1.6 degrees across, and the Giant's mass works out at roughly 2 Jupiters from the moon's orbit. The Giant orbits Palin A in roughly 39 days (assuming a half-solar-mass star), so the stars cross the sky about every 48 hours, not every 46, and that is the local day.
+
+**Seasons and eclipses [GEN, HOMEBREW].** The generator gives the moon's orbit a 45 degree inclination to the Giant's own orbit, and the Giant's year is the Palin year, so a local year is about 39 days and the seasons are extreme. At the solstices Palin A's path through the sky is tipped 45 degrees off the moon's equator, which gives long midnight-sun and polar-night stretches above 45 degrees latitude, and at the equinoxes the sun follows an ordinary day and night. The inclination also means eclipses are seasonal. The Giant covers Palin A only when the star lies within about 5 degrees of the moon's orbital plane, which happens around the two equinoxes of each 39-day year, and then only if the moon is at the right point in its 1.9-day orbit. On this model that comes to about 15 eclipses per Imperial year, each lasting up to roughly 80 minutes and averaging about an hour, at roughly one every 20 days, with some equinoxes passing without one. The poles survive because the lock is to the Giant, not to the star, and the generator's map keeps its polar ice caps and wastelands. The far side of the moon never sees the Giant and is a good place for anything the party is not meant to find yet.
 
 ---
 
@@ -68,7 +70,7 @@ Palin itself is deep in Imperial space and unwatched in the way only a backwater
 
 ---
 
-![Halcourt, the domed town on the plateau](img/halcourt.webp)
+![Palin, the world map](img/palin-world-02.png)
 
 **Image prompt:** *A domed frontier town on a high red desert plateau, a cluster of low pressure domes and a utilitarian downport with a few landed traders, patchwork additions to a decades-old military depot, dust storm on the horizon, thin dark sky with two red suns, grounded hard-sci-fi establishing shot.*
 
@@ -107,4 +109,4 @@ Chapter 1 leaves the patron to the referee. With real neighbours available, four
 
 Whichever is chosen, the border supplies the pressure: the Confederation's main worry along it is smuggling [SF], and a buried complex of TL 10 to 12 robotics hardware is exactly what both sides would rather the other not reach first.
 
-*Last updated: 2026-12-24*
+*Last updated: 2026-12-26*

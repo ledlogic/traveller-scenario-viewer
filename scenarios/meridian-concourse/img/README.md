@@ -4,7 +4,7 @@ Naming convention: lowercase, .webp. Drop the files in this folder. Served at /s
 
 ## Setting (Chapter 2)
 - palin-orbit.webp   (Palin from orbit, desert world, twin red dwarfs)
-- halcourt.webp      (the domed town on the plateau)
+- palin-world-02.png (the Palin world map, from the seed generator)
 - meridian-field.webp (the airport and bazaar in its trench before the collapse)
 
 ## Characters (Chapter 3), portrait prompts are in each character's entry
@@ -37,7 +37,7 @@ The ten character portrait prompts are in each character's entry in Chapter 3. T
 ## Setting (Chapter 2)
 
 - **palin-orbit.webp:** *A small cold desert world seen from orbit, red-brown and iron-oxide regolith with pale polar caps, thin hazy atmosphere, two small red dwarf suns low in the black sky behind it, one slightly brighter than the other, a single tiny starport station in orbit, grounded hard-sci-fi space illustration, wide cinematic framing.*
-- **halcourt.webp:** *A domed frontier town on a high red desert plateau, a cluster of low pressure domes and a utilitarian downport with a few landed traders, patchwork additions to a decades-old military depot, dust storm on the horizon, thin dark sky with two red suns, grounded hard-sci-fi establishing shot.*
+- **palin-world-02.png:** The world map for Palin, an icosahedral unfolding screenshot from the seed generator. It is not an AI image, so it has no prompt.
 - **meridian-field.webp:** *Cutaway view of a vast linear airport and bazaar built into a natural trench, shops and offices cantilevered off a hard rock cliff face, a long central corridor of gardens, biohabs and zoos running down the middle, winged atmospheric flyers parked on the surface apron above, warm lamplight below against red desert light above, bustling and prosperous, pre-collapse, detailed hard-sci-fi architectural illustration.*
 
 ## NPCs (Chapter 4)
