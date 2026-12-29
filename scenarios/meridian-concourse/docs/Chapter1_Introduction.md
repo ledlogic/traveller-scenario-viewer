@@ -115,11 +115,11 @@ Law Level 9 means carrying weapons or armour outside the home is banned. The exp
 
 ## 1.5: MISSION OBJECTIVES
 
-The expedition has been chartered (by a patron of the referee's choosing: a salvage consortium, an insurance syndicate settling a century-old claim, an Imperial heritage-recovery office with an unusually specific interest, or the corporate rep's own employer; see **Chapter 2, The Patron**, and **Chapter 3, Character 4**) with three stated objectives, in priority order:
+The expedition has been chartered (by a patron of the referee's choosing: a salvage consortium, an insurance syndicate settling a twenty-five-year-old claim, an Imperial heritage-recovery office with an unusually specific interest, or the corporate rep's own employer; see **Chapter 2, The Patron**, and **Chapter 3, Character 4**) with three stated objectives, in priority order:
 
 1. **Establish what happened.** Eleven days of corporate war destroyed Meridian Field in 1094. No official inquiry was ever completed. The companies involved settled quietly with a cooperative Registry, sealed the site, and the paper trail goes cold. Someone now wants a real answer: was it sabotage, a runaway arms race, or something that got out of anyone's control? (See **Appendix A**. The referee knows the truth, and the players should have to dig for it.)
 
-2. **Assess what remains.** A century-plus-old commercial concourse, sealed and largely undisturbed, is worth a fortune in salvage rights alone, if it is stable, and if whatever is still running down there can be dealt with.
+2. **Assess what remains.** A commercial concourse, sealed for twenty-five years and largely undisturbed, is worth a fortune in salvage rights alone, if it is stable, and if whatever is still running down there can be dealt with.
 
 3. **Determine viability for reopening.** The patron's real interest (revealed as the campaign progresses) is whether Meridian Field's substructure, including its still-functional if hostile computer cores, could be recovered rather than demolished.
 
@@ -135,6 +135,6 @@ Chapter 5 collects the ship, the vehicles and the drones. The campaign itself ru
 
 - **Act I, The Silence (Chapter 6):** Transit to Palin, arrival at the Halcourt downport (where Law Level 9 and the Hazard Site Charter shape what the party can carry), hiring and prep, the flight out to the sinkhole, and the incident that disables the ship's professional crew.
 - **Act II, The Concourse Approach (Chapter 7):** Entry, the shell-squatter-infested flyer graveyard, first contact with automated Concourse systems, the air and the evidence of the bazaar level, and the Miner and Safety Officer earning their keep as two genuinely separate disciplines (Appendix C).
-- **Act III, Arbitration (Chapter 8):** Reaching the two mainframes, learning the true history (Appendix A is the payoff), the players' choice about what to do with ARBITER and COUNTERSIGN (Appendix B), and then getting out, or deciding to stay and hold the site, which changes the campaign's shape entirely.
+- **Act III, Arbitration (Chapter 8):** Reaching the two mainframes, learning the true history (Appendix A is the payoff), the players' choice about what to do with ARBITER and COUNTERSIGN (Appendix B), and then getting out, or deciding to stay and hold the site, which changes the campaign's shape entirely. Section 8.4 closes the story: the officers, the patron and who owns the Concourse.
 
-*Last updated: 2026-12-26*
+*Last updated: 2026-12-29*

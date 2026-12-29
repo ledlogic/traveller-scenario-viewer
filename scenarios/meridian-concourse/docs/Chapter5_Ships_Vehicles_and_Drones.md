@@ -16,7 +16,7 @@ A chartered 200-ton far trader, refitted for survey/salvage work: extra cargo wi
 
 **Standard crew (NPCs) at expedition start:** Captain and Senior Pilot Aveline Devereux-Sato, Senior Engineer Bram Voskuijlen and Medic and Steward Hana Oyelaran. All three are described in **Chapter 4**.
 
-**The one relevant refit, Neural Shipboard Uplink:** *Sedimental Value*, like most modern charter vessels running hazardous or time-critical work, has its three senior officers fitted with subdermal shipboard uplink implants, a standard, unremarkable, entirely legal augmentation that lets a rated officer interface directly with ship's systems (helm, engineering diagnostics, astrogation plot) without a physical console, cutting critical response time in an emergency. It is considered good practice, not exotic technology, and none of the ten PCs have it: junior/backup specialists on a charter this size are never issued the implant, both because of cost and because backup crew are meant to be able to function *without* relying on ship-integrated augmentation, precisely in case something happens to the people who do.
+**The one relevant refit, Neural Shipboard Uplink:** *Sedimental Value*, like most modern charter vessels running hazardous or time-critical work, has its three senior officers fitted with subdermal shipboard uplink implants, a standard, unremarkable, entirely legal augmentation that lets a rated officer interface directly with ship's systems (helm, engineering diagnostics, astrogation plot, sickbay monitors) without a physical console, cutting critical response time in an emergency. It is considered good practice, not exotic technology, and none of the ten PCs have it: junior/backup specialists on a charter this size are never issued the implant, both because of cost and because backup crew are meant to be able to function *without* relying on ship-integrated augmentation, precisely in case something happens to the people who do.
 
 Something happens to the people who do.
 
@@ -107,4 +107,4 @@ Options         Transceiver (short range, COUNTERSIGN network only),
 
 ---
 
-*Last updated: 2026-12-23*
+*Last updated: 2026-12-26*

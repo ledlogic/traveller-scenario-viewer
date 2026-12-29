@@ -102,11 +102,11 @@ Law Level 9 sits on the last row of the Core Rulebook's Law Level table, where a
 
 Chapter 1 leaves the patron to the referee. With real neighbours available, four options fit the data:
 
-- **A Tama syndicate.** An insurance or salvage consortium on the nearest class A port, settling a claim from a century that nobody wanted to open.
+- **A Tama syndicate.** An insurance or salvage consortium on the nearest class A port, settling a twenty-five-year-old claim that nobody wanted to open.
 - **An Atkins combine.** A high-tech industrial concern that wants the arbitration cores and has money to spend quietly.
 - **A Digriz company.** A Confederation corporate polity working through Draeger's old SolSec contacts. It has the border context, the motive, and the deniability.
 - **The Resident's own office.** Sir Teodor Brandt, cleaning up before an audit from the naval staff at Di Meola.
 
 Whichever is chosen, the border supplies the pressure: the Confederation's main worry along it is smuggling [SF], and a buried complex of TL 10 to 12 robotics hardware is exactly what both sides would rather the other not reach first.
 
-*Last updated: 2026-12-26*
+*Last updated: 2026-12-29*

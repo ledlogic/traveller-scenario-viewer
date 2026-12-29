@@ -61,7 +61,7 @@ Age 34 | Homeworld: Perstein B559476-C (Dagir Subsector) | Ex-Solomani Confedera
 - Tactics (military) 1
 - Vacc Suit 1
 
-**Gear:** Combat armour (worn, TL7), advanced combat rifle w/ 3 spare magazines, snub pistol (concealed, gauss-safe rounds, won't puncture a hull), 2 frag grenades, comm headset w/ encrypted channel, breach kit (basic). On Palin, where Law Level 9 bans all weapons and armour, Rurik is the one person named on the expedition's Hazard Site Charter, and only inside the exclusion zone (Chapter 2).
+**Gear:** Combat armour (worn, TL7), advanced combat rifle w/ 3 spare magazines, snub pistol (concealed, gauss-safe rounds, won't puncture a hull), 3 frag grenades (Cr30 each, 0.5 kg each), comm headset w/ encrypted channel, breach kit (basic). On Palin, where Law Level 9 bans all weapons and armour, Rurik is the one person named on the expedition's Hazard Site Charter, and only inside the exclusion zone (Chapter 2).
 
 **Weapons:** Advanced combat rifle, snub pistol, CR22:126, and Grenade Weapons CR22:131.
 
@@ -69,7 +69,7 @@ Age 34 | Homeworld: Perstein B559476-C (Dagir Subsector) | Ex-Solomani Confedera
 |---|---|---|---|---|---|
 | Advanced combat rifle | 10 | 450m | 3D | 40, plus 3 spare magazines | Auto 3, Scope, 40mm grenade adaptor (no grenades carried) |
 | Snub pistol | 8 | 5m | 3D-3 | 6 | Zero-G, concealed, gauss-safe rounds that will not puncture a hull |
-| Frag grenade (x2) | 6 | 20m | 5D | None, single use | Blast 9 |
+| Frag grenade (x3) | 6 | 20m | 5D | None, single use | Blast 9 |
 
 **Background:** Rurik did two tours pacifying asteroid-belt smuggling operations for the Confederation Marines before her unit was reassigned somewhere she'd rather not discuss. She takes charter security work because it pays and nobody asks about her discharge paperwork.
 
@@ -544,4 +544,4 @@ Age 45 | Homeworld: Ke-Ady C555632-8 (Dagir Subsector) | Backup astrogator to se
 | 1096 to 1112 | 22 to 38 | Free-trade astrogator | Years of work, flying with Devereux-Sato |
 | 1112 to 1119 | 38 to 45 | Independent astrogator | Plots on her own isolated slate by habit, and took this berth as a favour |
 
-*Last updated: 2026-12-23*
+*Last updated: 2026-12-26*

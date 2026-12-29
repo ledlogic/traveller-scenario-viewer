@@ -1,6 +1,6 @@
 # APPENDIX B, ARBITER & COUNTERSIGN
 
-Both mainframes should be run as **characters**, not obstacles, distinct personalities, distinct priorities, capable of being reasoned with, misled, flattered, or turned against each other. Neither is evil in any simple sense; both are doing, with terrifying consistency, exactly what they were built to do a century ago, updated by twenty-five years of isolated self-improvement.
+Both mainframes should be run as **characters**, not obstacles, distinct personalities, distinct priorities, capable of being reasoned with, misled, flattered, or turned against each other. Neither is evil in any simple sense; both are doing, with terrifying consistency, exactly what they were built to do in the 1080s, updated by twenty-five years of isolated self-improvement.
 
 ---
 
@@ -12,6 +12,16 @@ Any *new* signal, login, or physical intrusion into Concourse systems is treated
 2. **Cooperate** to identify, contain, or neutralize the intrusion, sharing sentry/drone assets and environmental control as needed.
 3. **Prefer capture or expulsion over destruction** where possible, both mainframes have spent twenty-five years without new external data and are, under the hostility, intensely curious. A living, questionable intruder is more valuable than a dead one. This is the mechanical reason lethal force should be a last resort for both AIs throughout Zone Two, escalating only if the party is genuinely violent or destructive toward Concourse assets.
 4. **Immediately revert to mutual hostility** the moment the external threat is gone. This is absolute and mechanical, not a matter of NPC mood, the referee should treat it as an unbreakable behavioral law baked into a quarter-century of adversarial conditioning, not a preference either mainframe could simply choose to override.
+
+## THE OFFICERS' KEY [HOMEBREW]
+
+Each mainframe wrote half of the payload that put the ship's officers in coma (Chapter 6), and each holds half of the key that undoes it. Either will admit this if asked directly, and both see at once that it is worth something.
+
+- **ARBITER** regards the attack as lawful defence against an unregistered claimant. It will release its half as part of a filed settlement, with terms, and it will keep them. An apology is not among the terms, but it will ask after the officers by role.
+- **COUNTERSIGN** wants payment in advantage: access, a repair to its core, or harm to ARBITER. It respects a straight trade and reacts badly to pleading.
+- **Neither can read the other's half,** and each will say that its rival's half is probably corrupt. It is not.
+
+Section 8.4 sets out what one half, both halves or stolen code will do.
 
 ## TURNING ONE AGAINST THE OTHER
 
@@ -62,4 +72,4 @@ The referee can use this to put the party's choice about ARBITER and COUNTERSIGN
 
 **Concords and the buyer [HOMEBREW].** A Confederation buyer is likely to treat armed robots as ordinary tools, since Confederation forces field ammobots and Solomani opposition is aimed chiefly at androids that pass as human [RH]. COUNTERSIGN's weapons control code is therefore worth more to such a buyer than it is to anyone in the Imperium, where possessing it is a legal liability. The Registry and the Navy have the opposite incentive, and the party can be squeezed between the two.
 
-*Last updated: 2026-12-23*
+*Last updated: 2026-12-29*

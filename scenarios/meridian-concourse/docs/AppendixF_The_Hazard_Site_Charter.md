@@ -12,7 +12,7 @@ The charter is deliberately dull. It lists a named person, a numbered schedule o
 
 ## WHO IS NAMED
 
-By default the charter names one person, **Cpl. Talyn Rurik**, as the expedition's armed security, and her schedule is the gear on her sheet in Chapter 3: combat armour, advanced combat rifle with spare magazines, and snub pistol. The clerk strikes the two frag grenades from the schedule at issue, because explosives need the Resident's own signature and nobody offers it unprompted.
+By default the charter names one person, **Cpl. Talyn Rurik**, as the expedition's armed security, and her schedule is the gear on her sheet in Chapter 3: combat armour, advanced combat rifle with spare magazines, and snub pistol. The clerk strikes the three frag grenades from the schedule at issue, because explosives need the Resident's own signature and nobody offers it unprompted.
 
 Nobody else is named, which is why Alcala's autopistol, Draeger's holdout pistol and Ilkovic's piston fist and staff all stay bonded at the downport. Chapter 6's dropship locker is a gap the party may notice: it lies inside the zone, so anything drawn from it is lawful on the plateau, but whoever carries it back into Halcourt is in breach.
 
@@ -49,4 +49,4 @@ The charter is issued for the term of the expedition's permit, which the referee
 - **Captured or recovered hardware.** A combat remnant, a salvaged weapon or a recovered *Heliarch* or *Kovalenko-Straub* system is not on anyone's schedule. Under Palin's property rules the owner is liable for what a machine does (Appendix A), so recovered gear is a legal problem the party has not yet noticed.
 - **The mainframes.** Neither ARBITER nor COUNTERSIGN, nor any dealing with them, is within the charter's purpose, and the Resident will say so if asked.
 
-*Last updated: 2026-12-24*
+*Last updated: 2026-12-26*

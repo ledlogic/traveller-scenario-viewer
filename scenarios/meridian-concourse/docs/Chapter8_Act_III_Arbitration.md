@@ -4,7 +4,7 @@
 
 ## 8.1: THE ARBITRATION FLOOR
 
- the atrium at this zone's center is where the party will eventually need to go to reach either mainframe's physical access point (Zone Three has the hardware; the Floor has the last remaining *neutral* terminal both mainframes still recognize as legitimate, per their original charter, using it is the single safest way to communicate with either system without immediately being treated as a combat threat). A large, dust-shrouded holographic dispute-status board still flickers here, cycling meaninglessly through a century-old backlog of unresolved arbitration cases. Small, eerie, and worth describing in full.
+The Arbitration Floor, the atrium at the center of Zone Two, is where the party will eventually need to go to reach either mainframe's physical access point (Zone Three has the hardware; the Floor has the last remaining *neutral* terminal both mainframes still recognize as legitimate, per their original charter, using it is the single safest way to communicate with either system without immediately being treated as a combat threat). A large, dust-shrouded holographic dispute-status board still flickers here, cycling meaninglessly through a twenty-five-year-old backlog of unresolved arbitration cases. Small, eerie, and worth describing in full.
 
 ---
 
@@ -31,4 +31,59 @@ The lowest accessible level, and the only one still under active, deliberate env
 
 Getting out is its own problem. The standing protocol does not end when the party stops fighting, and neither mainframe has any reason to let a known intruder leave quietly. If the party has turned one against the other, or brokered a truce, the exit is a negotiated one. If not, the party fights its way up through the same zones it came down. The party can also decide to stay, hold the site, and call for help from Halcourt, which turns the campaign into an occupation: the patron, the Resident and the Registry all have an opinion about who now owns the Concourse.
 
-*Last updated: 2026-12-26*
+---
+
+## 8.4: AFTERMATH [HOMEBREW]
+
+What the party did on the Infrastructure Deck decides three things: whether the officers wake, who owns the Concourse, and what the trip home costs. Settle them in that order. The officers are the ending the players will remember.
+
+### The officers
+
+The payload that felled Devereux-Sato, Voskuijlen and Oyelaran was written by both mainframes at once, and each wrote half. The key that undoes it is in two halves as well. ARBITER holds one and COUNTERSIGN holds the other, and neither can work out its rival's. Once applied, a full key works within the hour.
+
+| How Act III ends | What happens to the officers |
+|---|---|
+| Both mainframes give up their halves, through a brokered peace or two separate bargains | All three wake with clean implants. They are weak, frightened and missing a day. |
+| One mainframe gives up its half and the other does not | All three wake, but their implants are burned out. The dead hardware has to be removed on Atkins (TL13, three parsecs away), and none of them will uplink again until it is replaced. |
+| The party steals the payload code from either core (Intrusion, Appendix B) | Solt can build a key, as below. Code from both cores counts as a full key, and code from one counts as half. |
+| Both mainframes are destroyed, or the site is resealed, with no key taken | They stay in coma. Halcourt can keep them alive but cannot wake them. Atkins might, in time, and that is a campaign of its own. |
+| A mainframe leaves intact with a buyer or the patron | Its half of the key leaves with it unless the party took it first. The new owner will sell it, and knows what it is worth. |
+
+**Building a key from stolen code.** Difficult (10+) Electronics (computers) check (1D x 4 hours, INT). Ilkovic or Kwan can assist with an Average (8+) Medic check as a task chain (CR22:63). A failure costs the time and can be tried again. An Effect of -6 or worse burns out the implants, so the best the party can then hope for is the half-key result.
+
+**The waking scene.** Give it to the understudies. Devereux-Sato asks Alcala and Vidkun who has been flying her ship. Voskuijlen asks Kwan what he changed, and then checks it. Oyelaran asks who looked after the patients, and reads the chart. If only a half key was used, each of them reaches for a link that is no longer there. If nobody wakes, the ship belongs to the understudies now, and the referee should let that be quiet.
+
+### Who owns the Concourse
+
+| The party's choice | What follows |
+|---|---|
+| Destroys both mainframes | The site goes dark, and the air and heat below fail within days. Salvage is safe and worth far less. The patron calls it a breach of contract. |
+| Brokers a peace | The mainframes arbitrate again, with the party as witnesses. They will accept a neutral operator, and they will name one if asked. No Imperial authority can lawfully let two conscious machines run a port, so the peace lasts only while the Registry does not read its own files. |
+| Extracts one or both | The Navy, the patron and Captain Ankrum's broker all want the same crate. Whoever holds it inherits the liability for everything it did (Appendix A). |
+| Seals the site again | The Resident is delighted. The mainframes go back to their war, and they now know there is a world outside. |
+| Stays and holds the site | Section 8.3's occupation. The Charter's thirty days are the clock. |
+
+### The patron
+
+The patron wanted the cores intact and said so late, if at all. Delivery earns the full fee and an awkward silence about what was left out of the briefing. Anything less means an argument over the contract, which is Draeger's scene. An honest account of 1094 meets the first objective (Chapter 1) whatever happened to the cores, and it is the party's best defence.
+
+| Agent | What they do at the end |
+|---|---|
+| Lucan Marchetti | Pays for the truth about 1094 out of relief, then asks the party not to write it down. |
+| Dr. Priya Venkataraman-Holt | Offers the officers a place in an Atkins hospital, in exchange for a core or its records. |
+| Tomasz Wrede | Settles in cash, at night, and wants the hardware off Palin before the Navy audit. |
+| Halvard Idowu-Lindqvist | Asks for a report that does not mention Sir Teodor Brandt, and is ashamed to ask. |
+
+If the patron is dead or never came (Chapter 4), the deputy, or the agent arriving at last, plays the same part.
+
+### Halcourt and the Charter
+
+- **Weapons.** Dropship weapons left on the plateau cost nothing. Carried into Halcourt they are a breach: confiscation, about Cr1,000 each, and the Cr5,000 bond if the holder was Rurik (Appendix F). Remi's footage is evidence either way.
+- **The androids.** Whoever signed for Bracket is liable for Bracket, and may say so. A party that ends in the Resident's favour can ask for something better, which is a card in Bracket's own name.
+- **Sir Teodor Brandt.** The audit is coming whatever the party does. He will trade a great deal, including forgotten breaches and a renewed permit, for a file that makes 1094 look like his predecessor's problem. It was.
+
+### The last image
+
+End on the *Sedimental Value* lifting from Halcourt, and on who is in the captain's chair.
+
+*Last updated: 2026-12-29*

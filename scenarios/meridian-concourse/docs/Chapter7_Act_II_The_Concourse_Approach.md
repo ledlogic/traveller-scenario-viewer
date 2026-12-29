@@ -16,7 +16,7 @@ Run this as three descending zones. Zones One and Two are Act II (this chapter) 
 
 ## 7.2: ZONE ONE, THE FLYER GRAVEYARD (Surface / Airfield Level)
 
-The sinkhole drops into what was once the open apron and hangar rows where atmospheric flyers parked and were serviced between runs. A century of dust has drifted in through cracks and old ventilation shafts, half-burying a graveyard of winged aircraft, commercial short-haul flyers, a few private craft, one partially intact *Heliarch* security gunship, all coated in red dust, many with hull sections torn open by the original fighting.
+The sinkhole drops into what was once the open apron and hangar rows where atmospheric flyers parked and were serviced between runs. Twenty-five years of dust has drifted in through cracks and old ventilation shafts, half-burying a graveyard of winged aircraft, commercial short-haul flyers, a few private craft, one partially intact *Heliarch* security gunship, all coated in red dust, many with hull sections torn open by the original fighting.
 
 ![Zone One, the flyer graveyard](img/meridian-zone1-apron.png)
 
@@ -41,8 +41,30 @@ The heart of Meridian Field: three levels of shopfronts, brokerage stalls, custo
 
 **The threat: automated response.** ARBITER and COUNTERSIGN, now aware of the intrusion, begin actively responding. Per Appendix A, they cooperate against the party as a shared threat. Expect:
 - **Salvaged sentry drones** (Chapter 5), a handful of surviving/rebuilt security automata from both companies' original inventories, some patched together from both companies' parts, an uncomfortable visual detail for Bracket's player in particular.
-- **Environmental pressure**, doors that seal unexpectedly, lighting that guides (or misdirects) the party, life support that can be locally vented as a threat rather than a weapon (the mainframes would rather capture/study an intruder than kill one outright, see Appendix B, so expect non-lethal pressure before lethal force).
+- **Environmental pressure**, doors that seal unexpectedly (see Closing doors, below), lighting that guides (or misdirects) the party, life support that can be locally vented as a threat rather than a weapon (the mainframes would rather capture/study an intruder than kill one outright, see Appendix B, so expect non-lethal pressure before lethal force).
 - **The recovered evidence.** Scattered through brokerage stalls and customs offices are salvageable fragments of the original arbitration filings, physical backup data-slates, mostly corrupted, a few intact. Draeger's Advocate skill and Solt's Investigate/Electronics skill are the tools for piecing together Appendix A's history from these, in-world, rather than the referee simply telling the players. Budget three to five discoverable fragments, each revealing one beat of Appendix A (the arbitration charter, the drone collisions, the K-S self-destruct doctrine, the joint settlement, the sealing).
+
+### Closing doors [HOMEBREW]
+
+A door that shuts on someone is a hazard, not an attack, so nobody rolls to hit. Anyone in the doorway makes an **Average (8+) DEX check (1D seconds)** to get clear. Add Athletics (dexterity) if the Traveller has it, but do not apply the unskilled DM-3 if they do not. Low Gravity's DM-1 applies until a Traveller acclimatises (CR22:81).
+
+| Effect | Result |
+|---|---|
+| 0 or more | Clear. The player picks which side they land on. |
+| -1 | Clipped. Half damage, or a piece of gear is lost in the door. |
+| -2 to -5 | Full damage, and thrown to a side the referee picks. |
+| -6 or worse | Full damage and pinned, with 1D more damage each round until freed. |
+
+| Door | Damage |
+|---|---|
+| Interior sliding door | 1D |
+| Bulkhead door or iris valve | 2D |
+| Blast door | 3D |
+
+- **Armour.** Personal armour does not help, as with a fall (CR22:80).
+- **Freeing someone.** Average (8+) Athletics (strength) check (1D x 10 seconds, STR), the same as any feat of strength (CR22:65). This is Bracket's moment. An electronic door can also be reopened with a Difficult (10+) Electronics (computers) check (CR22:162).
+- **A warning.** An Average (8+) Recon check (INT) on the approach spots the door twitching on its track, and gives a Boon to the check to get clear.
+- **When a mainframe does it on purpose.** Apply a Bane. ARBITER and COUNTERSIGN want to split the party, not crush it, so the usual result is people on both sides of a sealed door. Save blast doors for COUNTERSIGN once it has stopped holding back.
 
 The zone's centrepiece, the Arbitration Floor itself, is the opening scene of Act III (Chapter 8).
 
@@ -94,10 +116,10 @@ Once infected, the Traveller must resist the disease with a series of END checks
 
 - **Medic check.** Treating the disease is a Core Rulebook task: **Treat Poison or Disease, Average (8+) Medic check (1D hours, EDU)** [CR p.69]. The Core Rulebook does not say what success does, so use this [HOMEBREW]: a successful treatment gives the patient **DM+2 to their next END check** against the disease. A failed treatment gives no bonus and costs the patient nothing.
 - **Panacea.** Panacea (Cr200 per dose, TL8+) lets a Traveller with no Medic skill treat a disease as if they had Medic 0 [CR]. It does not cure valley fever by itself, but it lets anyone make the Treat check.
-- **Antifungal course.** A course of antifungal drugs (TL9, Cr300, [HOMEBREW]) gives **DM+4 to each END check** while it lasts, and is the only thing that stops a disseminated case. Halcourt's pharmacy stocks it, and the *Sedimental Value*'s medbay holds 1D courses. Oyelaran (Chapter 4) knows to use it.
+- **Antifungal course.** A course of antifungal drugs (TL9, Cr300, [HOMEBREW]) gives **DM+4 to each END check** while it lasts, and is the only thing that stops a disseminated case. Halcourt's pharmacy stocks it, and the *Sedimental Value*'s medbay holds 1D courses. With Oyelaran in coma, Ilkovic or Kwan (Medic 1) can find it in her sickbay stores and give it.
 - **Long-term care.** A **Long-term Care** Medic check (Average, 8+, 1 day, EDU) [CR p.69] helps characteristic points come back. Points lost to the disease heal as normal natural healing once the disease is fought off [CR p.82].
 - **Natural recovery.** A healthy Traveller who rests and keeps drinking will often get through on their own, which is why the first check (Average, 8+) is not harsh. The danger is the Traveller who cannot rest, who is under pressure to keep working in the dust, or who is already weakened.
 
 **Using it at the table.** Valley fever is a slow-burn hazard like Ilkovic's air-quality readings: the exposure happens early, the symptoms arrive later, and by then the party has already left the dust. It rewards the crew that wears its helmet and decontaminates, and it punishes the one that removed a mask in Zone One "just for a minute". It pairs well with the radiation hot spots in Chapter 8: a character who has taken radiation damage is easier to infect.
 
-*Last updated: 2026-12-23*
+*Last updated: 2026-12-29*

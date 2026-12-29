@@ -2,7 +2,7 @@
 
 *Soundtrack:* [Listen on YouTube](https://www.youtube.com/watch?v=1A_FMeEZO6s)
 
-The people the party meets, or is told about, on Palin. Everything in this chapter is **[HOMEBREW]** except where a name comes from the So Skire table (Palin's Knight, Chapter 2). Statistics are left light on purpose: only the ship's officers and the mainframes matter in play for more than a scene, and the mainframes are built out in Appendix B.
+The people the party meets, or is told about, on Palin. Everything in this chapter is **[HOMEBREW]** except where a name comes from the So Skire table (Palin's Knight, Chapter 2). Characteristics and top skills are in section 4.7. Statistics are otherwise left light on purpose: only the ship's officers and the mainframes matter in play for more than a scene, and the mainframes are built out in Appendix B.
 
 ## 4.1: AT A GLANCE
 
@@ -10,12 +10,13 @@ The people the party meets, or is told about, on Palin. Everything in this chapt
 |---|---|---|
 | Aveline Devereux-Sato | Captain and senior pilot of the *Sedimental Value* | Act I |
 | Bram Voskuijlen | Senior engineer | Act I |
-| Hana Oyelaran | Medic and steward | Acts I to III |
+| Hana Oyelaran | Medic and steward | Act I |
 | Sir Teodor Brandt | The Resident, Palin's Knight | Acts I and III |
 | The Registry clerk | Palin Civil Registry | Act I |
 | The patron's agent | Whoever is paying, rolled on a table in 4.4 | Acts I to III |
 | ARBITER | *Heliarch*'s mainframe | Acts II and III |
 | COUNTERSIGN | *Kovalenko-Straub*'s mainframe | Acts II and III |
+| Captain Dov Ankrum | Captain of *Quiet Arithmetic* (Chapter 6) | Act I |
 | Scavenger crews | Halcourt independents | Act II |
 
 ## 4.2: THE SHIP'S OFFICERS (Act I)
@@ -36,9 +37,9 @@ The three senior officers of the *Sedimental Value*. All three are fitted with t
 
 - **Captain and Senior Pilot Aveline Devereux-Sato.** Veteran charter pilot, twenty years running exactly this kind of hazard-zone work. Mentor to Alcala (PC 9) and Vidkun (PC 10). Calm, dry, and the kind of professional whose absence the party feels at once.
 - **Senior Engineer Bram Voskuijlen.** Methodical and cautious. Mentor to Kwan (PC 8). Checks everything twice and says so.
-- **Medic and Steward Hana Oyelaran.** Runs the medical bay and passenger logistics. She is the one officer with no implant, so she is unharmed, and she can stabilise the three but cannot revive them. After the incident she becomes the party's most useful non-player ally, and the person who keeps the unconscious officers alive on the flight back to Halcourt.
+- **Medic and Steward Hana Oyelaran.** Runs the medical bay and passenger logistics. Her uplink ties her to the sickbay monitors and the life-support readouts, so she always knows who aboard is unwell before they do. She is linked in with the other two when the Concourse answers, and she goes down with them. Losing her hurts the party twice, because the person who would have treated the casualties is one of them. That leaves Ilkovic (PC 3) and Kwan (PC 8), both Medic 1, as the only medics aboard.
 
-After the incident all three officers are out of the campaign for good (Chapter 6). If the party presses on, Oyelaran can ride the ship back with the wounded.
+After the incident all three officers are in coma and out of play for the rest of the expedition (Chapter 6). Whether they wake is settled in section 8.4.
 
 ## 4.3: HALCOURT AND THE RESIDENT (Acts I and III)
 
@@ -91,6 +92,171 @@ Whichever agent the roll gives, the agent briefs the crew in Chapter 6, hands ov
 
 ## 4.6: USING THE NPCS
 
-None of these characters needs more than a name, a want and a voice at the table. The strongest scenes are the ones where an NPC says something the player does not yet know is important: the clerk's offhand mention of the archive, the Resident's refusal to meet anyone's eyes about 1094, Oyelaran's quiet account of exactly when the officers went down.
+None of these characters needs more than a name, a want and a voice at the table. The strongest scenes are the ones where an NPC says something the player does not yet know is important: the clerk's offhand mention of the archive, the Resident's refusal to meet anyone's eyes about 1094, Oyelaran's passing remark, a minute before the link, that everyone aboard is in perfect health.
 
-*Last updated: 2026-12-23*
+## 4.7: NPC PROFILES
+
+Characteristics are natural 2D rolls. Skills are the ones each NPC has at level 1 or higher, with the base skill at 0 beside any speciality. The mainframes are in Appendix B.
+
+| NPC | UPP | STR | DEX | END | INT | EDU | SOC |
+|---|---|---|---|---|---|---|---|
+| Aveline Devereux-Sato | 898A97 | 8 (+0) | 9 (+1) | 8 (+0) | 10 (+1) | 9 (+1) | 7 (+0) |
+| Bram Voskuijlen | 588AA7 | 5 (-1) | 8 (+0) | 8 (+0) | 10 (+1) | 10 (+1) | 7 (+0) |
+| Hana Oyelaran | 8969B6 | 8 (+0) | 9 (+1) | 6 (+0) | 9 (+1) | 11 (+1) | 6 (+0) |
+| Sir Teodor Brandt | 8B698B | 8 (+0) | 11 (+1) | 6 (+0) | 9 (+1) | 8 (+0) | 11 (+1) |
+| The Registry clerk | 647785 | 6 (+0) | 4 (-1) | 7 (+0) | 7 (+0) | 8 (+0) | 5 (-1) |
+| Lucan Marchetti | 766897 | 7 (+0) | 6 (+0) | 6 (+0) | 8 (+0) | 9 (+1) | 7 (+0) |
+| Dr. Priya Venkataraman-Holt | 78AAB9 | 7 (+0) | 8 (+0) | 10 (+1) | 10 (+1) | 11 (+1) | 9 (+1) |
+| Tomasz Wrede | 89A9A7 | 8 (+0) | 9 (+1) | 10 (+1) | 9 (+1) | 10 (+1) | 7 (+0) |
+| Halvard Idowu-Lindqvist | 674898 | 6 (+0) | 7 (+0) | 4 (-1) | 8 (+0) | 9 (+1) | 8 (+0) |
+| Captain Dov Ankrum | 667A76 | 6 (+0) | 6 (+0) | 7 (+0) | 10 (+1) | 7 (+0) | 6 (+0) |
+| Scavenger boss | C7B835 | 12 (+2) | 7 (+0) | 11 (+1) | 8 (+0) | 3 (-1) | 5 (-1) |
+| Scavenger | 849644 | 8 (+0) | 4 (-1) | 9 (+1) | 6 (+0) | 4 (-1) | 4 (-1) |
+
+### Aveline Devereux-Sato
+
+*Captain and senior pilot*, UPP 898A97
+
+**Augment:** Neural shipboard uplink (Chapter 5), which gives no characteristic bonus.
+
+- Astrogation 3
+- Electronics 0
+- Electronics (sensors) 1
+- Leadership 2
+- Pilot 0
+- Pilot (spacecraft) 3
+- Vacc Suit 1
+
+### Bram Voskuijlen
+
+*Senior engineer*, UPP 588AA7
+
+**Augment:** Neural shipboard uplink (Chapter 5), which gives no characteristic bonus.
+
+- Electronics 0
+- Electronics (computers) 1
+- Engineer 0
+- Engineer (J-drive) 2
+- Engineer (M-drive) 3
+- Engineer (power) 2
+- Mechanic 2
+- Vacc Suit 1
+
+### Hana Oyelaran
+
+*Medic and steward*, UPP 8969B6
+
+**Augment:** Neural shipboard uplink (Chapter 5), which gives no characteristic bonus.
+
+- Admin 1
+- Medic 3
+- Persuade 1
+- Steward 2
+- Vacc Suit 1
+
+### Sir Teodor Brandt
+
+*The Resident*, UPP 8B698B
+
+- Admin 3
+- Advocate 1
+- Deception 1
+- Diplomat 2
+- Persuade 1
+
+### The Registry clerk
+
+*Palin Civil Registry*, UPP 647785
+
+- Admin 2
+- Advocate 1
+- Electronics 0
+- Electronics (computers) 1
+
+### Lucan Marchetti
+
+*Agent, Tama Mutual Salvage*, UPP 766897
+
+- Admin 1
+- Advocate 1
+- Broker 2
+- Carouse 1
+- Deception 1
+- Investigate 2
+- Persuade 2
+
+### Dr. Priya Venkataraman-Holt
+
+*Agent, Atkins Allied Systems*, UPP 78AAB9
+
+- Admin 2
+- Broker 3
+- Deception 1
+- Diplomat 1
+- Persuade 2
+- Science 0
+- Science (robotics) 1
+
+### Tomasz Wrede
+
+*Agent, Digriz Heavy Systems*, UPP 89A9A7
+
+- Deception 1
+- Gun Combat 0
+- Gun Combat (slug) 2
+- Leadership 1
+- Persuade 2
+- Recon 1
+- Streetwise 1
+- Tactics 0
+- Tactics (military) 1
+
+### Halvard Idowu-Lindqvist
+
+*Agent, the Resident's office*, UPP 674898
+
+- Admin 2
+- Advocate 1
+- Diplomat 1
+- Electronics 0
+- Electronics (computers) 1
+- Persuade 1
+
+### Captain Dov Ankrum
+
+*Captain of Quiet Arithmetic*, UPP 667A76
+
+- Broker 3
+- Carouse 1
+- Deception 2
+- Leadership 1
+- Persuade 2
+- Pilot 0
+- Pilot (spacecraft) 1
+- Streetwise 2
+
+### Scavenger boss
+
+*Halcourt independent, one per gang*, UPP C7B835
+
+- Gun Combat 0
+- Gun Combat (slug) 1
+- Leadership 1
+- Mechanic 1
+- Melee 0
+- Melee (blade) 1
+- Recon 1
+- Streetwise 2
+- Vacc Suit 1
+
+### Scavenger
+
+*Typical gang member*, UPP 849644
+
+- Gun Combat 0
+- Gun Combat (slug) 1
+- Mechanic 1
+- Recon 1
+- Vacc Suit 1
+
+*Last updated: 2026-12-26*
