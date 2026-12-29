@@ -67,7 +67,7 @@ A quake cracks open a buried airport and bazaar on Palin, sealed for decades sin
 
 | Date | Event |
 |---|---|
-| **Six weeks before the campaign** | A quake along the Halcourt Rift drops forty metres of regolith into a new sinkhole and exposes an intact section of pressurised concourse roofing. A prospecting syndicate flies a drone through the gap. It reports environmental telltales still lit on an airlock panel, then stops transmitting. [HOMEBREW] |
+| **Six weeks before the campaign** | A quake, blamed in Halcourt on the Halcourt Rift (Appendix A), drops forty metres of regolith into a new sinkhole and exposes an intact section of pressurised concourse roofing. A prospecting syndicate flies a drone through the gap. It reports environmental telltales still lit on an airlock panel, then stops transmitting. [HOMEBREW] |
 | **Present day, 1119** | A patron quietly charters the first professional expedition into the Concourse, ahead of anyone with real authority having an opinion about what is down there. [HOMEBREW] |
 
 > Both mainframes survived, neither is what its 1094 specification describes, and the patron wants them captured intact. Palin is quiet because nobody read the filing. The cover-up is a stamp, not a conspiracy, and the only things on the world that have been paying attention for twenty-five years are the two machines in the dark.
@@ -86,7 +86,7 @@ For a stretch of thirty years, Palin's literal main corridor of economic activit
 
 That arrangement ended badly. In 1094 the corporate rivalry that had been fought in patent offices and boardrooms for fifteen years came out from under the table. Over the following eleven days the Concourse collapsed (the full account is in **Appendix A**). The crater it left was declared a hazard exclusion zone by a Registry with every incentive to make the paperwork as boring as possible, and Palin went back to being a world nobody thinks about.
 
-Then, six weeks ago, a quake along the Halcourt Rift fault line dropped forty metres of regolith into a sinkhole that had not been there the week before, and exposed a clean, intact section of pressurized concourse roofing, undamaged, dark, and (according to the drone the local prospecting syndicate flew through the gap before it stopped transmitting) still showing environmental telltales on the airlock control panel.
+Then, six weeks ago, a quake, which everyone in Halcourt puts down to the Halcourt Rift, dropped forty metres of regolith into a sinkhole that had not been there the week before, and exposed a clean, intact section of pressurized concourse roofing, undamaged, dark, and (according to the drone the local prospecting syndicate flew through the gap before it stopped transmitting) still showing environmental telltales on the airlock control panel.
 
 **Someone is paying very well for the first professional team down there.**
 

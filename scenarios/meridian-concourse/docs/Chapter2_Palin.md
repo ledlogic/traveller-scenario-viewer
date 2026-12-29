@@ -64,7 +64,7 @@ Palin itself is deep in Imperial space and unwatched in the way only a backwater
 | 3 | Hjorts | 2432 | A553224-9 | Lo Po | Naval | Second naval base within reach. |
 | 3 | Valdost | 2332 | C693510-6 | Ni | None | |
 
-**Surface.** Palin is a small, cold, dry world of red-brown regolith and iron-oxide dust under a thin sky lit by two red suns. Wind is the dominant hazard: dust storms can cut visibility to arm's length and static-charge exposed equipment badly enough to fry unshielded electronics. The equatorial plateau where Meridian Field stood is flat basalt, which made it an easy strip for winged atmospheric flyers. The fault that dropped the sinkhole is the Halcourt Rift.
+**Surface.** Palin is a small, cold, dry world of red-brown regolith and iron-oxide dust under a thin sky lit by two red suns. Wind is the dominant hazard: dust storms can cut visibility to arm's length and static-charge exposed equipment badly enough to fry unshielded electronics. The equatorial plateau where Meridian Field stood is flat basalt, which made it an easy strip for winged atmospheric flyers. Two separate fractures cross it, the **Halcourt Rift** and the **Founder's Rift**. Halcourt blames the first for the sinkhole, because it is the one with the town's name on it. Nobody has done the survey, and the survey says otherwise (Appendix A).
 
 **Plateau ruling.** In the lowlands, treat the air as the Core Rulebook's Atmosphere 3 and require a respirator. On the plateau the air thins further, so treat it as Atmosphere 1 (Trace) and require a vacc suit. This is why earlier chapters assume vacc suits at the site. Inside the sealed sections of the Concourse the air is whatever Chapters 7 and 8 and Petra Ilkovic's readings say it is.
 

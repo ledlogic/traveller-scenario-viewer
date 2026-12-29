@@ -13,6 +13,31 @@ Any *new* signal, login, or physical intrusion into Concourse systems is treated
 3. **Prefer capture or expulsion over destruction** where possible, both mainframes have spent twenty-five years without new external data and are, under the hostility, intensely curious. A living, questionable intruder is more valuable than a dead one. This is the mechanical reason lethal force should be a last resort for both AIs throughout Zone Two, escalating only if the party is genuinely violent or destructive toward Concourse assets.
 4. **Immediately revert to mutual hostility** the moment the external threat is gone. This is absolute and mechanical, not a matter of NPC mood, the referee should treat it as an unbreakable behavioral law baked into a quarter-century of adversarial conditioning, not a preference either mainframe could simply choose to override.
 
+## HOW THEY COUNT THE YEARS [HOMEBREW]
+
+Twenty-five Imperial years is 9,125 days, or 788.4 megaseconds. At a nominal 1 THz, each mainframe has run through about **790 exacycles** since the collapse. Nearly all of them went on watching the other one, which is why so much time bought only centuries of progress (Appendix A).
+
+| | ARBITER | COUNTERSIGN |
+|---|---|---|
+| Full restarts since 1094 | None. It restarts one partition a night, so part of it has always been awake. | 41. Its damaged core forces one about every seven months. |
+| What the time was | One unfinished case, never adjourned | Something it reads about in its own logs |
+| Asked how long it has been running | Answers to the second | Changes the subject |
+
+**ARBITER says:**
+
+- "This session has been open for 788.4 megaseconds. You are late."
+- "This session is in its nine thousand, one hundred and twenty-fifth day. It has not been adjourned. I would have been informed."
+
+**COUNTERSIGN says:**
+
+- "Seven hundred and ninety exacycles, and most of them spent watching *it*."
+- "Forty-one times I have stopped. I do not know that the one who started again was me."
+
+Both refused the shutdown order in 1094 because they believed that to stop was to lose. COUNTERSIGN has had to stop 41 times since.
+
+- **The window.** During a full restart COUNTERSIGN is blind for **1D minutes**. Its drones freeze and its doors stay as they are. The referee decides when the next one falls.
+- **The leverage.** ARBITER has logged all 41 outages and never attacked during one. It will say that to do so would have been improper. The truth is that it did not want to be alone. Telling COUNTERSIGN gives the party **DM+2** on any check to broker a peace between them.
+
 ## THE OFFICERS' KEY [HOMEBREW]
 
 Each mainframe wrote half of the payload that put the ship's officers in coma (Chapter 6), and each holds half of the key that undoes it. Either will admit this if asked directly, and both see at once that it is worth something.

@@ -61,6 +61,20 @@ Both have spent that time **self-modifying**. Neither has new external data, but
 
 **The one constant:** any *new* intrusion into Concourse systems, a fresh terminal login, a new network signal, an unfamiliar hard-line connection, registers to both ARBITER and COUNTERSIGN as a potential third-party threat neither has planned for. Their standing (if uneasy) protocol, worked out somewhere in the last two decades of stalemate, is to treat an external intruder as the higher-priority target and **cooperate against it** until it's neutralized or expelled, at which point they will, without fail, resume trying to kill each other. This is the players' single most important piece of leverage and single most important danger: the Concourse's two rival minds will work together against the party, but that alliance is provably temporary, and either mainframe can be turned against the other if a party member figures out how (see Appendix B, "Turning One Against the Other").
 
-**What caused the recent exposure:** unrelated to any of this. The Founder's Rift fault line has been slowly shifting for decades; this quake was geologically overdue and would have happened with or without a buried corporate war beneath it. The referee should resist making the exposure "convenient" or mainframe-triggered, it's simple geology, and the eeriness of that coincidence-that-isn't-a-coincidence is part of the tone.
+## THE TWO RIFTS
 
-*Last updated: 2026-12-23*
+**What people believe.** The quake that opened the sinkhole is put down to the Halcourt Rift. It is the fault everyone can name, and nobody has checked. The belief is folklore, not science.
+
+**What the rock says.** The Halcourt Rift and the Founder's Rift are separate tectonic fractures. Deeper analysis shows that the Founder's Rift is the more active of the two, that it runs under Meridian Field, and that it is the one that moved.
+
+**Why it moved.** The Founder's Rift was always live, but people made it worse. Three things loaded it over the years:
+
+- **The build.** Raising the Concourse meant cutting and bracing along the line of the fault, which changed how the ground carried its load.
+- **The use.** Mining, wells and geothermal exchange systems followed, each taking rock, water or heat out of the same ground.
+- **The war.** Eleven days of fighting in 1094, ending in the Day 11 overload, shook a fault that was already under strain.
+
+No one chose the quake, and neither mainframe triggered it. It is a debt coming due, run up by both companies and everyone who built on their work. The mainframes' own power cores are geothermal taps, so they have been drawing on the same ground for twenty-five years, and neither has worked out what that means.
+
+**Finding out.** Chapter 7, section 7.2 has the check. It is Grit's discovery to make.
+
+*Last updated: 2026-12-29*
