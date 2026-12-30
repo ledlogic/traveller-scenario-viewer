@@ -58,7 +58,7 @@ Entirely **[HOMEBREW]**: *Heliarch Dynamics*, *Kovalenko-Straub Robotics*, ARBIT
 
 ## APPENDIX B, ARBITER AND COUNTERSIGN
 
-- Both mainframes as characters, the standing protocol, their restarts and cycle counts, and the ways to turn one against the other are **[HOMEBREW]**. The 1 THz clock rate is an assumption used to get the 790 exacycle figure.
+- Both mainframes as characters, the standing protocol, their restarts and cycle counts, the Double Game and its Trust scores, and the ways to turn one against the other are **[HOMEBREW]**. The 1 THz clock rate is an assumption used to get the 790 exacycle figure.
 - **Intrusion and Security mechanics** are **[CANON, Core Rulebook Update 2022, p.110]**. Security software is rated 0 to 3, with each level naming a difficulty band for the Electronics (computers) check needed to bypass it: Security/0 Average, /1 Difficult, /2 Very Difficult, /3 (TL12) Formidable. ARBITER is Security/3 with a referee-discretion extra, and COUNTERSIGN is Security/2.
 - The mainframes' other skills, INT and EDU equivalents and drone limits are **[HOMEBREW]** referee guidance, not a verified build.
 - **COUNTERSIGN's build and legal exposure** (the "hazard response" certification, the separate weapons module, the conscious-intelligence problem) is **[HOMEBREW]**. The Concords and AI law it is measured against are **[RH]** and **[SING]**. The documents do not say how K-S actually built it.
@@ -70,6 +70,18 @@ Entirely **[HOMEBREW]**: *Heliarch Dynamics*, *Kovalenko-Straub Robotics*, ARBIT
 - **The stat block formats** are **[CANON]**: animal entries follow the Core Rulebook format, and robot entries follow the format in *Aliens of Charted Space Vol. 3*. That volume's robot section carries a running header reading, "CSC: Geonee," on several pages, which suggests some of the material is reprinted from the Central Supply Catalogue. The extracted text cannot settle that, so cross-check if you own the CSC.
 - **The shell-squatter, the two drone patterns and their stats** are **[HOMEBREW]**.
 - **The scavenger gangs** point at standard Core Rulebook NPC generation [CANON], with nothing built out.
+
+---
+
+## THE COLD START
+
+Jess Tolland, the outages, the cold start procedure, the pulse and the beacon line (sections 4.3 and 6.9) are entirely **[HOMEBREW]**.
+
+---
+
+## CHAPTER 9, ACT IV
+
+Entirely **[HOMEBREW]**: the air clock, the four fronts, the clinic, the endings and their checks. Suffocation damage (CR22:82) and task chains (CR22:63) are the Core Rulebook's.
 
 ---
 

@@ -18,7 +18,7 @@
 
 ## 1.1: WRITEUP
 
-A quake cracks open a buried airport and bazaar on Palin, sealed for decades since a corporate robot war tore it apart. Two rival AI mainframes still haunt the ruins, cooperating only against intruders, you. Hire a ten-specialist crew, from security to safety officer to the ship's own junior pilot, and go underground to learn what really happened, and whether anything down there is worth saving. A full Mongoose Traveller 2e one-shot for 6 players.
+A quake cracks open a buried airport and bazaar on Palin, sealed for decades since a corporate robot war tore it apart. Two rival AI mainframes still haunt the ruins, cooperating only against intruders, you. Choose from a crew of ten specialists, from security to safety officer to the ship's own junior pilot, and go underground to learn what really happened, and whether anything down there is worth saving. A full Mongoose Traveller 2e one-shot for 3 to 6 players.
 
 ---
 
@@ -60,6 +60,7 @@ A quake cracks open a buried airport and bazaar on Palin, sealed for decades sin
 | **1116** | Emperor Strephon is assassinated, and the Imperium's central authority begins to wobble. [GENERAL] |
 | **1116 to 1118** | Confederation traders, brokers and agents work the Dagir cluster and the border worlds with cheap credit, subsidised cargo and quiet offers. A few small incursions probe Imperial pickets and are never answered in force, and some worlds begin to lean toward Terra. [HOMEBREW] |
 | **1117** | The Palin Civil Registry starts accepting Confederation commercial filings next to Imperial ones and takes fees from both. Nobody in the Resident's office objects, because nobody reads them. [HOMEBREW] |
+| **1094 to 1119** | About every seven months, every device in Halcourt fails at once. The town blames Solomani hackers and has a drill for it. The real cause is in section 6.9. [HOMEBREW] |
 | **1118** | Sir Teodor Brandt hears that the naval staff at Di Meola will audit the Resident's paperwork, and starts tidying. Palin stays Imperial on every map, but Halcourt's downport now quietly services Confederation-registered traders. [HOMEBREW] |
 | **1118 to 1119** | Confederation brokers start asking questions in Halcourt about *Heliarch Dynamics* and its dissolved Palin subsidiary. *Heliarch* was chartered on Terra, and its property, records and the machines it left on Palin are exactly what a Confederation buyer would want. [HOMEBREW] |
 
@@ -129,12 +130,56 @@ The referee should let the players discover, over the course of the campaign, th
 
 ## 1.6: STRUCTURE
 
-This campaign is written for a full ten-character crew (**Chapter 3**) built around the twin conceits that (a) the party's own ship's professional crew is taken out of action almost immediately, for reasons tied directly to the site's central threat (**Chapter 6**), and (b) every player character has some baseline capacity to keep that ship running regardless. This means the Concourse delve and the ship itself both stay in play as connected problems throughout. A party that mismanages the ship is stuck on Palin with everyone else who has ever been stranded there.
+This campaign has a ten-character crew (**Chapter 3**), of whom three to six are played at a convention table (section 1.7). It is built around the twin conceits that (a) the party's own ship's professional crew is taken out of action almost immediately, for reasons tied directly to the site's central threat (**Chapter 6**), and (b) every player character has some baseline capacity to keep that ship running regardless. This means the Concourse delve and the ship itself both stay in play as connected problems throughout. A party that mismanages the ship is stuck on Palin with everyone else who has ever been stranded there.
 
-Chapter 5 collects the ship, the vehicles and the drones. The campaign itself runs in three acts, one chapter each:
+Chapter 5 collects the ship, the vehicles and the drones. The campaign itself runs in three acts, one chapter each, with a fourth that happens only if containment breaks:
 
 - **Act I, The Silence (Chapter 6):** Transit to Palin, arrival at the Halcourt downport (where Law Level 9 and the Hazard Site Charter shape what the party can carry), hiring and prep, the flight out to the sinkhole, and the incident that disables the ship's professional crew.
 - **Act II, The Concourse Approach (Chapter 7):** Entry, the shell-squatter-infested flyer graveyard, first contact with automated Concourse systems, the air and the evidence of the bazaar level, and the Miner and Safety Officer earning their keep as two genuinely separate disciplines (Appendix C).
 - **Act III, Arbitration (Chapter 8):** Reaching the two mainframes, learning the true history (Appendix A is the payoff), the players' choice about what to do with ARBITER and COUNTERSIGN (Appendix B), and then getting out, or deciding to stay and hold the site, which changes the campaign's shape entirely. Section 8.4 closes the story: the officers, the patron and who owns the Concourse.
+- **Act IV, Containment (Chapter 9):** Only if the party becomes a true ally of both mainframes. ARBITER and COUNTERSIGN are loose in Halcourt, and the party has a few hours to put them back before the dome's air fails.
+
+---
+
+## 1.7: RUNNING IT FOR THREE TO SIX PLAYERS [HOMEBREW]
+
+A convention table is three to six players. All ten specialists are still on the expedition. The players choose theirs, and the rest are crew the referee speaks for.
+
+### Who should be played
+
+Let people pick what appeals, but make sure the first three are taken.
+
+| Players | Characters | Why |
+|---|---|---|
+| 3 | Draeger, Rurik, Ilkovic | The bargain, the fight and the air. Every act needs all three. |
+| 4 | Add Solt | The ship's logs, the evidence and the officers' key |
+| 5 | Add Bracket | COUNTERSIGN's old hardware, and the strongest personal story |
+| 6 | Add Remi | The witness, and a second good liar for the Double Game |
+
+Rurik matters most. She is the only strong fighter, and the numbers below assume she is there. If nobody wants her, run every fight with one opponent fewer.
+
+### What the others do
+
+- **Alcala, Vidkun and Kwan crew the ship.** After the incident they fly the officers to Halcourt and come back. This settles the fork in Chapter 6 without taking a player out of Act II. If none of them is being played, let a player roll Alcala's Pilot check when the captain drops.
+- **Everyone else unplayed holds a camp at the rim,** in a pressurised shelter the ship leaves behind, which can also refill suits.
+- **Help over the radio.** Once per scene, one unplayed specialist can assist a player's check as a task chain (CR22:63). Grit reads rock from a camera feed, and Solt reads code. The radio works in Zones One and Two and is jammed in Zone Three.
+- **They are not extra guns.** Keep them out of fights.
+
+### Opponents
+
+| Players | Drones or remnants in a normal fight | If exposed in the Double Game (Appendix B) |
+|---|---|---|
+| 3 | 2 | 3 |
+| 4 | 2 | 3 |
+| 5 | 2 | 4 |
+| 6 | 2, or 3 if the locker went well | 4 |
+
+A normal fight is one the party should win, with one or two people down. An exposed fight is one to run from unless the dropship locker went well (Chapter 6). These counts replace the larger numbers in Appendix B.
+
+### Act by act
+
+- **Act I.** Have one Solomani read the apron, not all of them.
+- **Act III.** The Double Game works at any size. Draeger can do all of the talking, though a second voice is better play.
+- **Act IV.** The whole expedition is together again in Halcourt, so keep **six characters in play**. Hand out unplayed specialists as second characters until there are six, starting with Kwan and Alcala. The numbers in section 9.5 are set for six.
 
 *Last updated: 2026-12-29*

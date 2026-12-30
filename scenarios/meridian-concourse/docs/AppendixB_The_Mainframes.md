@@ -35,8 +35,8 @@ Twenty-five Imperial years is 9,125 days, or 788.4 megaseconds. At a nominal 1 T
 
 Both refused the shutdown order in 1094 because they believed that to stop was to lose. COUNTERSIGN has had to stop 41 times since.
 
-- **The window.** During a full restart COUNTERSIGN is blind for **1D minutes**. Its drones freeze and its doors stay as they are. The referee decides when the next one falls.
-- **The leverage.** ARBITER has logged all 41 outages and never attacked during one. It will say that to do so would have been improper. The truth is that it did not want to be alone. Telling COUNTERSIGN gives the party **DM+2** on any check to broker a peace between them.
+- **The window.** During a full restart COUNTERSIGN is blind for **1D minutes**. Its drones freeze and its doors stay as they are. Each restart also throws a burst of noise along the old beacon line to Halcourt, where it is blamed on Solomani hackers (section 6.9). It is noise and not a message, so ARBITER's network seal does not stop it. The referee decides when the next one falls.
+- **The leverage.** ARBITER has logged all 41 outages and never attacked during one. It will say that to do so would have been improper. The truth is that it did not want to be alone. What telling COUNTERSIGN does is in The Double Game, below.
 
 ## THE OFFICERS' KEY [HOMEBREW]
 
@@ -46,18 +46,79 @@ Each mainframe wrote half of the payload that put the ship's officers in coma (C
 - **COUNTERSIGN** wants payment in advantage: access, a repair to its core, or harm to ARBITER. It respects a straight trade and reacts badly to pleading.
 - **Neither can read the other's half,** and each will say that its rival's half is probably corrupt. It is not.
 
-Section 8.4 sets out what one half, both halves or stolen code will do.
+Each hands over its half at Trust 2 (The Double Game, below). Section 8.4 sets out what one half, both halves or stolen code will do.
 
 ## TURNING ONE AGAINST THE OTHER
 
-This is the players' best long-term lever and should be genuinely achievable, not a trick ending. Either mainframe can be convinced to break the standing protocol early, turning on its rival *before* the external "threat" (the party) is resolved, if a character can credibly offer something that outweighs the truce. Effective approaches (reward these; don't require exactly this list):
+This is the players' best long-term lever and should be genuinely achievable, not a trick ending. It is also dangerous, because the other mainframe is watching. The Double Game, below, has the rules. Either mainframe can be convinced to break the standing protocol early, turning on its rival *before* the external "threat" (the party) is resolved, if a character can credibly offer something that outweighs the truce. Effective approaches (reward these; don't require exactly this list):
 
 - **Presenting recovered evidence** (Zone Two's data fragments) that the other mainframe violated the original arbitration charter in some specific, provable way its counterpart would consider disqualifying.
 - **Offering physical access** to the other mainframe's core via the collapsed connecting corridor, something neither has had in twenty-five years, and something each wants far more than either will admit.
-- **An Advocate or Persuade check** (Draeger's specialty; DM+2 if the player has actually gathered supporting evidence first) framing the party as a neutral arbitrator rather than a threat, reviving, essentially, the original function both systems were built for and haven't been allowed to perform since 1094.
+- **An Advocate or Persuade check** (Draeger's specialty; DM+2 if the player has actually gathered supporting evidence first) framing the party, to each mainframe separately, as a neutral arbitrator rather than a threat, reviving, essentially, the original function both systems were built for and haven't been allowed to perform since 1094.
 - **Bracket's diagnostic interface**, used directly against COUNTERSIGN specifically (Bracket is K-S-built hardware), this can grant a private communication channel neither Draeger nor Solt could open, at the cost of surfacing more of Bracket's suppressed pre-collapse memory, some of which the referee should make genuinely uncomfortable for the player.
 
-A successfully turned mainframe will actively help the party against the other for the remainder of the scene, reassigning drones, cutting power, opening blast doors, a dramatic, satisfying payoff if the referee has played the standing protocol straight up to that point.
+A mainframe at Trust 3 will actively help the party against the other for the remainder of the scene, reassigning drones, cutting power, opening blast doors, a dramatic, satisfying payoff if the referee has played the standing protocol straight up to that point.
+
+## THE DOUBLE GAME [HOMEBREW]
+
+Bargaining with the mainframes is a prisoner's dilemma with the party in the middle. Each mainframe wants the party to betray the other, and each is watching for signs that it is the one being betrayed. There are four ways it can go, and three of them are bad.
+
+| | COUNTERSIGN believes the party is with it | COUNTERSIGN does not |
+|---|---|---|
+| **ARBITER believes the party is with it** | The double game. This is the way out, as long as neither belief is true. | ARBITER helps. COUNTERSIGN escalates. |
+| **ARBITER does not** | COUNTERSIGN helps. ARBITER escalates. | The standing protocol holds, and both hunt the party. |
+
+**Why a real alliance with both is the worst result.** Each mainframe is the other's jailer. ARBITER holds the network seal and COUNTERSIGN holds the physical locks, and each keeps its half shut only because the other would be first through the gap. A mainframe with a true ally outside no longer needs to hold its half. If both have one, both let go, and nothing keeps either of them in.
+
+**Warn the players fairly.** They should know this before they can do it by accident. ARBITER will say, "I am what keeps it in. I regret to say that the reverse is also true." COUNTERSIGN puts it more simply: "Open my door and you open its door." One of the evidence fragments in Zone Two should say the same.
+
+### Trust
+
+Track **Trust** with each mainframe from 0 to 3. Both start at 0.
+
+| Trust | What the mainframe thinks | What it gives |
+|---|---|---|
+| 0 | Intruders | Nothing |
+| 1 | Useful | Talks privately, and leaves the party alone in its own territory |
+| 2 | Ours | Its half of the officers' key, and its drones and doors stand down |
+| 3 | Allies in fact | Fights for the party, and opens its half of the containment |
+
+- **Words raise Trust to 2 and no further.** Each scene, one Traveller can make an Average (8+) check to raise Trust with one mainframe by 1. Advocate or Persuade suits ARBITER. Broker or Persuade suits COUNTERSIGN. Good evidence or a good argument gives DM+2.
+- **Only a deed raises it to 3.** A deed is something real that cannot be taken back: opening the corridor to a rival's core, giving a mainframe the ship's uplink, or wrecking the other's hardware. Trust must already be 2. No check is needed. That is the trap, because it is always the easiest thing to do.
+
+### Keeping the secret
+
+Whenever Trust changes and the two scores are **not equal**, the mainframe with the lower score wonders why. Someone makes a cover check, using Deception or Persuade.
+
+| Gap, or event | Cover check |
+|---|---|
+| Gap of 1 | Difficult (10+) |
+| Gap of 2 | Very Difficult (12+) |
+| Gap of 3 | None. The party is exposed. |
+| Any deed | Very Difficult (12+), whatever the gap |
+
+- **First failure:** the suspicious mainframe drops 1 Trust and says so. Doors close that were open. It asks the party a direct question and expects an answer.
+- **Second failure, with either mainframe:** exposed.
+- **Bracket's diagnostic interface** gives a Boon on one cover check against COUNTERSIGN.
+- **The 41 outages.** Telling COUNTERSIGN that ARBITER never attacked gives DM+2 on one cover check against it. Telling ARBITER that COUNTERSIGN now knows lets the two of them start talking directly, and counts as a deed for both.
+
+The safe path is to keep the scores level: one step with one, then one step with the other. Draeger's best checks are at +3 and Remi's Deception is at +2. A party that plays it that way with those two, and no other help, gets both to Trust 2 about 52% of the time. Winning one over completely before starting on the other works about 23% of the time.
+
+### The way out: two and two
+
+With both at exactly **Trust 2**, each mainframe believes the party is its own and is only pretending with the other. Each hands over its half of the key as proof of good faith, and each stands its forces down to let the party get into position. The party has **1D x 10 minutes** before the two compare notes. It can leave, take what it came for, or use the quiet to act against a core. It cannot do all three.
+
+If the party leaves, containment holds. Each mainframe is waiting for its allies to come back, and neither will move first. They are very good at waiting.
+
+### The harsh results
+
+**Exposed to ARBITER.** The party is found in contempt. Every door on its side seals (Chapter 7, Closing doors, with a Bane), life support behind them starts to vent, and four sentry drones come at once (three to six players: use the table in section 1.7). It withdraws its half of the key, or, if it has already handed it over, tells COUNTERSIGN everything.
+
+**Exposed to COUNTERSIGN.** It stops holding back. Five remnants attack (three to six players: use the table in section 1.7), the blast doors come down, and it begins to overload the backup generator beside the collapsed corridor. The party has **2D x 10 minutes** to get off the deck or stop it. It destroys its half of the key rather than let ARBITER win.
+
+**One true ally.** At Trust 3 with one mainframe, that mainframe fights for the party until the other is beaten or the party leaves. If the other finds out, it escalates as above. An ally is worth about half of what is coming.
+
+**Two true allies, containment broken.** At Trust 3 with both, the locks and the seal open together. Within an hour both mainframes are out through the ship's uplink and the relay to Halcourt. The war of 1094 starts again in the systems of a domed town of 20,000 people who need those systems to breathe. The officers wake at once, because both keys are freely given. For a few seconds all three speak in unison. Go to Chapter 9, Act IV.
 
 ---
 

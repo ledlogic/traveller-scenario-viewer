@@ -84,6 +84,8 @@ Palin itself is deep in Imperial space and unwatched in the way only a backwater
 
 **Economy.** Mining the Cinders, skimming the gas giants, and importing almost everything else. Meridian Field was the transhipment point that made that work, which is why Halcourt never recovered when it went dark.
 
+**Loyalty and the outages.** A couple of times a year, every device in Halcourt fails at once. The town has a drill for it, the cold start, and everyone from the dock crews to the schoolchildren knows the steps. Everyone also knows who to blame. Solomani hackers are the reason most people give for wanting Palin to stay Imperial, and it is a stronger reason than anything the Imperium has actually done here. Section 6.9 has the drill and the truth. [HOMEBREW]
+
 **Culture.** The Cultural extension [556B] reads on the data sheet as harmonious, very aloof and very distinct, with abstract symbols [SHEET]. At the table that is a town whose people agree among themselves, keep outsiders at arm's length, and do things in their own way, which suits a Registry that never reads what it files. How such a town treats a ten-person off-world crew, and who in it will talk to them, is [HOMEBREW].
 
 ---

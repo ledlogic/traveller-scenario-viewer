@@ -13,6 +13,7 @@ The people the party meets, or is told about, on Palin. Everything in this chapt
 | Hana Oyelaran | Medic and steward | Act I |
 | Sir Teodor Brandt | The Resident, Palin's Knight | Acts I and III |
 | The Registry clerk | Palin Civil Registry | Act I |
+| Jess Tolland | Downport systems programmer | Acts I and IV |
 | The patron's agent | Whoever is paying, rolled on a table in 4.4 | Acts I to III |
 | ARBITER | *Heliarch*'s mainframe | Acts II and III |
 | COUNTERSIGN | *Kovalenko-Straub*'s mainframe | Acts II and III |
@@ -49,6 +50,9 @@ After the incident all three officers are in coma and out of play for the rest o
 
 - **Sir Teodor Brandt, the Resident.** The Knight whose title the So Skire table records for Palin. A careful, unambitious Imperial functionary, the sort who survives postings like this one by never being the person who made a decision. He is cleaning up ahead of an audit from the naval staff at Di Meola (Chapter 2), which gives him a reason to let a private expedition go in first and a stronger reason to be unhappy if it finds anything embarrassing. Cooperative on the surface, evasive on anything about 1094.
 - **The Registry clerk.** The Palin Civil Registry's face to the party: courteous, thorough about forms, and entirely incurious about what is in them. Use the clerk to deliver the Hazard Site Charter and the Autonomous Systems Ordinance (Chapter 2), and to let a player discover that the 1094 filing was stamped, "industrial accident," and archived unread.
+- **Jess Tolland, downport systems programmer.** The person who gets Halcourt's machines running again every time something knocks them over. Quick, wry and completely sure of herself, she talks people through a crisis as if it were a dance step they already know. She has a tan, which nobody comes by honestly under two red suns, and will say only that she knows a man with a sunlamp. Her hairband is a flexible display that shows whatever she is monitoring: a slow green pulse when all is well, scrolling fault codes when it is not. She believes, sincerely, that Solomani hackers are behind the outages. She is wrong, and she has the proof of it in her own log (section 6.9).
+
+**Image prompt:** *Jess Tolland, a frontier downport systems programmer, human woman in her early forties, warm tan skin, long dark hair held back by a glowing flexible digital display hairband scrolling green status text, wry half-smile, fitted dark work jacket with rolled sleeves and tool loops, a handheld terminal tucked under one arm, dim domed landing apron behind her, grounded hard-sci-fi portrait, original character.*
 
 ## 4.4: THE PATRON'S AGENT (Acts I to III)
 
@@ -105,6 +109,7 @@ Characteristics are natural 2D rolls. Skills are the ones each NPC has at level 
 | Hana Oyelaran | 8969B6 | 8 (+0) | 9 (+1) | 6 (+0) | 9 (+1) | 11 (+1) | 6 (+0) |
 | Sir Teodor Brandt | 8B698B | 8 (+0) | 11 (+1) | 6 (+0) | 9 (+1) | 8 (+0) | 11 (+1) |
 | The Registry clerk | 647785 | 6 (+0) | 4 (-1) | 7 (+0) | 7 (+0) | 8 (+0) | 5 (-1) |
+| Jess Tolland | 9979C5 | 9 (+1) | 9 (+1) | 7 (+0) | 9 (+1) | 12 (+2) | 5 (-1) |
 | Lucan Marchetti | 766897 | 7 (+0) | 6 (+0) | 6 (+0) | 8 (+0) | 9 (+1) | 7 (+0) |
 | Dr. Priya Venkataraman-Holt | 78AAB9 | 7 (+0) | 8 (+0) | 10 (+1) | 10 (+1) | 11 (+1) | 9 (+1) |
 | Tomasz Wrede | 89A9A7 | 8 (+0) | 9 (+1) | 10 (+1) | 9 (+1) | 10 (+1) | 7 (+0) |
@@ -172,6 +177,18 @@ Characteristics are natural 2D rolls. Skills are the ones each NPC has at level 
 - Advocate 1
 - Electronics 0
 - Electronics (computers) 1
+
+### Jess Tolland
+
+*Downport systems programmer*, UPP 9979C5
+
+- Carouse 1
+- Electronics 0
+- Electronics (comms) 2
+- Electronics (computers) 2
+- Mechanic 1
+- Persuade 1
+- Streetwise 1
 
 ### Lucan Marchetti
 
@@ -259,4 +276,4 @@ Characteristics are natural 2D rolls. Skills are the ones each NPC has at level 
 - Recon 1
 - Vacc Suit 1
 
-*Last updated: 2026-12-26*
+*Last updated: 2026-12-29*

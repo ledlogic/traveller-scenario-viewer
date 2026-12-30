@@ -56,6 +56,8 @@ The attack doesn't go after the ship's main computer, which is decently hardened
 
 This should land as **frightening, not silly**: three competent, experienced professionals go down in seconds, for reasons the PCs don't yet understand, and the ship they're all standing on is suddenly, unambiguously, the party's own responsibility. The referee should play the confusion honestly, none of the PCs have the information yet to know this was ARBITER and COUNTERSIGN's doing, let alone why. That understanding is an Appendix A and Chapter 8 payoff, not an Act One one.
 
+**The pulse.** The payload is aimed at the implants, but it rides on a burst of raw noise that reaches much further. Every device aboard the ship stutters. So does every device in Halcourt, 340 km away. With the captain down, catching the ship is an Average (8+) Pilot (spacecraft) check (1D seconds, DEX) for Alcala. A failure means a hard landing, and repairs before she can lift. What Halcourt does next is section 6.9.
+
 ## 6.7: WHAT THE PARTY KNOWS AT THIS POINT
 
 - Three implant-linked crew are down, simultaneously, the moment the ship pinged the sinkhole.
@@ -63,7 +65,7 @@ This should land as **frightening, not silly**: three competent, experienced pro
 - Are the PCs at risk? None of the PCs are implanted, so none of them are at risk from a repeat of the same attack, but they don't know that for certain yet, and shouldn't be told it flatly. Let Solt (PC 7) or Kwan (PC 8) work it out from the ship's logs as an Electronics (computers) or Investigate check, DM+2 if the player explicitly reasons about the implants being the common factor. Success also shows that the payload has **two signatures woven together**, as if two different hands had written it at once. Neither is one the ship's computer knows. Do not name the mainframes. This is the first clue to the cure in section 8.4.
 - Getting the three officers to real medical care means someone has to fly the ship back to Halcourt, which is exactly the moment Alcala, Vidkun, and Kwan (PCs 9, 10, 8) step into their roles for real, likely while the rest of the party is already committed to going into the Concourse on foot, or has to decide whether to abort the whole expedition before it starts. With Oyelaran down, one of the party's two medics has to watch the patients. Kwan is the natural choice, because he is needed aboard anyway, and that leaves Ilkovic as the ground team's only medic.
 
-This is the campaign's first real fork: **does the party send the ship back with the wounded and press on shorthanded, or does everyone wait?** Either answer works. If they press on, Kwan/Alcala/Vidkun likely stay with the ship (their skills are needed there) while PCs 1–7 go into the sinkhole, which naturally splits the party into "ship team" and "ground team" for Act Two.
+This is the campaign's first real fork: **does the party send the ship back with the wounded and press on shorthanded, or does everyone wait?** Either answer works. If they press on, Kwan/Alcala/Vidkun likely stay with the ship (their skills are needed there) while PCs 1–7 go into the sinkhole, which naturally splits the party into "ship team" and "ground team" for Act Two. With three to six players, let the unplayed specialists be the ship team, so nobody at the table sits out (section 1.7).
 
 ---
 
@@ -97,7 +99,7 @@ Before anyone opens the locker, one player rolls **2D**. This is a plain roll wi
 | 4mm gauss rifle | 0 | 0 | 2 | 4 |
 | Cloth armour (TL10) | 0 | 2 | 4 | 6 |
 
-Each weapon comes with **two spare magazines**. Every character may take one weapon, plus armour while it lasts, so the whole party of ten can arm from an untouched locker. Any character without Gun Combat (slug) 0 who fires a slug thrower suffers the usual DM-3 for being unskilled.
+Each weapon comes with **two spare magazines**. Every character may take one weapon, plus armour while it lasts, so the whole party can arm from an untouched locker. Any character without Gun Combat (slug) 0 who fires a slug thrower suffers the usual DM-3 for being unskilled.
 
 | Weapon | TL | Range | Damage | Magazine | Traits | Source |
 |---|---|---|---|---|---|---|
@@ -115,4 +117,53 @@ Gauss weapons are TL12 and TL13, well above Palin's TL10 baseline, so any local 
 
 The dropship is a sign of the Confederation's growing presence on Palin. If the luck roll came up **Stripped** or **Raided**, the boot tracks and the missing gauss weapons lead back to Captain Ankrum's crew from *Quiet Arithmetic* (section 6.2), who have been stripping the wreck for months. If it came up **Disturbed**, someone has been taking a few items at a time, and Ankrum's crew is the likeliest culprit. If it came up **Untouched**, Ankrum has not yet found it, and the party now holds something he would pay well for. In every case Ankrum would rather buy than steal, and he never asks what the party plans to do with the rest. The cache and the *Heliarch* connection are the same story, which is that the Confederation has been looking for a way into the Concourse since long before the quake opened one.
 
-*Last updated: 2026-12-26*
+---
+
+## 6.9: THE COLD START [HOMEBREW]
+
+Within a minute of the pulse, everyone in Halcourt is doing the same thing. Shopkeepers, dock crews and children stop, switch off whatever they are holding, and count aloud together. Nobody panics. They have done this many times.
+
+**Who explains it.** Jess Tolland, the downport's systems programmer (section 4.3). Where the party meets her depends on the fork in 6.7:
+
+- **If the party flies home,** she walks up the ramp before it has finished lowering, hairband scrolling red, and starts on the ship's computer without asking.
+- **If the party stays at the site,** she is the calm voice on the downport channel, talking the whole planet through it, and she calls the *Sedimental Value* by name when it does not check in.
+
+**What she says:**
+
+> "All right, everybody, you know this one. Off. Not asleep, *off*. Now count sixty with me, nice and slow. Radio stays dead when you bring it back up. Load from the card in your pocket, not from the net, never from the net. Then write down the time and we all go back to lunch."
+
+Asked what is going on, she says:
+
+> "Solomani hackers. They do this to us a couple of times a year, because we are Imperial citizens and they would like us not to be. You want to know why this town still flies the Sunburst with nobody from the Imperium ever coming to look at it? That is why. Somebody out there keeps kicking us, and it is not the Emperor."
+
+### The procedure
+
+| Step | What people do |
+|---|---|
+| 1 | Power fully off. Standby does not count. |
+| 2 | Count sixty, aloud, together. |
+| 3 | Start up with every radio and data link disabled. |
+| 4 | Reload from a clean card, which everyone in Halcourt carries. |
+| 5 | Log the time and file the Registry's form. The box for the cause is already printed, "hostile interference, Solomani." |
+
+**For the party's own gear.** Until it has been through a cold start, every Electronics check made with it has DM-1. Following Jess's steps takes 1D x 10 minutes and needs no check. Doing it without her is an Average (8+) Electronics (computers) check (1D x 10 minutes, INT). Suits and life support are not affected.
+
+**Being Solomani today.** Rurik, Draeger, Alcala and Vidkun have DM-1 on Persuade, Carouse and Streetwise checks with townspeople until the next day. Jess is polite to them. It is noticeable that she is being polite.
+
+### What is really happening
+
+There are no hackers. The outages are **COUNTERSIGN restarting** (Appendix B). Each full restart throws a burst of noise up the old Meridian Field beacon line, which nobody ever disconnected from Halcourt. It has happened 41 times in twenty-five years, about once every seven months. The joke, if anyone lives to tell it, is that Halcourt's best reason for staying Imperial is a machine built by the Imperial-backed company.
+
+This one is different. It was not a restart. It was both mainframes striking at once.
+
+**Jess's log.** She has kept a record of every outage, and inherited her predecessor's. She will show it to anyone who takes an interest. An Average (8+) Investigate or Electronics (computers) check (1D x 10 minutes, INT) finds the following:
+
+- **Success:** the outages are evenly spaced, about seven months apart. Hackers do not keep a timetable. Today's is off schedule, and much stronger.
+- **Effect 2 or more:** the noise does not come from the sky. It comes along the ground, from the direction of the plateau.
+- **Effect 4 or more:** today's burst has two signatures woven together. Every earlier one has only the first of the two, the same each time.
+
+If the party tells her, she goes quiet, and her hairband goes blank. Then she asks who else knows.
+
+**Who already suspects.** SolSec's unofficial watch post in Halcourt knows that the Confederation is not doing this, and cannot say so without explaining why it is there. Sir Teodor Brandt has never asked, because the answer he has is so useful.
+
+*Last updated: 2026-12-29*
