@@ -1,0 +1,54 @@
+{
+  "title": "Terra non gratis",
+  "subtitle": "A Mongoose Traveller 2e Convention Scenario",
+  "system": "Mongoose Traveller 2nd Edition",
+  "setting": "Terra, Sol Subsector, Solomani Rim, Imperial Year 1111",
+  "color": "#4f6f8f",
+  "inception_date": "2026-12-30",
+  "docs": [
+    {
+      "file": "Chapter1_Introduction.md",
+      "label": "Ch 1: Introduction & Situation"
+    },
+    {
+      "file": "Chapter2_Characters.md",
+      "label": "Ch 2: Characters"
+    },
+    {
+      "file": "Chapter3_NPCs.md",
+      "label": "Ch 3: Non-Player Characters"
+    },
+    {
+      "file": "Chapter4_Act_One_The_Street_and_the_Dock.md",
+      "label": "Ch 4: Act One, The Street and the Dock"
+    },
+    {
+      "file": "Chapter5_Act_Two_The_Guard_and_the_Chamber.md",
+      "label": "Ch 5: Act Two, The Guard and the Chamber"
+    },
+    {
+      "file": "Chapter6_Act_Three_The_Voice_and_the_Word.md",
+      "label": "Ch 6: Act Three, The Voice and the Word"
+    },
+    {
+      "file": "AppendixA_The_Tally_and_Heat.md",
+      "label": "App A: The Tally, Heat and the Lists"
+    },
+    {
+      "file": "AppendixB_Terra_in_1111.md",
+      "label": "App B: Terra in 1111"
+    },
+    {
+      "file": "AppendixC_Player_Handouts.md",
+      "label": "App C: Player Handouts"
+    },
+    {
+      "file": "AppendixD_Sources_and_Canon_Notes.md",
+      "label": "App D: Sources & Canon Notes"
+    },
+    {
+      "file": "AppendixE_The_Villa_Trail.md",
+      "label": "App E: The Villa Trail"
+    }
+  ]
+}
