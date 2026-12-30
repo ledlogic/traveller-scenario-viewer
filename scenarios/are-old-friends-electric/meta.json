@@ -46,6 +46,14 @@
     {
       "file": "AppendixE_Subject_1106.md",
       "label": "App E: Subject 1106"
+    },
+    {
+      "file": "AppendixF_Simulated_Playthrough.md",
+      "label": "App F: Simulated Playthrough"
+    },
+    {
+      "file": "AppendixG_Playtest_Findings.md",
+      "label": "App G: Playtest Findings"
     }
   ]
 }

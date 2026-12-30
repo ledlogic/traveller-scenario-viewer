@@ -1,0 +1,205 @@
+# TRAVELLER: ARE OLD FRIENDS ELECTRIC
+## Appendix G: Playtest Findings
+
+*Discrepancies, rules errors and unanswered questions from the simulated run in Appendix F*
+
+---
+
+## G.1: WHAT WAS CHECKED
+
+All ten scenario documents, the matching parts of *Operation Ashfall*, and the *Core Rulebook* (2022 update), read directly. *Solomani Front*, *High Guard*, *Robot Handbook*, *Central Supply Catalogue* and the other sources were not supplied, so page citations to them are unchecked.
+
+Fixes are suggestions. The five that need a decision before anything else can be written are in §G.8.
+
+---
+
+## G.2: STORY PROBLEMS THAT STOP THE TABLE
+
+| # | Where | Problem | Suggested fix |
+|---|---|---|---|
+| **F1** | §1.4, §3.1 | TMI will "process" the Annex **within the week**, but §3.1 makes the trip three jumps and three weeks. The simulated run took about three and a half. The crew cannot arrive in time | Change the deadline to 30 days, or tie it to a dated TMI ship |
+| **F3** | §1.4, §5.1, §5.3, §5.6 | **What happened in 1106 has several versions**, set out below the table | Pick one version (§G.8, decision 1) |
+| **F4** | §1.5 | Halo is described as having no native population and no listed government. Its UWP, C000679-B, reads Population 6 (millions, CR22:252), Government 7, Law Level 9 | Say the belt is populated but scattered, and the Annex's corner of it is empty. Law Level 9 also bans every weapon (CR22:256) |
+| **F5** | §4.1, §2.4 | The way in is an airlock on an airless rock, and **only Yatika has a vacc suit**. Spares are mentioned once, in her equipment note, and never listed. Antonella has no Vacc Suit skill | List suits in Appendix B, or have the ship dock to the old lock |
+| **F10** | §5.3 | The volley is six missiles, but Tubes 2 and 3 are addressed to Bajavanang and Kidashi, **both three parsecs away**. A missile cannot jump | All six go to the Halo downport mail depot, and the labels show onward addresses |
+
+**The versions of 1106 (F3):**
+
+| Source | What it says |
+|---|---|
+| *Operation Ashfall*, §A.17 | Wei, a junior agent, wrote an unauthorised memo. It worked |
+| §1 opening | Nobody listened to him, except the people who mattered |
+| §1.1 listing | He "chased" Aristotle and it ended his field career. Appendix C has him in the field until IY1110 |
+| §1.6, §5.1 | It took three teams, and he will not say which |
+| §5.3 | SolSec burned the archive, but not the part of the facility where the backup was |
+| §5.6 | The purge was used in this chamber, and Wei was there: "It looked like this last time too." The pump last ran thirty-six years ago |
+
+If the purge ran in this chamber and failed, the players will ask why it works now, and "this time for good" has no support. If it never ran here, Wei's line in §5.6 is wrong.
+
+**The same knot from TMI's side.** §1.1 and §1.4 say a crew is coming to erase what is left. §5.3 says TMI keeps Subject 1106 running because it is profitable, and is shipping product that night. One option: head office ordered the closure, and the site manager is rushing out a last shipment first.
+
+---
+
+## G.3: DEADLIER THAN THE TEXT SAYS
+
+Odds are from 20,000 simulated fights each (4,000 for the core). Assumptions: full health, no cover, no dodging, random targets, equipment as printed, six player characters without Wei, and robots needing one round to close.
+
+**F2: The Shadow Security Robot kills a player character with its first shot.** It fires a 5D+3 laser rifle from ambush. If the first shot hits, which it does about 83% of the time at Gun Combat 3 with no other modifiers:
+
+| Target | Physical total | Protection | Down | Dead outright |
+|---|---|---|---|---|
+| Akio | 10 | none | 100% | 100% |
+| Hendrik | 15 | none | 100% | 98% |
+| Desmond | 19 | none | 97% | 86% |
+| Rosa | 14 | 5 | 97% | 86% |
+| Yatika, in her suit | 14 | 8 | 81% | 66% |
+| Antonella | 19 | 6 | 81% | 39% |
+
+The crew cannot really shoot back. Against Armour +13, a shot from Hendrik does any damage 19% of the time, and one from Desmond 3%. In a straight fight they win about 7% of the time. The weapons that would help are in the locker **behind** it (§5.2).
+
+*Fixes, any one of which helps:* put the locker before the robot, give it a Stun setting or a warning shot, or write the access code into Level 1.
+
+**F7: The 2D alert on Level 2 is usually a total party kill.** §4.3 calls it "dangerous but fair".
+
+| Servitors converted | Crew wins | Average dead, of six |
+|---|---|---|
+| 2 | 99.8% | 0.3 |
+| 3 | 91% | 1.1 |
+| 4 | 48% | 2.7 |
+| 5 | 10% | 3.8 |
+| 7 (the 2D average) | under 0.1% | 4.1 |
+| 2D, rolled | 13% | 3.7 |
+
+*Fix:* use three, or start at two and add one every other round. Hacking, cover and retreat improve the odds, and Akio's seizure check succeeds 58% of the time. The same applies in the vault, where 1D proxies plus the core killed two people in three rounds.
+
+**F12: The orbiter is not a shield.** It has Hull 4 and Armour 2 against a 2D pulse laser. Most hits destroy it, with Desmond aboard. §3.5 and §B.2.2 recommend it as a hull to put in the way. *Fix:* call it a decoy only.
+
+**The Tavish fight is slower than "one or two exchanges".** His launch has Armour 10 and Hull 8. The dorsal turret gets through 37% of the time and the nose lasers 53%. Both together finish it within two rounds about 30% of the time, and the median is three.
+
+**The core dies to ordinary gunfire.** §E.4 calls the Stun and Ion weapons the only choice that ends the fight. With no proxies in the way, the crew's own guns kill it in a median of eight rounds, mostly Rosa's shotgun. Six stun weapons take three. *Fix:* raise regeneration to 2D or 3D if the locker is meant to be essential.
+
+---
+
+## G.4: RULES ERRORS AGAINST THE CORE RULEBOOK
+
+| # | Where | As written | By the book |
+|---|---|---|---|
+| **F8** | §2.2, roster, §3.2, §3.5 | Antonella's Persuade is effectively 3, with DM+1 on top | Expert/3 gives Bandwidth minus one, so **2**, on INT and EDU checks only. If she already has the skill, it gives DM+1 instead (CR22:111). The augment needs Persuade at 0 or better first (CR22:107). Every reading comes to **DM+2 in total**, so Average (8+) succeeds 72% of the time, not 97%. Add Persuade 0 to her list. Her Advocate 3 with SOC is now her best social roll, at DM+4 |
+| **F9** | §3.2, §3.3 | Fuel skimming is a Routine (6+) Pilot check | It is **Difficult (10+)**, 1D hours, DEX (CR22:157). Desmond cannot fail at 6+, so the "on a failure" text never happens. At 10+ he succeeds 72% of the time |
+| **F11** | §3.5, §C.2 | Tavish's laser is crewed by "Gun Combat 1" | Ship weapons use Gunner (CR22:166), and he has none, so he fires unskilled at DM-3. Give him Gunner 0 and Gunner (turret) 1, or leave it as a joke |
+| **F18** | §3.2 | Sealing weapons at Law Level C is "a referee's ruling, not a printed rule", and "nothing illegal is aboard" | It is printed: Law Level 9+ bans all weapons and armour, and 1+ bans explosives (CR22:256). Rosa carries plastic explosive. At home on Alizarin, Law Level 7 bans every gun on the sheets, and Antonella's cloth armour |
+| **F19** | §3.5 | "Persuade or Intimidate" | There is no Intimidate skill. Persuade covers it, using STR or SOC (CR22:70) |
+| **F20** | §2.5 | Heavy Weapons (man portable) | The speciality is **portable** (CR22:68) |
+| **F21** | §C.1 | Wei has Drive (grav vehicle) 2, "following" *Ashfall* | Not a Drive speciality (CR22:66), and *Ashfall* actually lists **Flyer (grav) 2**. That makes Wei the van's natural pilot, not Desmond (§1.7) |
+| **F22** | §2.6 | Rosa's shotgun is listed as Bulky, with no penalty noted | Bulky needs STR 9. At STR 6 she has DM-1 on every shot (CR22:79) |
+| **F23** | §2.7 | Akio's cane is used "unskilled at DM-3" because he has no Melee | His skill list has Melee 0, so there is no unskilled penalty |
+| **F24** | §5.2 | The locker is the answer to the vault | Stun weapons use Gun Combat (energy) in the *Core Rulebook* (CR22:129), and nobody has it. Hendrik falls from Gun Combat 4 to 0. Playable, but worth telling the referee |
+| **F25** | Appendix A, §2.2 | Expert software cited to CRB:110 | It is on CR22:111. The document set also uses "CRB:", not CR22: |
+
+---
+
+## G.5: QUESTIONS THE PLAYERS ASKED AND THE TEXT COULD NOT ANSWER
+
+**Before departure**
+
+| # | Asked by | Question |
+|---|---|---|
+| Q1 | Yatika | How old was the signal when Wei got it, and when is the real deadline? |
+| Q2 | Antonella | **Who sent the dead-drop signal?** If it was Subject 1106 asking for its old team, that ties the whole story together, and nothing says so |
+| Q3 | Antonella | She was arrested on a covert mission into the Imperium in the term ending **1106**, the same year as Aristotle. Is that connected? Players will assume it is |
+| Q4 | Desmond | What does the job pay? Antonella owes Cr100,000 |
+| Q5 | Yatika | Who were the three teams, and how does Wei know the control point? |
+| Q6 | Hendrik | What can we buy, with whose money, and is it legal? Wei says to come prepared, but there is no shopping step |
+| Q7 | Rosa | What is in the garden shed? How many charges does she have? |
+| Q8 | Hendrik | Who wrecked the van, and does it matter later? "TMI cleaners (Chapter 5)" points to nothing, because Chapter 5 never mentions them |
+
+**The crossing**
+
+| # | Asked by | Question |
+|---|---|---|
+| Q9 | Antonella | Is Wei aboard, and where does he sleep? §3.1 says he may travel separately, §5.1 has his hand on the vault door, and §5.4 counts six strangers, not seven |
+| Q10 | Rosa | What does a boarding inspection find, and what then? |
+| Q11 | Yatika | How far is the gas giant from where we arrive? A close one is about 79 hours at Thrust 3, a far one 96 (CR22:163) |
+| Q12 | Hendrik | How much is the toll? What if we just pay it? |
+| Q13 | Akio, Desmond | What if we take Tavish, or the family at Krypton, aboard? What does the Syndicate do about our transponder? |
+
+**The Annex**
+
+| # | Asked by | Question |
+|---|---|---|
+| Q14 | Desmond | What happens on arrival at Halo: traffic control, cover story, the Annex's sensors, where we land? **There is no scene here at all** |
+| Q15 | Yatika | Where are the vacc suits? |
+| Q16 | Akio | Is there air and gravity inside? In zero-G, every shot from a weapon without the Zero-G trait needs an Average (8+) Athletics (dexterity) check (CR22:81), and nobody has that speciality |
+| Q17 | Akio | How many people are in the building, and what happens to them? The guards and technician have no characteristics |
+| Q18 | Antonella | What is in Rushorin's file? He has no first name, face or history here |
+| Q19 | Yatika | How do several robots convert in one round, if the swap needs a bench and a screwdriver? |
+| Q20 | Antonella | What does the technician know, who comes down on a schedule, and how do they pass the guardian? §5.1 mentions an access code, but nobody has it |
+| Q21 | Yatika | Can we take chips as evidence, and who would want them? |
+
+**The vault and after**
+
+| # | Asked by | Question |
+|---|---|---|
+| Q22 | Rosa | Does a charge set with Effect 0 do nothing? By the book it does (CR22:134). Suggested ruling: minimum multiplier of 1 |
+| Q23 | Hendrik | My character is dead. Who do I play? Wei is the natural answer |
+| Q24 | Yatika | How does a missile reach another star system? |
+| Q25 | Desmond | Is TMI closing this place or shipping from it? |
+| Q26 | Rosa | What makes Subject 1106 attack? Can we simply talk to it, move it or copy it? |
+| Q27 | Desmond | What is the core's attack modifier, how many attacks does it get, and how far is "reach"? How far is the lever? Can it take back a robot Akio seized? |
+| Q28 | Yatika | The purge failed last time. Why does it work now? |
+| Q29 | Antonella | How do we get out and home? The tanks are empty, the guards are upstairs, and the Syndicate is waiting. If Wei is dead, who gets the tracking numbers? |
+
+---
+
+## G.6: CONTRADICTIONS AND GAPS IN THE TEXT
+
+| # | Where | Problem |
+|---|---|---|
+| **F6** | Chapters 4, 5 | **Desmond is not mentioned once in Act Two or Act Three.** Rosa and Hendrik are not mentioned in Act Three. Give Desmond a job, such as a moving launch rack, a grav hoist or flying cover |
+| **F13** | §2.3, §B.2 | Desmond put "what was left" of his Cr70,000 into the ship, and his sheet still shows Cr70,000. Hendrik, Rosa, Akio and Yatika also still have their full cash. The hull costs MCr76, the sheets show two Ship Shares, and no mortgage is mentioned |
+| **F14** | §1.7, §C.1 | "Only Antonella has Drive", but Wei has Drive 0. Two cars need two drivers, and the only other choices are at DM-3 |
+| **F15** | §4.2 | The guards are "easily avoided with a Stealth check". Rosa is the only one with Stealth, at 0, and with DEX 3 she succeeds 28% of the time. A group sneak is hopeless. Point the referee at Deception first |
+| **F16** | §4.3, §D.2 | The swap is a bench job on one robot, and nearly all the robots are uncorrupted. Yet the alert flips 2D in one round, and wrecking the bench stops more from flipping. *Fix:* the chips are already fitted and dormant, and the bench is the transmitter |
+| **F17** | §5.3 | The clock gives time "for most of what they might want to do and not for all of it". Every listed action together takes 11 to 13 minutes of 30. *Fix:* start at T-15:00 |
+| **F26** | §5.3, §5.5 | One section introduces "the one visible clock in the chapter", the other says "there's no formal countdown clock here" |
+| **F27** | §5.3, §5.5 | Text refers to a Level 1 map and a Level 3 map, with a Guardian Passage, vault aisle and distances. **No Annex maps are in the documents or the image folder.** §1.5 also promises a floor plan in Chapter 4 |
+| **F28** | §5.6 | The chips are said to ship through the Jardin Syndicate, with Chapter 3 as a "live look" at it. Chapter 3 never mentions chips |
+| **F29** | §2.2 | **Antonella's ageing is incomplete.** Appendix A's method checks everyone every four years after retirement. She has none after 58, so checks at 62, 66, 70 and 74 at DM-9 are missing. Her Career-Prime scores at 58 also appear to be from before any ageing, unlike everyone else's |
+| **F30** | §2.2 | No pension is given or ruled out for Antonella, though she served eight SolSec terms |
+| **F31** | §C.1 | Wei is 30 after "four terms". Starting at 18, four terms ends at 34. The figure comes from *Signal GK*, so a one-line note would do |
+| **F32** | §B.2.1, §B.2.3 | Normal operation is 120 Power used of 120, but §B.2.3 still says a surplus of +8, from before the nose mount |
+| **F33** | §1.7, Appendix A | The muscle car seats 1 + 4, but its base Ground Car seats 1 + 3, and that change is not among the listed rulings |
+| **F34** | §1.7, §1.4 | Wei will not trust SolSec channels, then borrows a SolSec van from a Directorate contact |
+| **F35** | Throughout | *Operation Ashfall* is cited as "OA:App K, §K.2". That material is now in its Appendix A, §A.17 |
+| **F36** | §4.4 | Cites §1.4 for Wei believing the archive was destroyed. §1.4 does not say so |
+| **F37** | §1.1 | The listing says "Six retired SolSec veterans". Only Antonella was SolSec |
+| **F38** | §3.4 | The sentence about a "lower Physical DM than Tavish's crew have raw stat" does not parse |
+| **F39** | §3.5, §C.2, §C.3 | Boarding is offered as an option, but Tavish and Anton have no vacc suits |
+
+---
+
+## G.7: WHAT CHECKED OUT
+
+- The jump odds table in §3.1, every cell, and the misjump percentages.
+- All hex distances on the route, and Bajavanang against Kidashi.
+- The 100-diameter times, fuel burn and processing times.
+- The ship's tonnage (200.0), cost (MCr84.47), discount and maintenance.
+- Darya Noor's spending (Cr44,140) and the locker's value (Cr27,000).
+- The number of ageing checks for Desmond, Yatika, Hendrik, Rosa and Akio.
+- The convention listing's character counts (140 and 494).
+
+And at the table: the recruitment scene, the Tavish Renner reveal, hacking the Servitors, and Subject 1106's question all worked without help.
+
+---
+
+## G.8: FIVE DECISIONS THAT UNBLOCK THE REST
+
+1. **What happened at Parkside in 1106?** Was Wei in that chamber, who were the three teams, and why did the purge fail?
+2. **Who sent the signal?**
+3. **Is Wei on the mission?** The text needs him there from §5.1. If so, he needs a bunk, a suit and a place in the headcount.
+4. **How deadly should it be?** If a player character dying to the guardian's first shot is acceptable, say so in the referee notes. If not, apply the fixes in §G.3.
+5. **What is TMI doing this week,** closing the Annex or shipping from it?
+
+---
+
+*Last updated: 2026-12-30*
