@@ -29,7 +29,7 @@ There is no "front door" in the usual sense; Halo has no atmosphere, and the Ann
 
 Empty corridors, TL10 environmental systems still humming along on original hardware, a reception desk nobody's staffed in years, records rooms nobody's cleared out because nobody's been told to. This level is genuinely, boringly old; the referee should let a search here pay off with texture rather than danger: personnel files with Rushorin's name still in them, a framed dedication plaque from the facility's original opening, general institutional evidence that this place used to be exactly the kind of legitimate research station it still claims to be on paper.
 
-**Skeleton security:** two to three TMI contract guards, human, doing rounds out of boredom rather than real vigilance; this is a budget posting, not an elite one. Basic gear (Autopistol, Cloth armour), no Gun Combat above level 1, easily avoided with a Stealth check (Average 8+) or talked past with a plausible cover story (Deception or Persuade, Average 8+, Antonella's specialty). A loud entrance here is recoverable, not fatal, but it does mean Level 2 is expecting company by the time the crew reaches it.
+**Skeleton security:** two to three TMI contract guards, human, doing rounds out of boredom rather than real vigilance; this is a budget posting, not an elite one. Basic gear (Autopistol, Cloth armour), no Gun Combat above level 1, easily avoided with a Stealth check (Average 8+) or talked past with a plausible cover story (Deception or Persuade, Average 8+, Antonella's specialty). If TMI cleaners wrecked the van (Chapter 1, §1.7), the guards have been told to watch for an old man in a grey hat, and both checks are Difficult (10+). A loud entrance here is recoverable, not fatal, but it does mean Level 2 is expecting company by the time the crew reaches it.
 
 **What Level 1 is for, structurally:** a controlled, low-stakes space for the crew to get their bearings, split up if the table wants to, and find the one or two pieces of documentation that confirm what they're walking into before the noise starts. Don't rush it, but don't let it run long; the real scene is one floor down.
 
@@ -63,4 +63,4 @@ What's actually inside the vault, data, a person, or both, per Wei's own uncerta
 
 ---
 
-*Last updated: 2026-10-06*
+*Last updated: 2026-12-31*

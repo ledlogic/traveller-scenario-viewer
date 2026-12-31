@@ -92,7 +92,7 @@ If they **dock**:
 | 4 | Customs and the weapons seal |
 | 5-6 | Quiet |
 
-**A patrol hail.** A Home Forces frigate on its cluster patrol closes to ask what a Jump-3 tramp is doing alone at the gas giant. The officers are polite, thorough and untroubled, the manner of a force that believes itself beyond reproach. They want a flight plan, a manifest and a reason for skimming instead of buying fuel at the downport. A sound answer (an Alizarin tramp saving credits before a trade run to Bajavanang) is a Routine (6+) Deception, Persuade or Advocate check, and Antonella's Persuade is as good as the crew has. Failure means a boarding inspection of 1D hours. Nothing illegal is aboard, but the Jump-3 drive, the crew's ages and their former callsigns invite questions, and most of a day is gone. These are not enemies. The crew simply cannot tell them the truth.
+**A patrol hail.** A Home Forces frigate on its cluster patrol closes to ask what a Jump-3 tramp is doing alone at the gas giant. The officers are polite, thorough and untroubled, the manner of a force that believes itself beyond reproach. They want a flight plan, a manifest and a reason for skimming instead of buying fuel at the downport. A sound answer (an Alizarin tramp saving credits before a trade run to Bajavanang) is a Routine (6+) Deception, Persuade or Advocate check, and Antonella's Persuade is as good as the crew has. Failure means a boarding inspection of 1D hours. Rosa's three kits of plastic explosive are listed on the ship's manifest as agricultural stump-clearing charges, and the entry holds up as long as nobody asks where the stumps are. The Jump-3 drive, the crew's ages and their former callsigns invite questions, and most of a day is gone. These are not enemies. The crew simply cannot tell them the truth.
 
 **The Syndicate's boat.** A battered free trader skims the same gas giant a few hundred thousand kilometres off, transponder dark. It is a people-mover from the Jardin Syndicate's pipeline, which sells persecuted non-Solomani humans low-berth passage to "freedom" and jobs across the border (SF:103; Appendix C, §C.5). An Average (8+) Streetwise or Investigate check identifies it. If the crew reports it, the patrol arrives and the crew is back under the frigate's attention. If they ignore it, nothing happens, but the other end of that pipeline is waiting at Bajavanang (§3.3), and the table should remember this boat when they get there.
 
@@ -102,9 +102,11 @@ If they **dock**:
 
 **A SolSec watcher.** SolSec has an office on any world this close to the border. A duty officer who worked under Antonella in her Administrator years (1110 to 1126) sees her name on the arrivals list: Captain Interlenghi, retired, aboard a civilian tramp. It may be friendly curiosity or professional suspicion, and she knows exactly how this officer thinks. Wei's job is deniable only if the Directorate never hears of it, so she needs an easy lie (Average 8+ Deception or Persuade), or a friend she can quietly use later.
 
-**Customs and the weapons seal.** At Law Level C, the downport will expect personal weapons declared and sealed aboard for the stay (a referee's ruling, not a printed rule). Hendrik's revolver, Rosa's shotgun, Antonella's autopistol, and Akio's body pistol and spear-probe all draw attention, and the dorsal turret has to be locked down. It costs time and an uncomfortable inspection, and it leaves the crew a day behind.
+**Customs and the weapons seal.** At Law Level C, the downport will expect personal weapons declared and sealed aboard for the stay (a referee's ruling, not a printed rule). Hendrik's revolver and his Advanced Combat Rifle, Rosa's shotgun and explosives, Antonella's autopistol, and Akio's body pistol and spear-probe all draw attention, and the dorsal turret has to be locked down. It costs time and an uncomfortable inspection, and it leaves the crew a day behind.
 
 **Quiet.** Nothing happens. The tanks fill, the processor hums, and the crew has a few hours to look at Krypton for the last time while Yatika checks her jump plot again: 60 of 63 tons, no margin. Let the table feel the border coming.
+
+**The Rival.** If a Rival wrecked the van (Chapter 1, §1.7), use them here instead of rolling. They got to Krypton first and they want a conversation, not a killing. They know the crew has left Alizarin in a hurry, and they can tell the Home Forces so. An Average (8+) Persuade or Diplomat check, or an honest apology from the right person, sends them away.
 
 **Referee note:** whichever way it goes, this is the last place the Confederation is at their backs. When they jump, nobody on the other side will vouch for them (§3.3).
 
@@ -138,7 +140,7 @@ His two crew, Anton Vera and Darya Noor, are worse: Gun Combat 0, no specialisat
 
 Offer the table real choices; don't railroad toward one outcome.
 
-**Talk him down.** Persuade or Intimidate, Average (8+). Antonella's the obvious lead (Persuade 3), but let any PC try. A clean success gets Tavish to back off with his dignity nominally intact and a story he'll tell for years about the old trader crew that didn't even blink. A failure doesn't have to mean combat; it can mean he digs in, postures harder, and forces the next beat.
+**Talk him down.** Persuade or Intimidate, Average (8+). If Syndicate scouts wrecked the van (Chapter 1, §1.7), he already knows the ship's name, and the first check is Difficult (10+). Antonella's the obvious lead (Persuade 3), but let any PC try. A clean success gets Tavish to back off with his dignity nominally intact and a story he'll tell for years about the old trader crew that didn't even blink. A failure doesn't have to mean combat; it can mean he digs in, postures harder, and forces the next beat.
 
 **Split the orbiter.** Farrow can detach the 10-ton orbiter (Appendix B, §B.2.2, 1D rounds) and put a second hull between Tavish and the rest of the crew. It is Thrust 4 against the Fighting Launch's Thrust 5 and has no weapon, so it works as a decoy and a shield, not a pursuit craft, a good use of it, and a good way to show the table that this old ship has tricks.
 
@@ -156,4 +158,4 @@ Whatever happens, *Terminal Leave* finishes refueling and jumps on to Halo. They
 
 ---
 
-*Last updated: 2026-10-07*
+*Last updated: 2026-12-31*

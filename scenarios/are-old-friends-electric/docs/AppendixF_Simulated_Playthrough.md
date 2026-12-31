@@ -7,19 +7,25 @@
 
 ## F.1: HOW THIS WAS RUN
 
-One simulated run, played from the scenario as written, with six players at the table and Wei along as a non-player character. Every roll shown came from one fixed dice sequence, taken in order and never re-rolled. Where the text gave no answer, the referee made a ruling so play could go on, and the gap is marked.
+One simulated run, played from the scenario as written, with six players at the table and Wei along as a non-player character. Every roll shown came from one fixed dice sequence, taken in order and never re-rolled. This is the second version: once the crew had bought the equipment they asked for in the first, everything from the fight on Level 2 was played again with it, continuing the same sequence. Where the text gave no answer, the referee made a ruling so play could go on, and the gap is marked.
 
-- **[Q1]** to **[Q29]** mark a player question the documents could not answer. Each is listed in Appendix G, §G.5.
-- **[F1]** onward marks a finding in Appendix G, §G.2 to §G.4 or §G.6.
+- **[Q1]** and so on mark a player question the documents could not answer. Each is listed in Appendix G, §G.6. Missing numbers were answered by the changes in §G.2, or came up only in the first version.
+- **[F1]** onward marks a finding in Appendix G, §G.3 to §G.5 or §G.7.
 - **Ruling** marks something the referee invented on the spot.
 
 Rolls read as: dice, modifier, total, against the target.
 
 ---
 
-## F.2: PROLOGUE: THE CONDOMINIUM
+## F.2: PROLOGUE: THE COTTAGES
 
-**REFEREE:** It is evening and the heating has failed again. Somebody is arguing about the thermostat when the knock comes. Three slow raps.
+**REFEREE:** It is evening at the Cottages. Smooth pale domes, round windows, a stone trail running from each door to the next, and not much growing in between. All six of you are in Rosa's front room because hers is usually the warm one, and the heating has failed again.
+
+**YATIKA:** We pay for landscaping. I have seen the invoice. It is gravel.
+
+**DESMOND:** It's raked gravel.
+
+**REFEREE:** Somebody is arguing about the thermostat. Footsteps on the stone. Then three slow raps.
 
 **HENDRIK:** I'll get it. Nobody get up. *(stands, knee brace creaking)* I said nobody get up.
 
@@ -27,13 +33,13 @@ Rolls read as: dice, modifier, total, against the target.
 
 **AKIO:** Sit down, Baldwin. Give me your wrist. No, the other one, the one that isn't holding a cigarette you gave up twenty years ago.
 
-*Wei lays it out: Halo, the Parkside Annex, Rushorin, Aristotle, a TMI security detail that will "process" the place within the week.*
+*Wei lays it out: Halo, the Parkside Annex, Rushorin, Aristotle, and a TMI security detail that will "process" the place within the month.*
 
-**YATIKA:** Within the week. Alizarin to Krypton is a week. Krypton to Bajavanang is a week. Bajavanang to Halo is a week. When did this signal reach you, and how old was it when it did? **[Q1] [F1]**
+**WEI:** Four weeks from tonight.
 
-**REFEREE:** Ruling: he misspoke, it's within the month. Call it four weeks from tonight.
+**YATIKA:** Alizarin to Krypton is a week. Krypton to Bajavanang is a week. Bajavanang to Halo is a week. Then there's the fuel. *(a pause, while she does it in her head)* We make it with four days in hand, if nothing goes wrong. How old was this signal when it reached you? **[Q1]**
 
-**ANTONELLA:** Who sent it? A dead drop doesn't activate itself. **[Q2]**
+**ANTONELLA:** And who sent it? A dead drop doesn't activate itself. **[Q2]**
 
 **WEI:** I don't know. That's the part that keeps me up.
 
@@ -45,39 +51,71 @@ Rolls read as: dice, modifier, total, against the target.
 
 **HENDRIK:** It pays us not having to bury him. I'm in.
 
-**ROSA:** Fine. Yes. Now everybody stop talking. *(a beat)* Who's going to water the roof?
+**ROSA:** And after? Say we do it, and it's done. What will you do then, Baldwin?
+
+**WEI:** *(takes longer over it than he should)* I'm all right if this is my last mission. After Terra non gratis, I didn't know what to do any more. That was the peak. This is... something after that.
+
+**HENDRIK:** What was on Terra?
+
+**WEI:** 1111. I was thirty-one. I took six people there, to find out whether it was ready to come home.
+
+**HENDRIK:** And was it?
+
+**WEI:** *(turns the cigarette over)* They gave me a desk for the answer.
+
+*Nobody has a joke for it. Akio, who still has hold of his wrist, does not let go.*
+
+**ROSA:** Fine. Yes. Now everybody stop talking. *(a beat)* Who's going to water my plot?
 
 **WEI:** Come prepared. It took three teams to solve this the first time. Bring a toolkit you trust for the control point at the end, and something that counts radiation.
 
 **YATIKA:** Which three teams? What control point? You've been in this building? **[Q5] [F3]**
 
-*Packing. The sheets show Wei's warning has nothing behind it: nobody owns a Geiger counter or a torch, and only Yatika has a vacc suit.*
+*Packing. This time they take him at his word.*
 
-**HENDRIK:** I have Heavy Weapons and a six-shot revolver. Can I buy something heavier? What's legal here? **[Q6]**
+| Who pays | What |
+|---|---|
+| **Desmond** | His own vacc suit, the Geiger counter, and an electronic tool set for Yatika |
+| **Hendrik** | His own vacc suit, and an Advanced Combat Rifle |
+| **Rosa** | Her own vacc suit, and two more kits of plastic to go with the one in the shed |
+| **Akio** | Two vacc suits, his own and Antonella's |
+| **Yatika** | Nothing. She already has a suit. She finds seven torches in a drawer and tests every one |
 
-**REFEREE:** Law Level 7. By the book every firearm on your sheets is already illegal on this planet (CR22:256). **[F18]**
+**HENDRIK:** I said I wanted something heavier.
 
-**ROSA:** Then we use my shed. The sheet says there's considerably more in there than the paperwork suggests. How much more? **[Q7]**
+**DESMOND:** I know a man. I'm not proud of how I know him.
 
-**REFEREE:** Ruling: one kilo of plastic, as printed on your sheet. Desmond can spend his own cash on a Geiger counter, an electronic tool set and torches.
+**REFEREE:** Law Level 7. Every firearm on your sheets is already illegal on this planet (CR22:256), and that's before the rifle. **[F18]**
 
-**DESMOND:** Do I have cash? My background says I put it into the ship. My sheet says Cr70,000. **[F13]**
+**HENDRIK:** That's why it's in a golf bag.
+
+**ANTONELLA:** *(holding up a vacc suit)* Akio. This is ten thousand credits.
+
+**AKIO:** You have no money and I have no grandchildren. Try it on.
+
+**DESMOND:** My background says I put my savings into the ship. My sheet still had Cr70,000. Which is it? **[F13]**
 
 ---
 
 ## F.3: THE DRIVE
 
-*The van is dead in the lot. Seven people, two wrapped muscle cars, a driver needed for each.*
+*The van is dead in the lot where the stone trails end. Seven people, two wrapped muscle cars, a driver needed for each.*
 
 **ROSA:** I own this car. I can drive my own car.
 
 **REFEREE:** You don't have the Drive skill. You're at DM-3, and DEX is another -1.
 
-**ROSA:** I have owned this car for years.
+**ROSA:** I never had the Drive skill. I had the hands for it.
 
-**ANTONELLA:** I have Drive 0. Who takes the second one?
+**HENDRIK:** We all did. I took this one through Startown at a hundred and sixty once and never learned what half the levers were for. *(looks at his hands)* That was a while ago.
 
-**WEI:** I can drive. *(his block in Appendix C has Drive 0, though §1.7 says only Antonella does)* **[F14]**
+*Hendrik once had DEX 9, and Rosa DEX 8. They have 5 and 3 now. Rosa looks at the keys for a moment, and holds them out.*
+
+**ROSA:** Second gear sticks.
+
+**ANTONELLA:** I'll be careful with her.
+
+**WEI:** I can take the other. *(Drive 0)*
 
 | Leg | Antonella, car 1 (DM-1) | Wei, car 2 (DM+1) |
 |---|---|---|
@@ -87,9 +125,17 @@ Rolls read as: dice, modifier, total, against the target.
 
 *Wei takes a wrong turn and a traffic camera gets a very good look at a mint-condition muscle car.*
 
-**HENDRIK:** Who wrecked the van? Do we need to worry about them? **[Q8]**
+*Before they go, they look at the van. The referee rolls 1D for who did it (§1.7), and gets 5: Syndicate scouts.*
 
-*The referee's three options all point somewhere, but none has any follow-up. It is dropped, and the players notice.*
+**REFEREE:** It's been stripped, fast and badly. Seats slashed, power couplings cut. Part of a cheap cutting blade has snapped off in the panel.
+
+- **Streetwise, Desmond, Average (8+):** 6, 2, +2 = 10. Success.
+
+**DESMOND:** Thieves would have taken the van. Somebody was paid to make this look like thieves. *(holds up the blade)* This is Sionnach work. I used to buy from people who bought from people who made these. That's the Jardin Syndicate.
+
+**HENDRIK:** Do we need to worry about them?
+
+**DESMOND:** They'll have sent word already. So, yes.
 
 ---
 
@@ -97,14 +143,26 @@ Rolls read as: dice, modifier, total, against the target.
 
 **DESMOND:** She'll start. She always starts. Give her a second.
 
-- **Astrogation, Yatika:** 1, 5, +1 = 7 against 4+. Success, Effect 3, DM+2 to the next check.
-- **Engineer (j-drive), Desmond:** 6, 1, +1 = 8 against 4+. Good jump, 164 hours.
+| Check | Modifiers | Roll | Result |
+|---|---|---|---|
+| **Astrogation, Yatika,** Easy (4+) | Astrogation 2, EDU 8 (+0), distance 1 parsec (-1): 2 + 0 - 1 = **+1** | 1 + 5 + 1 = 7 | 7 - 4 = Effect 3 |
+| **Engineer (j-drive), Desmond,** Easy (4+) | Engineer 0, EDU 3 (-1), task chain (+2): 0 - 1 + 2 = **+1** | 6 + 1 + 1 = 8 | 8 - 4 = Effect 4, good jump, 164 hours |
+
+**Distance:** Alizarin (0230) to Krypton (0330) is one hex, so one parsec. Each parsec is DM-1 to the Astrogation check.
+
+**Why Effect 3 gives DM+2:** the Effect is not added directly. It is looked up on the Task Chain table (CR22:63): Effect 0 gives DM+1, Effect 1 to 5 gives DM+2, and Effect 6 or more gives DM+3. Yatika would have needed a total of 10 to pass on DM+3.
 
 **ANTONELLA:** There are six staterooms and seven of us. Where does Baldwin sleep? **[Q9]**
 
 **REFEREE:** Ruling: he shares with Desmond (CR22:182 allows double occupancy).
 
 **WEI:** He hums.
+
+**DESMOND:** *He* hums. Same tune, every night. He never finishes it.
+
+**WEI:** I don't hum.
+
+*Everybody at the table looks at him. It is Satie, Gymnopédie No. 1, and he honestly does not know he does it.*
 
 *They choose to skim. The encounter die comes up 1: a patrol hail.*
 
@@ -126,11 +184,11 @@ Rolls read as: dice, modifier, total, against the target.
 
 *The inspection takes three hours.*
 
-**ROSA:** "Nothing illegal is aboard"? I have a kilo of plastic explosive in my bag and this is Law Level C. What happens when they find it? **[Q10] [F18]**
+**ROSA:** I have three kilos of plastic explosive in my bag and this is Law Level C. What happens when they find it?
 
-**REFEREE:** Ruling: it's in the ship's manifest as agricultural stump-clearing charges.
+**REFEREE:** It's on the ship's manifest, as agricultural stump-clearing charges.
 
-**ROSA:** That is honestly what it's for.
+**ROSA:** Some of it honestly is.
 
 ---
 
@@ -138,8 +196,10 @@ Rolls read as: dice, modifier, total, against the target.
 
 *Sixty of sixty-three tons committed. Yatika plots it twice out of spite.*
 
-- **Astrogation, Yatika:** 6, 3, -1 = 8 against 4+. Success, Effect 4, DM+2.
-- **Engineer (j-drive), Desmond:** 1, 6, +1 = 8 against 4+. Good jump, 168 hours.
+*Krypton (0330) to Bajavanang (0628) is three parsecs, so DM-3.*
+
+- **Astrogation, Yatika:** 2 + 0 - 3 = -1. Roll 6, 3, -1 = 8 against 4+. Effect 4, so DM+2 to the next check.
+- **Engineer (j-drive), Desmond:** 0 - 1 + 2 = +1. Roll 1, 6, +1 = 8 against 4+. Good jump, 168 hours.
 
 **YATIKA:** We arrive at the mainworld's hundred-diameter limit with three tons of plant fuel. The gas giant is where, exactly? **[Q11]**
 
@@ -153,7 +213,7 @@ Rolls read as: dice, modifier, total, against the target.
 
 ## F.6: THE TOLL COLLECTOR
 
-**TAVISH** *(over comms)*: Attention, old-timers! This here's a toll zone. Protection while you refuel. Very reasonable.
+**TAVISH** *(over comms)*: Attention, *Terminal Leave*! Yeah, I know your name, old-timers. This here's a toll zone. Protection while you refuel. Very reasonable.
 
 **HENDRIK:** How much?
 
@@ -165,7 +225,9 @@ Rolls read as: dice, modifier, total, against the target.
 
 **ANTONELLA:** Young man, listen to yourself. Now listen to me.
 
-- **Persuade, Antonella, Average (8+):** 3, 1, +2 = 6. Failure. Tavish digs in and lights up his targeting laser.
+*He was told they were coming, so the first check is Difficult.*
+
+- **Persuade, Antonella, Difficult (10+):** 3, 1, +2 = 6. Failure. Tavish digs in and lights up his targeting laser.
 
 **DESMOND:** I could split the orbiter off and park it between us.
 
@@ -212,8 +274,10 @@ Rolls read as: dice, modifier, total, against the target.
 
 ## F.7: HALO
 
-- **Astrogation, Yatika:** 2, 1, -1 = 2. Fails, plots again. 4, 6, -1 = 9. Success, Effect 5, DM+2.
-- **Engineer (j-drive), Desmond:** 4, 2, +1 = 7. Good jump, 165 hours.
+*Bajavanang (0628) to Halo (0726) is three parsecs, so DM-3 again.*
+
+- **Astrogation, Yatika:** 2 + 0 - 3 = -1. Roll 2, 1, -1 = 2 against 4+. Fails, so she plots again: 4, 6, -1 = 9. Effect 5, so DM+2 to the next check.
+- **Engineer (j-drive), Desmond:** 0 - 1 + 2 = +1. Roll 4, 2, +1 = 7 against 4+. Good jump, 165 hours.
 
 *About three and a half weeks have passed since Wei knocked.*
 
@@ -233,17 +297,17 @@ Rolls read as: dice, modifier, total, against the target.
 
 - **Electronics (sensors), Rosa, Average (8+):** 5, 2, +2 = 9. Genuinely unmonitored.
 
-**YATIKA:** It's an airlock, on an asteroid. I'm the only one with a vacc suit. **[Q15] [F5]**
-
-**REFEREE:** Ruling: there are spares in the ship's locker, basic ones.
-
-**ANTONELLA:** Which I've no skill to wear.
+*Seven people seal up. Antonella has no Vacc Suit skill, and lets Yatika check every fitting twice. Wei is in one of the ship's old spares and looks like a museum exhibit.*
 
 **AKIO:** Is there air inside? Is there gravity? **[Q16]**
 
 *Halo is Size 0. Without gravity plates, every pistol on the crew needs an extra Athletics (dexterity) check per shot (CR22:81).*
 
-**REFEREE:** Ruling: yes to both, everywhere. Leave the suits at the lock.
+**REFEREE:** Ruling: yes to both, everywhere.
+
+**HENDRIK:** I'm keeping mine on. It's the best armour I own.
+
+*Everyone who can move in a suit keeps it. Antonella goes back to her cloth and her coat, and Wei to his. Their suits stay at the lock.*
 
 ---
 
@@ -254,6 +318,8 @@ Rolls read as: dice, modifier, total, against the target.
 *Nobody has Stealth above 0, and only Rosa has it at all. All seven roll, and all seven fail. The best total is 5.* **[F15]**
 
 **GUARD:** ...Hello?
+
+*Antonella, in a civilian coat, walks out ahead of the others.*
 
 **ANTONELLA:** *(without breaking stride)* Pension audit. We're from Pensions.
 
@@ -281,16 +347,18 @@ Rolls read as: dice, modifier, total, against the target.
 
 | Round | What happens |
 |---|---|
-| **1** | Wei, Hendrik, Rosa, Desmond and Akio all hit the same machine. Hits 32 to 1. Antonella misses |
-| **2** | Wei finishes it. Hendrik, Rosa and Antonella put 19 into the second. Akio walks up to the third |
+| **1** | Wei, Hendrik, Rosa and Desmond put the first machine down between them. Akio hits the second. Antonella misses |
+| **2** | Wei, Hendrik and Rosa finish the second. Antonella hits the third, Desmond misses, and Akio walks up to it |
 
 **AKIO:** Hello, my friend. Hold still. This won't hurt either of us.
 
 - **Electronics (computers), Akio, Very Difficult (12+):** 6, 2, +5 = 13. Seized.
 
-*The captured machine turns and puts its cutting torch through the second one. Over in two rounds, nobody hurt.*
+*Over in two rounds, nobody hurt.*
 
-**HENDRIK:** With the revolver. Did everybody see that? With the revolver.
+**HENDRIK:** *(patting the rifle)* Did everybody see that?
+
+**ROSA:** We were all shooting, Henno.
 
 **ANTONELLA:** *(to the technician)* You. Who comes down here? What's below us? How do they get past whatever guards it? **[Q20]**
 
@@ -300,57 +368,46 @@ Rolls read as: dice, modifier, total, against the target.
 
 ## F.10: THE GUARDIAN
 
-*They send the captured Servitor down first. Rosa sets her only charge at the foot of the shaft.*
+*They send the captured Servitor down first. Rosa sets a charge at the foot of the shaft.*
 
-- **Explosives, Rosa, Average (8+):** 3, 1, +4 = 8. Success, Effect 0.
-
-**ROSA:** Damage is multiplied by the Effect (CR22:134). My Effect is zero. So I succeeded, and it does nothing? **[Q22]**
-
-**REFEREE:** ...By the book, yes.
+- **Explosives, Rosa, Average (8+):** 5, 1, +4 = 10. Success, Effect 2, so the charge does double damage.
 
 | Round | What happens |
 |---|---|
-| **1** | The Shadow Security Robot fires from hiding at the Servitor, and misses |
-| **2** | It hits for 21. The Servitor torches it for 3 |
-| **3** | It hits for 15. The Servitor is scrap |
+| **1** | The Shadow Security Robot fires from hiding. The Servitor takes 14 |
+| **2** | It fires again for 21, and the Servitor is scrap. Hendrik leans out and puts a burst into the dark, 3 damage through its armour |
+| **3** | It finds Hendrik in cover: 5, 3, +1 = 9, a hit. **16 damage, less 8 for the vacc suit.** He is at STR 2, DEX 5, END 0, and still standing. He fires back for 9. Rosa blows the charge for 5 more |
+| **4** | It misses him: 4, 2, +1 = 7. He does not miss: 4, 3, +3 = 10, 5 damage, and it goes down |
 
-**HENDRIK:** My turn. Stay behind me. I'll take the corner, I'll use the cover.
+*Without the suit, the same hit does 16 to a man with 15 points in total, and he is dead.* **[F2]**
 
-- **Shadow, Laser Rifle (5D+3), at Hendrik in cover:** 4, 5, +1 = 10. Hit, Effect 2. Damage 28.
+**HENDRIK:** *(sliding down the wall)* Nobody shoots at my crew twice.
 
-*Hendrik has STR 7, DEX 5 and END 3, and no armour. That is 15 points in total. All three characteristics go to zero, which is not unconscious. It is dead (CR22:77).* **[F2]**
+**AKIO:** That is exactly what it did, you ridiculous man. Hold still.
 
-*The table stops. He was at full health six seconds ago.*
+- **First aid, Akio:** 6, 3, +7 = 16, Effect 8. Hendrik is back to full.
 
-**AKIO:** I have Medic 4. I have a medikit.
-
-**REFEREE:** There's nothing left to restore.
-
-**HENDRIK'S PLAYER:** So who do I play now? **[Q23]**
-
-**REFEREE:** Ruling: you have Wei.
-
-**AKIO:** *(takes out the old signals decoder nobody has ever explained)* I'm going to say something very strange to it.
-
-- **Electronics (comms), Akio, set by the referee at Difficult (10+):** 1, 4, +5 = 10. Success, Effect 0.
-
-*The robot lowers the rifle and walks back into the dark. They found a use for the decoder. The scenario allows the idea but gives no check for it.*
+**AKIO:** Next time, wait for me before you get shot.
 
 ---
 
 ## F.11: THE VAULT
 
-*No dust on the handle. Wei stops an inch from it.*
+*Wei has been humming all the way down the shaft. No dust on the handle. He stops an inch from it, and the tune stops too.*
 
-**WEI** *(now Hendrik's player, who does it very well)*: Last chance. I'm not asking whether you're ready. I'm asking what you brought.
+**WEI:** Last chance. I'm not asking whether you're ready. I'm asking what you brought.
 
-**ANTONELLA:** Hendrik. We brought Hendrik.
+**YATIKA:** Tool set. Geiger counter. Seven torches.
+
+**ROSA:** Two kilos.
+
+**WEI:** *(and it is nearly a smile)* Good.
 
 | Clock | What happens |
 |---|---|
 | T-30:00 | The door opens |
-| T-27:00 | The locker is searched. Stun rifles for Wei, Rosa, Antonella and Desmond |
-| T-25:00 | The panel is read. Akio copies all six tracking numbers: 3, 1, +5 = 9, success |
+| T-27:00 | The locker is searched. Stun rifles for Wei, Antonella and Desmond |
+| T-25:00 | The panel is read. Akio copies all six tracking numbers: 6, 2, +5 = 13, success |
 
 **YATIKA:** Tube two is addressed to Bajavanang. That's three parsecs away. These are missiles. How does a missile get to another star? **[Q24] [F10]**
 
@@ -366,9 +423,17 @@ Rolls read as: dice, modifier, total, against the target.
 
 **WEI:** ...Yes. I think they can.
 
+*Nobody says anything. Then, from the nearest terminal, a thin old voice begins to hum. It is slow, and a little flat.*
+
+**DESMOND:** That's your tune.
+
+*It reaches the place where Wei always stops. It keeps going.*
+
+**WEI:** *(barely audible)* I thought it was mine.
+
 *While it is talking, the panel checks are not made harder. Akio takes his chance.*
 
-- **Electronics (computers), Akio, Difficult (10+):** 6, 6, +5 = 17. The volley is cancelled for good.
+- **Electronics (computers), Akio, Difficult (10+):** 6, 2, +5 = 13. The volley is cancelled for good.
 
 *There are about 24 minutes left on the clock when it stops. It never pressed anyone.* **[F17]**
 
@@ -384,25 +449,32 @@ Rolls read as: dice, modifier, total, against the target.
 
 | Round | The crew | The room |
 |---|---|---|
-| **1** | Wei hits the core for 9. Rosa and Desmond put 16 into the nearest Servitor | The proxies close in |
-| **2** | Wei and Antonella take the core to 36. Rosa and Desmond drop the first Servitor | A torch hits **Desmond** for 16, and he is down. A torch hits **Wei** for 11. Then the core reaches out and hits him for 18, and **Wei is dead** |
-| **3** | Antonella takes the core to 30. Akio at the lever: 3, 1, +5 = 9 against 10+, short by one | A torch hits **Rosa** for 16, and **Rosa is dead**. Yatika is hit for 8 and stays up. Another Servitor comes through the door |
-| **4** | Akio at the lever: 5, 4, +5 = 14. **It moves** | A cable bundle bursts by the control plate: 2 damage to Akio, 3 to Yatika |
+| **1** | Wei, Hendrik and Antonella take the core from 60 to 40. Desmond hits the nearest Servitor for 14. Rosa misses | The proxies close in. The core knits back to 45 |
+| **2** | Wei and Hendrik take it to 26. Everyone else misses. Akio and Yatika run for the lever | The core heals to 30. Torches hit **Desmond** for 10 and **Antonella** for 9, and both stay up. A torch hits **Akio** for 14, through the suit. He had 10 points in total. **Akio is dead** |
+| **3** | Wei, Hendrik and Antonella take the core to 11. Yatika at the lever: 1, 2, +3 = 6 against 10+. It sticks | The core heals to 14. **Wei** is hit twice and goes down. **Hendrik** goes down. Yatika is hit for 3. Another Servitor comes through the door |
+| **4** | A cable bundle bursts beside Yatika, 3 more damage. Rosa finishes the first Servitor. Antonella takes the core to 5. Yatika at the lever: 3, 5, +3 = 11. **It moves** | |
+
+**HENDRIK:** *(round two)* It's closing up. Every hole I put in it, it's closing up. Baldwin's aren't.
+
+*That is the moment §5.5 asks for, and it arrives without prompting.*
 
 **DESMOND'S PLAYER:** What does the core roll to hit? How many of us can it hit each round? How far does it reach? **[Q27]**
 
 *Appendix E gives damage but no attack modifier, no number of attacks and no reach in metres. The referee used DM+2, one attack a round, anywhere in the chamber.*
 
-**AKIO:** *(hand on the lever)* I'm sorry. Nobody asked you the first time either.
+**AKIO'S PLAYER:** So who do I play now? **[Q23]**
+
+**YATIKA:** *(hand on the lever)* I'm sorry. Nobody asked you the first time either.
 
 *The lamp goes from amber to blue. The lights sag. A limb twitches once, and is still. From the nearest terminal, a thin old voice finishes its sentence.*
 
 **ANTONELLA:** Did it work?
 
 - **The Geiger counter:** a hard burst, then background within the minute.
-- **Medic, Akio, Average (8+):** 3, 5, +7 = 15. The tissue is cooling and necrotic.
-- **Core telemetry, Yatika, with the tool set, Average (8+):** 3, 2, +3 = 8. The heartbeat line is flat.
-- **First aid on Desmond, Akio:** 2, 2, +7 = 11. Three points back, and he opens his eyes.
+- **Medic, Rosa, Average (8+):** 4, 3, +3 = 10. The tissue is cooling and necrotic.
+- **Core telemetry, Yatika, with the tool set, Average (8+):** 1, 2, +3 = 6. The port gives her half a screen of nonsense. The other two answers are enough.
+
+*Desmond's money bought the answer. In the first version they had to be given the counter.*
 
 **YATIKA:** It failed in 1106. Same room, same lever. Why did it work this time? **[Q28] [F3]**
 
@@ -410,15 +482,27 @@ Rolls read as: dice, modifier, total, against the target.
 
 ## F.13: GOING HOME
 
-**DESMOND:** Did somebody park the ship?
+*Rosa is the only one unhurt, and now the only medic. She works her way round the room with Akio's medikit, and saves him for last, because there is nothing to do for him.*
 
-*Four alive: Antonella, Yatika, Desmond and Akio. Three dead: Hendrik, Rosa and Wei. Two guards upstairs, a technician, a Shadow Security Robot still working, a crew with three tons of fuel, and a Syndicate cell at Bajavanang.*
+| Patient | First aid, Rosa (Medic 2, EDU DM+1) | Result |
+|---|---|---|
+| Wei | 5, 2, +3 = 10 | Wakes |
+| Hendrik | 2, 2, +3 = 7 | Alive, still unconscious |
+| Antonella | 5, 3, +3 = 11 | Steadier |
+| Desmond | 5, 5, +3 = 13 | Steadier |
+| Yatika | 1, 5, +3 = 9 | Steadier |
 
-**ANTONELLA:** How do we get out? How do we get home? Who do we tell, now that Baldwin's dead? **[Q29]**
+**WEI:** *(from the floor, looking at Akio)* I'd made my peace with it. I told you. It was supposed to be me.
 
-*The text ends in the vault. The referee rolls one skim at Halo's gas giant, Akio flying: 5, 3, +2 = 10 against 10+, made it exactly. The rest is told, not played.*
+**ROSA:** I know. *(closes the medikit)* Get up, Baldwin. He'd want your pulse.
 
-**Epilogue, as the table chose it.** Six sealed crates sit in tubes that will never fire. On Alizarin, somebody unlocks a fence on a rooftop, because the last thing Rosa said to them was to keep it locked, and the tomatoes need water. Antonella sits in the lot for a while beside two cars, and pulls a cover off one of them. She has Drive 0. She takes the long way.
+*Six alive, one of them carried. Above them are two guards and a technician. Behind them, on the way home, is a Syndicate cell at Bajavanang.*
+
+**ANTONELLA:** How do we get out? How do we get home? Who do we give the tracking numbers to? **[Q29]**
+
+*The text ends in the vault. The referee rolls one skim at Halo's gas giant, Desmond flying: 4, 2, +4 = 10 against 10+, made it exactly. The rest is told, not played.*
+
+**Epilogue, as told at the table.** Six sealed crates sit in tubes that will never fire. At the Cottages, a ship's medic's front door stays shut, and somebody has swept the stretch of stone trail that leads to it. Rosa gives up a third of her plot, which nobody has ever done, and plants something there that flowers. In the evenings there is a man in a grey hat sitting next to it, with an unlit cigarette. He came to return a borrowed vacc suit. Nobody has asked him when he is leaving. He still hums. He knows he does it now, and he goes all the way to the end.
 
 ---
 
@@ -427,15 +511,44 @@ Rolls read as: dice, modifier, total, against the target.
 | | |
 |---|---|
 | **Outcome** | Subject 1106 purged, volley cancelled, tracking numbers in hand |
-| **Dead** | Hendrik (Shadow Security Robot, one shot), Wei and Rosa (vault) |
+| **Dead** | Akio, in the vault. The first version, without the equipment, lost Hendrik, Rosa and Wei |
 | **Best scene** | Tavish Renner. It worked exactly as intended |
-| **Best payoff** | Akio taking a Servitor by hand, then using the old decoder |
-| **Strongest moment** | "Can they be counted as friends?" |
+| **Best purchase** | Hendrik's vacc suit. It is the only reason he was in Act Three |
+| **Strongest moment** | "Can they be counted as friends?", and then the tune |
 | **Most confusing moment** | Missiles addressed to other star systems |
 | **Least used player** | Desmond, from the landing onward |
 
-This is one run on one set of dice, and the floor fight went easier than it usually will. The odds behind that are in Appendix G, §G.3.
+This is one run on one set of dice, and the floor fight went easier than it usually will. The odds behind that are in Appendix G, §G.4.
 
 ---
 
-*Last updated: 2026-12-30*
+## F.15: TABLE TIME
+
+**As played, this takes about four and a half hours. It does not fit in three and a half.** These are estimates, not measurements, for six players, at five to eight minutes a round in the larger fights.
+
+| Scene | As played | Cut to fit | What to cut |
+|---|---|---|---|
+| Welcome, pregens, rules | 15 min | 10 min | Send the characters out beforehand |
+| The Cottages and Wei | 25 min | 25 min | Nothing |
+| Packing | 5 min | 5 min | Already on the sheets |
+| The drive | 15 min | 0 min | Start at the ship. Tell the car story in two sentences |
+| Krypton | 20 min | 5 min | Buy fuel, skip the encounter |
+| The crossing and refuelling | 10 min | 10 min | Nothing |
+| Tavish Renner | 30 min | 20 min | One exchange of fire at most |
+| Halo and the airlock | 10 min | 10 min | Nothing |
+| Level 1 | 15 min | 10 min | One bluff, one clue |
+| Level 2 and the floor fight | 25 min | 25 min | Three Servitors, not 2D |
+| The guardian | 20 min | 20 min | Nothing, or see below |
+| Vault: door, locker, panel, talk | 25 min | 25 min | Nothing |
+| The core | 35 min | 25 min | Three proxies, not 1D |
+| Aftermath | 10 min | 10 min | Nothing |
+| Break | 10 min | 10 min | Nothing |
+| **Total** | **270 min** | **210 min** | |
+
+The cut version comes to exactly three and a half hours, with no slack. To have 20 minutes in hand, let the crew find the guardian's access code on Level 1, so that it stands down and the scene is a chill instead of a fight.
+
+**Checkpoints for the cut version:** jumping for Krypton at 0:40, Tavish on the comms at 0:55, airlock at 1:15, a ten-minute break after the floor fight, vault door open at 2:30, and the core fight starting at 2:55.
+
+---
+
+*Last updated: 2026-12-31*

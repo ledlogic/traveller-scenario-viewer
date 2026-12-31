@@ -15,7 +15,7 @@ The Shadow Security Robot (Appendix D, §D.3) is the last honest thing standing 
 
 Nobody has come down here casually. Somebody comes down here on a schedule.
 
-**Wei's reminder.** With his hand an inch from the handle, Wei stops and asks the crew to check their kit. "Last chance," he says, in the same flat voice he uses for everything that matters. "It took three teams to solve this the first time, and it still wasn't clean. I'm not asking whether you're ready. I'm asking what you brought." Let the table answer honestly. A crew that packed a toolkit and a radiation counter (see 5.6) will be glad of them. A crew that didn't can find that out here, with the door open.
+**Wei's reminder.** Wei has been humming under his breath on the way down, the same few bars as always (Appendix C, §C.1). With his hand an inch from the handle, he stops, and so does the tune. He asks the crew to check their kit. "Last chance," he says, in the same flat voice he uses for everything that matters. "It took three teams to solve this the first time, and it still wasn't clean. I'm not asking whether you're ready. I'm asking what you brought." Let the table answer honestly. A crew that packed a toolkit and a radiation counter (see 5.6) will be glad of them. A crew that didn't can find that out here, with the door open.
 
 ---
 
@@ -91,6 +91,12 @@ It is rooted, not mobile, a spreading mass of fused tissue and cabling occupying
 
 **What it asks.** If the crew lets it speak, Subject 1106 does not demand to be freed or begs for mercy. In the flat, patient tone of a man reading a roll call, it asks whether the old team is still coming, and whether the machines that kept it company all these years can be counted as friends. It uses that word for the Line Servitors and does not seem to be joking. Whoever answers, Wei or Antonella or anyone else who knew the work, should feel how much the question costs.
 
+**The tune.** Use this once, in a silence, and only if the table has already heard Wei hum. From the nearest terminal the thin old voice begins to hum: slow, a little flat, the opening of Satie's *Gymnopédie No. 1*. It reaches the place where Wei always stops, and goes on.
+
+> You know the tune. You have been hearing it for three weeks, through bulkheads, over breakfast, from a man who never finishes it. The voice in the wall finishes it.
+
+Wei goes white. He learned it here, or from a recording, or through a door, in 1106, and he has been carrying a piece of Dr. Rushorin around for thirty-six years without knowing it. Don't explain it. If anybody asks him, he says, "I thought it was mine."
+
 **Referee note, the point of this scene:** Subject 1106 is dangerous and it should be played as dangerous, but the actual horror of this encounter is supposed to be the same shape as Chapter 3's Tavish Renner reveal, scaled up to something that can no longer be resolved with a conversation. There is no version of this fight that is purely a monster to be killed. Somewhere in the room is what's left of a man SolSec used, lost, and then let a corporation quietly torture for three and a half decades because nobody with the authority to stop it ever had to see it happen. Whatever the crew decides to do about that is theirs to decide, not the module's.
 
 ---
@@ -156,4 +162,4 @@ The purge is aimed inward, at the core and the substrate around it, and the cont
 
 ---
 
-*Last updated: 2026-10-07*
+*Last updated: 2026-12-30*

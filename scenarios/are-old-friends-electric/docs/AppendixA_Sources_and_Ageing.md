@@ -18,6 +18,7 @@
 | VC | *Vehicle Catalogue* (ebook, 17 June 2026) |
 | C31 | *Challenge* magazine, issue 31 (Erraisol news entry; page not recorded) |
 | OA | *Operation Ashfall* (this project's own earlier scenario; section refs, not page numbers) |
+| TNG | *Terra non gratis* (this project's own scenario, set on Terra in IY1111; section refs, not page numbers) |
 
 ---
 
@@ -87,6 +88,7 @@ Per CRB:48-49: ageing effects begin when a Traveller reaches 34 years of age, at
 | Rogue career (Thief, Enforcer, Pirate assignments), its Mishaps and Events | CRB:40-41 |
 | Prisoner career: special forced-entry career, Parole Threshold mechanic in place of normal Advancement for leaving it | CRB:56-57 |
 | Wei's pattern of acting alone on his own authority, unofficial information channels, personal exposure and risk | OA:App K §K.2-K.3 |
+| Baldwin Wei's mission to Terra, days 171 to 174 of IY1111, at age 31, and his move to the Solomani Rim Desk because of his report | TNG:§1.3, §6.6, §D.5 |
 | Baldwin Wei aged to 62 in IY1142 (born IY1080; 37 at Ashfall), "special consultant" status | Original to this project | Extrapolated from the Appendix K stat block; not drawn from any sourcebook |
 | Rosa Delacroix as native-born resident of Alizarin, explaining the crew's retirement location | Original to this project | Built to connect the real Rimward Gap/Alizarin setting data (above) to the scenario's premise |
 | The Halo facility, its TMI tenancy, and the "one last mission" plot | Original to this project | Not drawn from any sourcebook; built to give the Rushorin/Aristotle thread from *Operation Ashfall* a payoff |
@@ -106,6 +108,8 @@ Per CRB:48-49: ageing effects begin when a Traveller reaches 34 years of age, at
 | A Traveller can normally sell an undamaged item for half its purchase price | CRB:97 |
 | Shadow Security Robot: Hits 21, Walker, 9m, TL12, Cr300,000, Armour +13, Advanced brain (INT 9), reused as-is from the pre-generated design | RH:139 |
 | Autopistol, TL5, Range 10m, 3D−3, 15-round magazine | CSC:142 (Weapon table) |
+| Advanced Combat Rifle, TL10, Range 450m, 3D, 3kg, Cr1,000, 40-round magazine (Cr15), Auto 3, Scope | CR22:126 (Slug Throwers table) |
+| Geiger Counter, Improved, TL10, Cr400; Electronic Tool Set, TL7, 2kg, Cr2,000 | CSC:75, CSC:126 |
 | Revolver, TL4, Range 10m, 3D−3, 6-round magazine | CSC:142 (Weapon table) |
 | Cutlass, TL2, Melee, 3D damage | CSC:134 (Melee weapon table) |
 | Plastic Explosive, TL6, 3D damage, Blast 9 trait | CSC:159 |
@@ -122,4 +126,4 @@ Per CRB:48-49: ageing effects begin when a Traveller reaches 34 years of age, at
 
 ---
 
-*Last updated: 2026-10-07*
+*Last updated: 2026-12-31*

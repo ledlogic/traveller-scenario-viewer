@@ -5,14 +5,6 @@
 
 ---
 
-> Stats are presented as **STR / DEX / END / INT / EDU / SOC**. Each character shows **Career-Prime** characteristics (who they were at the end of active service, before further ageing) alongside **Current** characteristics (who they are now, at the table). Skills, once learned, don't fade; only the body does. Every character here has actually been run through the Effects of Ageing table (CRB:48-49) term by term; nobody's numbers are hand-waved. Full method and citations: Appendix A.
->
-> **House rule, parent skills.** Wherever a specialty skill (e.g. "Gun Combat (slug)") is listed above level 0, the parent skill ("Gun Combat 0") is listed too, once per block, covering every specialty of that skill the character has.
->
-> Between them, these six can fly a starship, astrogate a covert border crossing, put down suppressing fire, and get through a locked door that doesn't want to open. That's the whole point.
-
----
-
 ## 2.1: ROSTER OVERVIEW
 
 | # | Name | Callsign | Role | Homeworld | Age | Key Skills |
@@ -52,7 +44,7 @@ Born on **Scaramouche** (Harlequin Subsector), UWP A7C6503-A, Trade Codes *Fluid
 | 7 | SolSec, Administrator | 46–50 | 1114–1118 |
 | 8 | SolSec, Administrator | 50–54 | 1118–1122 |
 | 9 | SolSec, Administrator: forced out, Rank 2, Captain | 54–58 | 1122–1126 |
-| — | Retired | 58–74 | 1126–1142 |
+| — | Retired, 16 years | 58–74 | 1126–1142 |
 
 **Relationships:** a Rival (an academic tutor she humiliated during her University term, 1086–1090); a Contact in a world's police force or the Solomani Ministry of Justice (gained 1110–1114).
 
@@ -104,12 +96,13 @@ Born on **Scaramouche** (Harlequin Subsector), UWP A7C6503-A, Trade Codes *Fluid
 |---|---|---|---|---|---|
 | Cloth armour, worn under a civilian coat | 7 | — | — | — | **Protection +5**, 7kg, Cr250 (CSC:12) |
 | Autopistol, hasn't been fired outside a range in a decade | 5 | 10m | 3D–3 | 15 (Cr10/mag) | 1kg, Cr200 (CSC:142) |
+| Vacc Suit, Improved, a gift from Akio, who would not discuss it | 10 | — | — | — | **Protection +8**, Rad 60, 12kg, Cr10,000, requires Vacc Suit 0 (CSC:28). She has no Vacc Suit skill, so she is at **DM–2** on all checks while wearing it (DM–3, eased by Jack of all Trades 1). It replaces the cloth armour while worn |
 
 Also carries: an encrypted comm unit older than most of her teammates' grandchildren, a leather-bound paper notebook of contacts she refuses to digitise, reading glasses, heart medication she rations like ammunition. Also owns a Blade and Scientific Equipment (SolSec/Prisoner mustering-out benefits) and holds Terran Adventurer Society membership, none of which she's gotten around to using in years.
 
 **Personality:** Blunt warmth with a spine of iron underneath, harder-edged now than the version of her that never saw the inside of an Imperial cell. She leads by making sure everyone has the information they need and trusting them to use it, same instinct as always. What's new is that she knows exactly what it costs when a mission goes wrong, because it happened to her once already, and she knows exactly what she was willing to spend (money she doesn't have) to make sure it doesn't happen to this crew.
 
-**Neural.AI image prompt:** A woman in her mid-70s with close-cropped grey hair, sharp deep-set eyes, and the upright bearing of someone who spent a career being underestimated in rooms full of younger men. Wearing a plain civilian coat over lightweight armour, reading glasses pushed up into her hair. Leaning slightly on a cane that is very obviously also useful for other things. Standing in a cluttered, book-lined condominium room, warm lamplight, a half-packed field bag open on the table behind her. Photorealistic, science fiction character portrait, no text, no logos.
+**Neural.AI image prompt:** A woman in her mid-70s with close-cropped grey hair, sharp deep-set eyes, and the upright bearing of someone who spent a career being underestimated in rooms full of younger men. Wearing a plain civilian coat over lightweight armour, reading glasses pushed up into her hair. Leaning slightly on a cane that is very obviously also useful for other things. Standing in a cluttered, book-lined front room of a space-age retirement cottage, smooth pale curved walls and a round window, warm lamplight, a half-packed field bag open on the table behind her. Photorealistic, science fiction character portrait, no text, no logos.
 
 ---
 
@@ -118,7 +111,7 @@ Also carries: an encrypted comm unit older than most of her teammates' grandchil
 ![Desmond Farrow, "Coot"](img/coot-01.webp)
 **Pilot · Confederation Navy (Flight), Merchant and Rogue (Pirate), Retired**
 
-**Age:** 68 · **Homeworld:** Kukulcan (Kukulcan Subsector) · **Credits:** Cr70,000
+**Age:** 68 · **Homeworld:** Kukulcan (Kukulcan Subsector) · **Credits:** Cr57,600
 
 *"She'll start. She always starts. Give her a second."*
 
@@ -136,7 +129,7 @@ Born on **Kukulcan** (Kukulcan Subsector), UWP A568A9A-D, Trade Codes *Garden, H
 | 5 | Rogue, Pirate (Henchman) | 34–38 | 1108–1112 |
 | 6 | Rogue, Pirate (Corporal) | 38–42 | 1112–1116 |
 | 7 | Rogue, Pirate: betrayed | 42–46 | 1116–1120 |
-| — | Retired | 46–68 | 1120–1142 |
+| — | Retired, 22 years | 46–68 | 1120–1142 |
 
 **Relationships:** a Rival, the man who betrayed him (IY1116 to 1120).
 
@@ -175,6 +168,10 @@ Born on **Kukulcan** (Kukulcan Subsector), UWP A568A9A-D, Trade Codes *Garden, H
 | Item | TL | Range | Damage | Magazine | Notes |
 |---|---|---|---|---|---|
 | Autopistol, kept under the pilot's seat out of habit rather than expectation | 5 | 10m | 3D–3 | 15 (Cr10/mag) | 1kg, Cr200 (CSC:142) |
+| Vacc Suit, Improved, bought for this trip | 10 | — | — | — | **Protection +8**, Rad 60, 12kg, Cr10,000, requires Vacc Suit 0 (CSC:28) |
+| Geiger Counter, Improved | 10 | — | — | — | Cr400 (CSC:75). Wei asked for something that counts radiation |
+
+He also paid for Yatika's Electronic Tool Set.
 
 Also carries: a flight jacket that's outlived three ships, a personal comm unit, reading glasses he pretends not to need at the console, an empty hip flask kept purely on principle.
 
@@ -208,7 +205,7 @@ Born on **Point** (Oriah Subsector), UWP A6729C7-E, Trade Codes *High Population
 | 5 | Navy, Technical (Ensign) | 38–42 | 1109–1113 |
 | 6 | Navy, Technical (Lieutenant Junior Grade) | 42–46 | 1113–1117 |
 | 7 | Navy, Technical: SolSec sedition investigation, cleared; cannot continue after a failed advancement roll | 46–50 | 1117–1121 |
-| — | Retired | 50–71 | 1121–1142 |
+| — | Retired, 21 years | 50–71 | 1121–1142 |
 
 **Relationships:** an Ally, from a relationship that began in her first Navy term (IY1093 to 1097).
 
@@ -247,8 +244,9 @@ Born on **Point** (Oriah Subsector), UWP A6729C7-E, Trade Codes *High Population
 | Item | TL | Protection | Rad | Notes |
 |---|---|---|---|---|
 | Vacc Suit, Improved, personal, in better repair than most of the ship's spares | 10 | +8 | 60 | 12kg, Cr10,000, six-hour air supply, requires Vacc Suit 0 (CSC:28) |
+| Electronic Tool Set, bought for this trip with Desmond's money | 7 | — | — | 2kg, Cr2,000 (CSC:126) |
 
-No sidearm; she's never carried one, and nobody on this crew has ever suggested she should. Also carries: a slide-rule pendant her old engine room crew gave her as a joke that stuck, a calculator wrist unit, a tool belt she still keeps stocked, reading glasses on a chain.
+No sidearm; she's never carried one, and nobody on this crew has ever suggested she should. Also carries: a slide-rule pendant her old engine room crew gave her as a joke that stuck, a calculator wrist unit, a tool belt she still keeps stocked, seven hand torches from the junk drawer (one for everybody), reading glasses on a chain.
 
 **Personality:** Precise, dryly funny, allergic to sloppy navigation, and carrying a quiet certainty that she was always graded on a harder curve. She double-checks Farrow's jump plots without being asked and has been right often enough that he's stopped complaining about it. The one who will tell you exactly how many hours of margin you don't actually have.
 
@@ -261,7 +259,7 @@ No sidearm; she's never carried one, and nobody on this crew has ever suggested 
 ![Hendrik Vosloo, "Big Henno"](img/henno-01.webp)
 **Gunner / Heavy Weapons · Confederation Army & Navy, Retired**
 
-**Age:** 69 · **Homeworld:** Thassor (Oriah Subsector) · **Credits:** Cr70,000 · **Pension:** Cr6,000 a year
+**Age:** 69 · **Homeworld:** Thassor (Oriah Subsector) · **Credits:** Cr58,970 · **Pension:** Cr6,000 a year
 
 *"Nobody shoots at my crew twice. Once, maybe. I'm slow now, not blind."*
 
@@ -282,7 +280,7 @@ Born on **Thassor** (Oriah Subsector), UWP C6A2A9A-D, Trade Codes *Fluid Oceans,
 | 8 | Navy, Technical (Deputy) | 46–50 | 1119–1123 |
 | 9 | Navy, Technical (Commissioner) | 50–54 | 1123–1127 |
 | 10 | Navy, Technical (Chairman): cannot continue after a failed advancement roll | 54–58 | 1127–1131 |
-| — | Retired | 58–69 | 1131–1142 |
+| — | Retired, 11 years | 58–69 | 1131–1142 |
 
 **Relationships:** a Rival, an officer he quarrelled with (IY1103 to 1107); a Contact, a Party official (IY1107 to 1111); a Contact from a diplomatic mission (IY1123 to 1127).
 
@@ -326,8 +324,12 @@ Born on **Thassor** (Oriah Subsector), UWP C6A2A9A-D, Trade Codes *Fluid Oceans,
 |---|---|---|---|---|---|
 | Revolver, kept oiled and functional since his last day in uniform | 4 | 10m | 3D–3 | 6 (Cr5/mag) | 0.5kg, Cr150 (CSC:142) |
 | Cutlass | 2 | Melee | 3D | — | 2kg, Cr200 (CSC:134) |
+| Advanced Combat Rifle, bought quietly, through someone Desmond used to know | 10 | 450m | 3D | 40 (Cr15/mag), two spares | **Auto 3, Scope**, 3kg, Cr1,000 (CR22:126) |
+| Vacc Suit, Improved, bought for this trip | 10 | — | — | — | **Protection +8**, Rad 60, 12kg, Cr10,000, requires Vacc Suit 0 (CSC:28) |
 
-Also carries: a heavy coat that fit better twenty years ago, a photo of his old unit tucked in his breast pocket, a hearing aid (a lifetime of gunnery fire took its toll), a knee brace he'll deny needing right up until he needs it. Owns one of the two wrapped muscle cars in the condominium's lot (Chapter 1, §1.7).
+A burst with the rifle adds +3 damage. No firearm is legal on Alizarin at Law Level 7 (CR22:256), so the rifle travels in a golf bag.
+
+Also carries: a heavy coat that fit better twenty years ago, a photo of his old unit tucked in his breast pocket, a hearing aid (a lifetime of gunnery fire took its toll), a knee brace he'll deny needing right up until he needs it. Owns one of the two wrapped muscle cars in the Cottages' lot (Chapter 1, §1.7). He never learned to drive it properly. He used to have the reflexes to get away with it.
 
 **Personality:** Gruff, sentimental about people he served with, first to volunteer for anything and last to admit anything hurts. Genuinely gentle with anyone weaker than him, which, these days, is most people, and he still hasn't noticed the irony.
 
@@ -340,11 +342,11 @@ Also carries: a heavy coat that fit better twenty years ago, a photo of his old 
 ![Rosa Delacroix, "Primer"](img/primer-01.png)
 **Breacher / Demolitions · Confederation Marines and Army (Support), Retired · Sergeant Major**
 
-**Age:** 66 · **Homeworld:** Alizarin (Albadawi Subsector) · **Credits:** Cr40,000 · **Pension:** Cr7,000 a year
+**Age:** 66 · **Homeworld:** Alizarin (Albadawi Subsector) · **Credits:** Cr29,600 · **Pension:** Cr7,000 a year
 
-*"It's my plot on the roof, and yes, some of what's in that shed is technically illegal. Are we doing this or not?"*
+*"It's my plot, and yes, some of what's in that shed is technically illegal. Are we doing this or not?"*
 
-Born and still living on **Alizarin** (Albadawi Subsector), UWP A566987-C, Trade Codes *Garden, High Population, High Tech*, Solomani Confederation despite sitting inside otherwise-Imperial Albadawi via the Rimward Gap (SF:176-177; Chapter 1, §1.3). Rosa joined the Confederation Marines at 18, as a star marine, the only Marine assignment open to Solomani (ACS2:128). She lost her left eye in a boarding action in her first term, and the replacement is good enough that most people never notice. The Marines had no further use for her. The Army did: she spent seven terms in its Support branch as a combat engineer, rose from Lance Corporal to **Sergeant Major**, and came home to Alizarin in 1126 at 50, the first of the crew to settle there. One by one the others followed her over the next five years, to the one retirement posting that actually felt like Confederation soil. At 66 she's the youngest of the six, and the one everyone privately still checks in with before doing anything dangerous. Her rooftop garden is the one thing that keeps her tied to the condominium: the plot is a reserved space, and if she let it lapse for a single year she would go back into the building's lottery and almost certainly never see another in her lifetime.
+Born and still living on **Alizarin** (Albadawi Subsector), UWP A566987-C, Trade Codes *Garden, High Population, High Tech*, Solomani Confederation despite sitting inside otherwise-Imperial Albadawi via the Rimward Gap (SF:176-177; Chapter 1, §1.3). Rosa joined the Confederation Marines at 18, as a star marine, the only Marine assignment open to Solomani (ACS2:128). She lost her left eye in a boarding action in her first term, and the replacement is good enough that most people never notice. The Marines had no further use for her. The Army did: she spent seven terms in its Support branch as a combat engineer, rose from Lance Corporal to **Sergeant Major**, and came home to Alizarin in 1126 at 50, the first of the crew to settle there. One by one the others followed her over the next five years, to the one retirement posting that actually felt like Confederation soil. At 66 she's the youngest of the six, and the one everyone privately still checks in with before doing anything dangerous. Her garden is the one thing that keeps her tied to the Cottages: it is one of a handful of fenced plots in a place with hardly anything green in it, and if she let it lapse for a single year she would go back into the community's lottery and almost certainly never see another in her lifetime.
 
 **Timeline:**
 
@@ -359,7 +361,7 @@ Born and still living on **Alizarin** (Albadawi Subsector), UWP A566987-C, Trade
 | 6 | Army, Support (Sergeant) | 38–42 | 1114–1118 |
 | 7 | Army, Support (Gunnery Sergeant) | 42–46 | 1118–1122 |
 | 8 | Army, Support (Sergeant Major): cannot continue after a failed advancement roll | 46–50 | 1122–1126 |
-| — | Retired | 50–66 | 1126–1142 |
+| — | Retired, 16 years | 50–66 | 1126–1142 |
 
 **Relationships:** a Rival, from a relationship that ended badly (IY1110 to 1114).
 
@@ -396,16 +398,17 @@ Born and still living on **Alizarin** (Albadawi Subsector), UWP A566987-C, Trade
 
 | Item | TL | Range | Damage | Magazine | Notes |
 |---|---|---|---|---|---|
-| Shotgun, her mustering-out Weapon, kept for the roof's pigeons | 4 | 50m | 4D | 6 (Cr10/mag) | **Bulky**, 4kg, Cr200 (CSC:146) |
+| Shotgun, her mustering-out Weapon, kept for the pigeons that get at her plot | 4 | 50m | 4D | 6 (Cr10/mag) | **Bulky**, 4kg, Cr200 (CSC:146) |
 | Autopistol, her second mustering-out Weapon | 5 | 10m | 3D–3 | 15 (Cr10/mag) | 1kg, Cr200 (CSC:142) |
-| Plastic Explosive (demolition kit, with detonating cord) | 6 | — (placed) | 3D | | **Blast 9**, 1kg, Cr200 (CSC:159) |
+| Plastic Explosive, three demolition kits with detonating cord (one from the shed, two bought for this trip) | 6 | — (placed) | 3D each | | **Blast 9**, 1kg and Cr200 each (CSC:159). Listed on the ship's manifest as agricultural stump-clearing charges |
 | Cloth Jacket, her mustering-out Armour, worn under a work coat | 10 | — | — | | **Protection +5**, 2kg, Cr500 (CSC:12) |
+| Vacc Suit, Improved, bought for this trip | 10 | — | — | | **Protection +8**, Rad 60, 12kg, Cr10,000, requires Vacc Suit 0 (CSC:28). Replaces the cloth jacket while worn |
 
-Explosives is her trade, and her hands do the rest. Also carries: a genuinely excellent pair of boots, reading glasses she will not wear in front of anyone she hasn't known for at least a decade, and, staying home for this one, a small, opinionated dog. Owns one of the two wrapped muscle cars in the condominium's lot (Chapter 1, §1.7).
+Explosives is her trade, and her hands do the rest. Also carries: a genuinely excellent pair of boots, reading glasses she will not wear in front of anyone she hasn't known for at least a decade, and, staying home for this one, a small, opinionated dog. Owns one of the two wrapped muscle cars in the Cottages' lot (Chapter 1, §1.7). She never took lessons, because for years her hands were quick enough that she didn't need them.
 
-**Personality:** Direct, dryly funny, never really stopped working; her roof-garden shed holds considerably more "surplus ordnance" than SolSec's decommissioning paperwork would suggest. Quietly proud that the whole crew ended up living on *her* world, and not shy about reminding them whose kitchen table this all got planned at. The first thing she does after saying yes is arrange for someone to water the plot, and her last words to them are to keep the fence locked.
+**Personality:** Direct, dryly funny, never really stopped working; her garden shed holds considerably more "surplus ordnance" than SolSec's decommissioning paperwork would suggest. Quietly proud that the whole crew ended up living on *her* world, and not shy about reminding them whose kitchen table this all got planned at. The first thing she does after saying yes is arrange for someone to water the plot, and her last words to them are to keep the fence locked.
 
-**Neural.AI image prompt:** A compact, wiry woman in her mid-60s with close-cropped grey hair and calloused hands, wearing practical work clothes, kneeling beside an open toolbox of demolition gear in a cramped rooftop garden shed, raised beds and open sky behind her. Sharp, focused expression, a small dog watching from a doorway in the background. Warm late-afternoon light through a dusty window. Photorealistic, science fiction character portrait, no text, no logos.
+**Neural.AI image prompt:** A compact, wiry woman in her mid-60s with close-cropped grey hair and calloused hands, wearing practical work clothes, kneeling beside an open toolbox of demolition gear in a cramped garden shed, raised beds behind her inside a small fenced plot, smooth pale space-age cottages and bare gravel beyond the fence. Sharp, focused expression, a small dog watching from a doorway in the background. Warm late-afternoon light through a dusty window. Photorealistic, science fiction character portrait, no text, no logos.
 
 ---
 
@@ -414,7 +417,7 @@ Explosives is her trade, and her hands do the rest. Also carries: a genuinely ex
 ![Akio Komatsubara, "Patch"](img/patch-01.png)
 **Medic / Signals · Krypton Home Forces and Confederation Navy, Retired · Minister (Navy NCO rank 6)**
 
-**Age:** 76 · **Homeworld:** Krypton (Albadawi Subsector) · **Credits:** Cr80,000 · **Pension:** Cr6,000 a year
+**Age:** 76 · **Homeworld:** Krypton (Albadawi Subsector) · **Credits:** Cr60,000 · **Pension:** Cr6,000 a year
 
 *"Sit down. Let me look at that. Then we'll talk about whatever terrible idea you're all having."*
 
@@ -433,7 +436,7 @@ Born on **Krypton** (Albadawi Subsector), UWP A9A49BC-D, Trade Codes *Fluid Ocea
 | 6 | Navy, Technical (Commissioner) | 38–42 | 1104–1108 |
 | 7 | Navy, Technical (Chairman) | 42–46 | 1108–1112 |
 | 8 | Navy, Technical (Minister): cannot continue after a failed advancement roll | 46–50 | 1112–1116 |
-| — | Retired | 50–76 | 1116–1142 |
+| — | Retired, 26 years | 50–76 | 1116–1142 |
 
 **Relationships:** a Contact from a diplomatic mission (IY1108 to 1112) and a Contact he met afterward (IY1112 to 1116).
 
@@ -475,6 +478,9 @@ Born on **Krypton** (Albadawi Subsector), UWP A9A49BC-D, Trade Codes *Fluid Ocea
 |---|---|---|---|---|---|
 | Spear-probe, his cane, and not just a cane | 8 | Melee | 2D | — | **Stun trait available**: Akio chooses lethal or Stun each hit. No Melee skill, so he swings it unskilled at **DM–3**, a real penalty, not a trained hand, which is exactly how an improvised weapon from a 76-year-old medic should play. Homebrew, not a catalog item: built by binding a copper coil and a stunstick's charge pack (TL8, Melee, 2D, Stun, 0.5kg, Cr300; CSC:133) around the shaft of a plain spear (TL0, Melee, 2D, 2kg, Cr10; CSC:135). ~2.5kg, ~Cr310. |
 | Body Pistol, his mustering-out Weapon, kept in the Medikit | 8 | 5m | 2D | 6 (Cr10/mag) | Cr500 (CSC:142) |
+| Vacc Suit, Improved, bought for this trip | 10 | — | — | — | **Protection +8**, Rad 60, 12kg, Cr10,000, requires Vacc Suit 0 (CSC:28) |
+
+He also paid for Antonella's Vacc Suit.
 
 Also carries: a well-stocked portable Medikit, an old signals decoder he's held onto "just in case" for reasons nobody has ever fully explained, bifocals, a heart monitor patch whose readings he keeps strictly to himself.
 
@@ -484,4 +490,4 @@ Also carries: a well-stocked portable Medikit, an old signals decoder he's held 
 
 ---
 
-*Last updated: 2026-10-07*
+*Last updated: 2026-12-31*

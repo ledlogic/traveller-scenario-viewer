@@ -12,17 +12,19 @@
 
 *"I told them, in 1106, that we don't allow anything to be lost. Nobody believed a twenty-six-year-old field agent then either."*
 
+*"I'm all right if this is my last mission. After Terra non gratis, I didn't know what to do any more. That was the peak. This is... something after that."*
+
 Wei's full career file, his 1106 field record, his authorization of Operation Ashfall at 37, and his complicated, half-official information channel to the High Council, is documented in *Operation Ashfall*, Appendix K, §K.2. Everything there still stands. What follows is 25 years further on: the same man, considerably greyer, still not entirely willing to let a case stay closed.
 
 **Career-Prime Characteristics (age 30, IY1110, from the *Signal GK* record; unchanged through 1117 in *Operation Ashfall*, Appendix K):** STR 8 (+0) · DEX 11 (+1) · END 9 (+1) · INT 10 (+1) · EDU 9 (+1) · SOC 8 (+0)
 
 **Dating note:** *Operation Ashfall*, Appendix K dates the personnel record 1106 and gives Wei as 41 in 1117. Correlating *Signal GK* with *Rim of Fire* puts the record in IY1110, at age 30. He was therefore born in IY1080, was 26 at the 1106 Rushorin memo, was 37 for Ashfall, and is 62 now. Appendix K needs the same correction.
 
-**Ageing Record, 1110–1142:** Wei's total terms served for Ageing-table purposes remains **4**, his entire field career, ending at 30 in IY1110. Everything since has been a desk, which is exactly why he shows the mildest ageing on this document's entire cast. Eight checks at DM–4 (CRB:48-49), one every four years from age 34 to age 62. Seven came back "no effect." The age-54 check (rolled 3, DM–4 = –1) cost him two physical points. Net: **STR –1, END –1**.
+**Ageing Record, 1110–1142:** Wei's total terms served for Ageing-table purposes remains **4**, the full terms of his field career. He was 30 in IY1110, went to Terra the following year, and was moved to the Solomani Rim Desk when he came back (*Terra non gratis*, §6.6). Everything since has been a desk, which is exactly why he shows the mildest ageing on this document's entire cast. Eight checks at DM–4 (CRB:48-49), one every four years from age 34 to age 62. Seven came back "no effect." The age-54 check (rolled 3, DM–4 = –1) cost him two physical points. Net: **STR –1, END –1**.
 
 **Current Characteristics (age 62, IY1142):** STR 7 (+0) · DEX 11 (+1) · END 8 (+0) · INT 10 (+1) · EDU 9 (+1) · SOC 8 (+0)
 
-**Referee note, why this matters:** hold this stat block up next to Chapter 2's roster. Wei aged gently because he spent thirty-two years mostly not in the field. The six people he's asking for a favour aged the way they did *because* they didn't. He knows this. It is a large part of why this was such a hard ask for him to make, and it should colour every scene he's in.
+**Referee note, why this matters:** hold this stat block up next to Chapter 2's roster. Wei aged gently because he spent thirty-two years mostly not in the field. The six people he's asking for a favour aged the way they did *because* they didn't. He knows this. It is a large part of why this was such a hard ask for him to make, and it should colour every scene he's in. He has also made his peace with not coming back from this one (Chapter 1, §1.6). It makes him calm, not reckless: he will not throw himself away, and he will not let anyone else go in his place.
 
 **Skills (1142):** Admin 3 · Advocate 2 · Diplomat 1 *(new; three decades of persuasion instead of command has left its mark)* · Drive 0 · Drive (grav vehicle) 2 · Electronics 0 · Electronics (comms) 1 · Electronics (computers) 2 · Gun Combat 0 · Gun Combat (slug) 2 · Investigate 2 · Jack of all Trades 2 · Leadership 4 · Pilot 0 · Pilot (small craft) 2 · Tactics 0 · Tactics (military) 1
 
@@ -51,7 +53,20 @@ Wei's full career file, his 1106 field record, his authorization of Operation As
 
 *The first column is his original Signal GK record, taken verbatim: Agent Baldwin Wei, UPP 8B9A98, age 30, 4 terms, Cr100,000; Leader-2, Computer-2, Pilot-2, SMG-2, Electronics-2, Tactics-1, Grav Vehicle-2, Jack-of-all-Trades-2. The MgT2e specialties for Computer (computers), Pilot (small craft), SMG (Gun Combat, slug), Tactics (military) and Grav Vehicle (Drive, grav vehicle) follow OA:App K §K.2. The 1117 column is also from OA:App K §K.2. **Open item:** the record's separate Electronics-2 was dropped when OA converted it, so the specialty is unrecorded here and should carry through to the 1117 and 1142 columns once chosen. Four skills rose a level between 1117 and 1142 (Admin, Advocate, Investigate, Leadership), twenty-five years of coordinating from a desk. The desk skills (Admin, Advocate, Investigate) were all added after he left field work, and nothing on file dates them more precisely than that.*
 
-**Equipment:** A long dark coat and a grey hat he has worn on every job for forty years. A pack of cigarettes he quit twenty years ago and still carries, and holds unlit when he is nervous. A plain, unremarkable cane he genuinely needs now, not just for cover. A Snub Pistol (TL8, Range 5m, 3D–3, 6-round magazine, Zero-G trait; CSC:144) he is not currently licensed to carry and carries anyway. A secure comm unit, one generation newer than the one in *Operation Ashfall*. Reading glasses. A single hardcopy photograph, decades old, that he does not show anyone and does not need to be asked about twice.
+**Equipment:** A long dark coat and a grey hat he has worn on every job for forty years. A pack of cigarettes he quit twenty years ago and still carries, and holds unlit when he is nervous. A plain, unremarkable cane he genuinely needs now, not just for cover. A Snub Pistol (TL8, Range 5m, 3D–3, 6-round magazine, Zero-G trait; CSC:144) he is not currently licensed to carry and carries anyway. A secure comm unit, one generation newer than the one in *Operation Ashfall*. A Basic Vacc Suit borrowed from *Terminal Leave*'s spares (TL8, Protection +4, Rad 15, 28kg, requires Vacc Suit 1; CSC:28): he has no Vacc Suit skill, so he is at DM–1 on all checks while wearing it (DM–3, eased by Jack of all Trades 2). Reading glasses. A single hardcopy photograph, decades old, that he does not show anyone and does not need to be asked about twice.
+
+**The tune.** Wei hums when he is reading or waiting: the opening of Satie's *Gymnopédie No. 1*, slow, under his breath, always stopping at the same place. He does not know he is doing it. If somebody asks what it is, he has to think, and then says that he doesn't know where he picked it up. He picked it up in 1106, on the Rushorin case. Subject 1106 knows the rest of it (Chapter 5, §5.4).
+
+**If somebody asks about Terra non gratis.** It was the summer of IY1111, days 171 to 174, and Wei was 31. He took six agents to Terra on his own authority, because every report said the homeworld was ready to come home. They went to look, and it wasn't. He sent the one word that stood everybody down, and wrote the first true report anybody had sent from Terra in eight years. It got him the Rim Desk, partly as a reward and partly to keep him indoors (*Terra non gratis*, §1.3, §6.6). This assumes that the mission ended in FALLOW.
+
+That is why he calls it the peak. It wasn't a triumph. It was the one time he went and looked for himself, believed what he saw, and told the truth about it, and he has spent the thirty-one years since behind a desk.
+
+- **What he says:** *"1111. I was thirty-one. I took six people to Terra, to find out whether it was ready to come home."*
+- **If they ask whether it was:** he turns the cigarette over. *"They gave me a desk for the answer."*
+- **If they ask what the name means:** *"I got the translation wrong. It took me three days to find out."*
+- **If they ask what went wrong:** *"I tried to help."* He won't say more, and Antonella, of all people, will understand not to push.
+
+He says no more than that. Some of the table may play *Terra non gratis* one day, and what the agents found, and what the words on the wall really mean, belong to them.
 
 **Neural.AI image prompt:** A lean, silver-haired man in his early 60s, deeply lined face, still sharp-eyed despite his age, wearing a long, plain, unmarked coat and a grey hat, an unlit cigarette between two fingers. Leaning on a cane that is clearly load-bearing rather than decorative, standing very upright anyway out of old habit. Seated or standing at the edge of a cluttered, dimly lit room, data terminals, paper files, the same "reads too many reports, trusts very few of them" alertness from his younger self, now tempered with visible fatigue. Photorealistic, science fiction character portrait, no text, no logos.
 
@@ -229,4 +244,4 @@ TL10 is why Tavish's crew carries TL10 gear: it is the best a Sionnach workshop 
 
 ---
 
-*Last updated: 2026-10-07*
+*Last updated: 2026-12-31*
