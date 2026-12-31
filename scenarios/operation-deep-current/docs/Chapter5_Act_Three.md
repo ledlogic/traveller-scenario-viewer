@@ -5,7 +5,7 @@
 
 *Act 3 begins with crisis. Director Voss has moved to arrest Kofi Mensah-Tran.*
 
-**Trigger:** Voss Suspicion 3+: moves on Day 10. Suspicion 2 or below: moves on Day 13.
+**Trigger:** Voss Suspicion 3+: moves on Day 10 (129-1116). Suspicion 2 or below: moves on Day 13 (132-1116), the day Strephon is assassinated.
 
 Warning arrives via: Harada's union contacts, Tarquin's network, or Kofi's emergency signal — *"current shifts."*
 
@@ -103,4 +103,4 @@ If pursuit catches the submersible at the surface crossing, two Sea Rangers atte
 | Cover burned — hot extraction (Sea Rangers engaged) | **Combat extraction.** Alive. After-action debrief required. SolSec values the field data. Cr 10,000 each. |
 | Cover burned — Far Horizon impounded | **Personnel recovery only.** Ship and cargo lost. Alive is enough. |
 
-*Last updated: 2026-07-23*
+*Last updated: 2026-12-31*

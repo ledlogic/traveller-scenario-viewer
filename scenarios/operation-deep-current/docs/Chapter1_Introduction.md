@@ -15,7 +15,7 @@
 
 ## 1.1 — ATTRIBUTION KEY
 
-Content drawn from published sources is marked inline using short codes: `[SF]`, `[HC]`, `[WV]`, `[SF2]`, `[CSC]`, `[MGT2]`, `[OC]`. Full source details, page references, and usage notes are in **Appendix A.3**.
+Content drawn from published sources is marked inline using short codes: `[SF]`, `[HC]`, `[WV]`, `[SF2]`, `[CSC]`, `[MGT2]`, `[TNS]`, `[OC]`. Full source details, page references, and usage notes are in **Appendix A.3**.
 
 ---
 
@@ -65,9 +65,11 @@ Content drawn from published sources is marked inline using short codes: `[SF]`,
 |------|-------|
 | **Early 1116** | SolSec's strategic planning division authorises **Operation Deep Current** — the long-planned Gashidda subversion mission. Timing is driven by three converging factors: Kofi's assessment that the Vanthara Truth network is at peak organisational strength; intelligence that Councillor Achterberg has accumulated enough personal debt to make the financial frame viable; and classified signals intelligence suggesting unusual activity in Imperial high politics that SolSec's analysts cannot yet characterise but believe may create a narrow window of reduced Imperial counter-intelligence capacity. `[OC]` |
 | **Mid-1116** | The *Far Horizon* is prepared. Cover identities are established under the **Kanzaki Extraplanetary Holdings** shell `[HC p.24–25 / OC]`. The agent team is briefed and dispatched toward Gashidda. |
-| **Scenario present day: latter half of 1116** | The agents have fourteen days on Gashidda. `[OC]` |
+| **120-1116** | **Scenario start, Mission Day 1.** The agents arrive on Gashidda and have fourteen days, ending 133-1116. `[OC]` |
+| **129-1116** | Mission Day 10. Director Voss moves against Kofi Mensah-Tran if his Suspicion is 3 or higher (Chapter 5). `[OC]` |
+| **132-1116** | Mission Day 13. Emperor Strephon is assassinated by Archduke Dulinor in the Grand Reception Hall on Capital at 1517 hours, the event that begins the Rebellion. The agents cannot know, and word will not reach Gashidda by xboat for weeks. Voss moves against Kofi on this day if his Suspicion is 2 or below. `[TNS]` |
 
-> What the agents do not know — what no one outside a small circle of Imperial insiders knows — is that **Emperor Strephon will be assassinated in 1116**, triggering the Rebellion that will tear the Third Imperium apart. The occupation of Gashidda, the Solomani Front, the entire strategic context of the scenario — all of it is standing on the edge of a continental shelf break. The slight distraction in Imperial counter-intelligence posture, the urgency in SolSec's briefings, the agents' sense that history is accelerating without knowing why. The deep current is moving. Even SolSec doesn't know how fast.
+> What the agents do not know — what no one outside a small circle of Imperial insiders knows — is that **Emperor Strephon will be assassinated on 132-1116**, day 13 of the agents' mission,, triggering the Rebellion that will tear the Third Imperium apart. The occupation of Gashidda, the Solomani Front, the entire strategic context of the scenario — all of it is standing on the edge of a continental shelf break. The slight distraction in Imperial counter-intelligence posture, the urgency in SolSec's briefings, the agents' sense that history is accelerating without knowing why. The deep current is moving. Even SolSec doesn't know how fast.
 
 ---
 
@@ -84,4 +86,4 @@ The scenario takes place primarily in **Makara**, one of Gashidda's largest unde
 
 **SolSec values agent survival and network integrity above mission completeness.** Make this clear to players. A partial success with an intact cover is worth more than a sweep with a burned network.
 
-*Last updated: 2026-07-23*
+*Last updated: 2026-12-31*

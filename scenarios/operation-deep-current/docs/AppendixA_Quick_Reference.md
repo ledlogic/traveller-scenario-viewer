@@ -53,7 +53,7 @@ APPENDIX D: CAMPAIGN SEEDS
 
 **Tarquin's Movement:** The Vanthara Truth's fanatical core is growing, and they are beginning to treat SolSec's cooperation as leverage. A reckoning is coming within the movement.
 
-**The Rebellion Begins (1116–1117):** When Strephon is assassinated and the Imperium fractures, Gashidda will be a flashpoint. The agents seeded something — but in the chaos of civil war, no one controls what it grows into.
+**The Rebellion Begins (132-1116):** Strephon is assassinated on Mission Day 13, while the agents are still on Gashidda. When Strephon is assassinated and the Imperium fractures, Gashidda will be a flashpoint. The agents seeded something — but in the chaos of civil war, no one controls what it grows into.
 
 ---
 
@@ -111,6 +111,7 @@ All published content cited in this scenario is marked inline using the codes be
 | `[WV]` | *Traveller Water Vehicles Volume 1* | Colin Dunn | Northern Edge / TAS | — | All submarine and surface vessel stat blocks in Appendix F: Hsu p.8, Highline p.9, Shield p.11, Shafin p.3, Sea Ranger p.2, Sprint Torpedo p.15, Laser Buoy p.15, Light Laser Cannon p.14, Submersible Modification p.13 |
 | `[CSC]` | *Central Supply Catalogue Update 2023* | — | Mongoose Publishing | 2023 | Diving equipment and personal gear referenced in environmental gear table |
 | `[MGT2]` | *Mongoose Traveller 2nd Edition Core Rulebook (2022)* | — | Mongoose Publishing | 2022 | Vehicle profile format; characteristic modifier table; skill check conventions throughout |
+| `[TNS]` | *Traveller News Service* dispatches and *MegaTraveller* sourcebooks | — | Digest Group Publications / Far Future Enterprises | — | Assassination of Emperor Strephon on 132-1116: Grand Reception Hall, Capital, 1517 hours; Archduke Dulinor of Ilelish |
 | `[OC]` | Original content | — | Created for this scenario | 2026 | All scenario structure, NPCs, Driftweb organism, RSP-7-G picket station, Manta vehicle (armed variant), Kofi Mensah-Tran, Harada Mitsuko, combat additions, Vanthara Truth cultural practice detail, all act and scene content |
 
 **Corporate suffix note:** *LIC* — Limited Interstellar Company — is the standard Traveller corporate designation for a company incorporated under interstellar law. Equivalent to Ltd or Corp in contemporary usage. Used throughout this scenario for Seaharvester LIC, Ling Standard Products (LSP), and similar entities. Not to be confused with LLC (a real-world US legal structure with no Traveller equivalent).
@@ -121,4 +122,4 @@ All published content cited in this scenario is marked inline using the codes be
 
 **Noricum vehicle note:** The Manta (Appendix F.1.9) is based on the Noricum Submersible Personal Transport `[SF pp.173–174]`, an official vehicle designed for the water world of Noricum in the same sector. The armed variant with military armour is `[OC]`.
 
-*Last updated: 2026-07-23*
+*Last updated: 2026-12-31*
