@@ -1,0 +1,75 @@
+{
+  "title": "Operation Sweettouch",
+  "subtitle": "A Mongoose Traveller 2e Scenario in the Dingir Zone",
+  "system": "Mongoose Traveller 2nd Edition",
+  "setting": "Dingir, Dingir Subsector, Solomani Rim, Imperial Year 1117",
+  "game_date": "Y1117",
+  "color": "#b8862b",
+  "inception_date": "2025-11-03",
+  "docs": [
+    {
+      "file": "Chapter1_Introduction.md",
+      "label": "Ch 1: Introduction & Briefing"
+    },
+    {
+      "file": "Chapter2_Characters.md",
+      "label": "Ch 2: Characters"
+    },
+    {
+      "file": "Chapter3_Act_One_Arrival.md",
+      "label": "Ch 3: Act One, Arrival & Assessment"
+    },
+    {
+      "file": "Chapter4_Act_Two_Recruitment.md",
+      "label": "Ch 4: Act Two, Recruitment & Preparation"
+    },
+    {
+      "file": "Chapter5_Act_Three_Execution.md",
+      "label": "Ch 5: Act Three, Execution"
+    },
+    {
+      "file": "Chapter6_Aftermath_and_Running.md",
+      "label": "Ch 6: Aftermath & Running the Scenario"
+    },
+    {
+      "file": "AppendixA_Imperial_and_Government_NPCs.md",
+      "label": "App A: Imperial & Government NPCs"
+    },
+    {
+      "file": "AppendixB_Allies_and_Wildcards.md",
+      "label": "App B: Allies & Wildcards"
+    },
+    {
+      "file": "AppendixC_Election_Candidates.md",
+      "label": "App C: Election Candidates"
+    },
+    {
+      "file": "AppendixD_Museum_Server_Heist.md",
+      "label": "App D: The Museum Server Heist"
+    },
+    {
+      "file": "AppendixE_Dingir_Defence_Fleet.md",
+      "label": "App E: Erika's Dingir Defence Fleet"
+    },
+    {
+      "file": "AppendixF_Communication_Timeline.md",
+      "label": "App F: Communication Timeline"
+    },
+    {
+      "file": "AppendixG_Duke_Roberts_Excursion.md",
+      "label": "App G: Duke Robert's Excursion"
+    },
+    {
+      "file": "AppendixH_Slug_Organism_Report.md",
+      "label": "App H: The Slug Organism"
+    },
+    {
+      "file": "AppendixI_GabaTemu_Code_Analysis.md",
+      "label": "App I: GabaTemu Code Analysis"
+    },
+    {
+      "file": "AppendixJ_Player_Briefing.md",
+      "label": "App J: Player Handout, Field Briefing"
+    }
+  ]
+}
