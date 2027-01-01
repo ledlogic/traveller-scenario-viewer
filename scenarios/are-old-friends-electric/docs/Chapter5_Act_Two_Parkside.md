@@ -1,5 +1,5 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
-## Chapter 4: Act Two: The Parkside Annex
+## Chapter 5: Act Two: The Parkside Annex
 
 *Mongoose Traveller 2nd Edition · Ready-to-Play*
 
@@ -9,7 +9,7 @@
 
 ---
 
-## 4.1: THE SHAPE OF THE PLACE
+## 5.1: THE SHAPE OF THE PLACE
 
 The **Parkside Annex** reads, on approach, exactly like what Wei said it was: a decommissioned government-and-corporate research station bored into a rock in the Halo belt, the kind of "classic mid-century Big Science" facility built when everyone still had an almost cult-like faith that enough funding solved everything. Bureaucratic. Unglamorous. Three levels, stacked, connected by a single central shaft, old enough that half its systems are original TL10 hardware nobody's replaced, new enough underneath that somebody has spent real money down here in the last few years.
 
@@ -25,17 +25,17 @@ There is no "front door" in the usual sense; Halo has no atmosphere, and the Ann
 
 ---
 
-## 4.2: LEVEL 1: SURFACE / ADMIN
+## 5.2: LEVEL 1: SURFACE / ADMIN
 
 Empty corridors, TL10 environmental systems still humming along on original hardware, a reception desk nobody's staffed in years, records rooms nobody's cleared out because nobody's been told to. This level is genuinely, boringly old; the referee should let a search here pay off with texture rather than danger: personnel files with Rushorin's name still in them, a framed dedication plaque from the facility's original opening, general institutional evidence that this place used to be exactly the kind of legitimate research station it still claims to be on paper.
 
-**Skeleton security:** two to three TMI contract guards, human, doing rounds out of boredom rather than real vigilance; this is a budget posting, not an elite one. Basic gear (Autopistol, Cloth armour), no Gun Combat above level 1, easily avoided with a Stealth check (Average 8+) or talked past with a plausible cover story (Deception or Persuade, Average 8+, Antonella's specialty). If TMI cleaners wrecked the van (Chapter 1, §1.7), the guards have been told to watch for an old man in a grey hat, and both checks are Difficult (10+). A loud entrance here is recoverable, not fatal, but it does mean Level 2 is expecting company by the time the crew reaches it.
+**Skeleton security:** two to three TMI contract guards, human, doing rounds out of boredom rather than real vigilance; this is a budget posting, not an elite one. Basic gear (Autopistol, Cloth armour), no Gun Combat above level 1, easily avoided with a Stealth check (Average 8+) or talked past with a plausible cover story (Deception or Persuade, Average 8+, Antonella's specialty). If TMI cleaners wrecked the van (Chapter 3, §3.4), the guards have been told to watch for an old man in a grey hat, and both checks are Difficult (10+). A loud entrance here is recoverable, not fatal, but it does mean Level 2 is expecting company by the time the crew reaches it.
 
 **What Level 1 is for, structurally:** a controlled, low-stakes space for the crew to get their bearings, split up if the table wants to, and find the one or two pieces of documentation that confirm what they're walking into before the noise starts. Don't rush it, but don't let it run long; the real scene is one floor down.
 
 ---
 
-## 4.3: LEVEL 2: THE FLOOR
+## 5.3: LEVEL 2: THE FLOOR
 
 The old pilot-plant bay, originally built for large-scale ore-processing test runs, the single biggest open space in the Annex, has been gutted and rebuilt into a genuine assembly line. Gantries overhead. Conveyor beds. A dozen or more **Line Servitors** (Appendix D, §D.2) doing exactly what they were built to do: maintenance, construction, hauling, welding, cutting. Bright work-lighting, arc-weld flare, the specific ordinary noise of an active industrial floor. It should feel less like a secret lab and more like *a factory*, because that's exactly what TMI has quietly turned it into.
 
@@ -43,7 +43,7 @@ At the far end, a small sub-station most of the floor's own traffic simply route
 
 **Triggering the encounter:** however the crew approaches, Stealth along the gantry catwalks, a bold walk-through in stolen TMI coveralls, straight through the middle, call for a Recon or Stealth check (Difficult, 10+, given how open the floor is) at the point they get close enough to the chip-installation sub-station to matter. On a failure, or the moment anyone does something conspicuous (a shot fired, a shout, an obviously non-TMI weapon drawn), the technician at the bench hits a floor-wide alert. **2D robots currently on the assembly floor flip from D.2a to D.2b in a single round**, not a horde, but not nothing, and the crew should watch it happen in real time: ordinary maintenance robots stopping mid-task, all at once, and turning.
 
-**Running the fight:** the Line Servitors are Hits 32, Armour +4, Cutting Torch (3D, AP4), genuinely dangerous in melee, especially given several PCs' current STR isn't what it was (Chapter 2), but not remotely as durable or accurate as a purpose-built combat robot. This should read as *dangerous but fair*, the same "efficient, not effortless" pacing Chapter 3 used for Tavish Renner, scaled up. A few concrete options for the table:
+**Running the fight:** the Line Servitors are Hits 32, Armour +4, Cutting Torch (3D, AP4), genuinely dangerous in melee, especially given several PCs' current STR isn't what it was (Chapter 2), but not remotely as durable or accurate as a purpose-built combat robot. This should read as *dangerous but fair*, the same "efficient, not effortless" pacing Chapter 4 used for Tavish Renner, scaled up. A few concrete options for the table:
 
 - **Fight them conventionally.** Gun Combat or Melee against Hits 32/Armour +4 targets is winnable but not trivial for a crew this size; this is where Hendrik earns his keep if any weapon heavier than a sidearm made it off the ship, and where Rosa's Explosives can drop one Servitor in a single well-placed charge instead of a slow melee grind.
 - **Shut the sub-station down instead of fighting the floor.** Destroying or disabling the chip-installation bench (Explosives or brute force) stops any *further* robots from flipping mid-fight, even if it doesn't help against ones already converted.
@@ -53,13 +53,13 @@ At the far end, a small sub-station most of the floor's own traffic simply route
 
 ---
 
-## 4.4: LEVEL 3: THE VAULT
+## 5.4: LEVEL 3: THE VAULT
 
-Below the floor, reached by a single service shaft the sub-station technician was clearly never meant to leave unwatched, is the original archive, sealed since the Annex's first closure decades ago, older than the robot line above it by a generation. This is what "burned to silicon" was supposed to mean: the actual physical archive Wei believed destroyed in 1106 (Chapter 1, §1.4).
+Below the floor, reached by a single service shaft the sub-station technician was clearly never meant to leave unwatched, is the original archive, sealed since the Annex's first closure decades ago, older than the robot line above it by a generation. This is what "burned to silicon" was supposed to mean: the actual physical archive Wei believed destroyed in 1106 (Chapter 3, §3.1).
 
 It wasn't. Some of it survived, in a vault nobody officially remembers exists, guarded by the one piece of hardware down here actually built for killing people rather than assembling them: a **Shadow Security Robot** (Appendix D, §D.3), Hits 21, Armour +13, Laser Rifle 5D+3, Stealth +3, and genuinely smart enough to ambush, retreat, and call for help rather than simply charge.
 
-What's actually inside the vault, data, a person, or both, per Wei's own uncertainty in Chapter 1, §1.4, is Chapter 5's business, not this one's. What matters here is the tone shift: Level 2 was dangerous but almost sympathetic, ordinary machines turned into something they weren't built to be. Level 3 is the opposite: the one thing in this whole facility that was always exactly what it looks like.
+What's actually inside the vault, data, a person, or both, per Wei's own uncertainty in Chapter 3, §3.1, is Chapter 6's business, not this one's. What matters here is the tone shift: Level 2 was dangerous but almost sympathetic, ordinary machines turned into something they weren't built to be. Level 3 is the opposite: the one thing in this whole facility that was always exactly what it looks like.
 
 ---
 

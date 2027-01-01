@@ -16,16 +16,20 @@
       "label": "Ch 2: Characters"
     },
     {
-      "file": "Chapter3_Act_One_The_Crossing.md",
-      "label": "Ch 3: Act One: The Crossing"
+      "file": "Chapter3_Act_One_The_Knock.md",
+      "label": "Ch 3: Act One: The Knock"
     },
     {
-      "file": "Chapter4_Act_Two_Parkside.md",
-      "label": "Ch 4: Act Two: The Parkside Annex"
+      "file": "Chapter4_Act_One_The_Crossing.md",
+      "label": "Ch 4: Act One: The Crossing"
     },
     {
-      "file": "Chapter5_Act_Three_Silicon_and_Marrow.md",
-      "label": "Ch 5: Act Three: Silicon and Marrow"
+      "file": "Chapter5_Act_Two_Parkside.md",
+      "label": "Ch 5: Act Two: The Parkside Annex"
+    },
+    {
+      "file": "Chapter6_Act_Three_Silicon_and_Marrow.md",
+      "label": "Ch 6: Act Three: Silicon and Marrow"
     },
     {
       "file": "AppendixA_Sources_and_Ageing.md",
@@ -54,6 +58,10 @@
     {
       "file": "AppendixG_Playtest_Findings.md",
       "label": "App G: Playtest Findings"
+    },
+    {
+      "file": "AppendixH_Four_Player_Playthrough.md",
+      "label": "App H: Four-Player Playthrough"
     }
   ]
 }

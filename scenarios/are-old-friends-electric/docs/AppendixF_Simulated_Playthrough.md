@@ -125,7 +125,7 @@ Rolls read as: dice, modifier, total, against the target.
 
 *Wei takes a wrong turn and a traffic camera gets a very good look at a mint-condition muscle car.*
 
-*Before they go, they look at the van. The referee rolls 1D for who did it (§1.7), and gets 5: Syndicate scouts.*
+*Before they go, they look at the van. The referee rolls 1D for who did it (§3.4), and gets 5: Syndicate scouts.*
 
 **REFEREE:** It's been stripped, fast and badly. Seats slashed, power couplings cut. Part of a cheap cutting blade has snapped off in the panel.
 
@@ -205,7 +205,7 @@ Rolls read as: dice, modifier, total, against the target.
 
 **YATIKA:** We arrive at the mainworld's hundred-diameter limit with three tons of plant fuel. The gas giant is where, exactly? **[Q11]**
 
-*A close gas giant is about 79 hours away at Thrust 3 (CR22:163). Nothing in §3.3 covers that trip.*
+*A close gas giant is about 79 hours away at Thrust 3 (CR22:163). Nothing in §4.3 covers that trip.*
 
 **REFEREE:** Ruling: you aimed the jump at the gas giant, so you're already there.
 
@@ -458,7 +458,7 @@ Rolls read as: dice, modifier, total, against the target.
 
 **HENDRIK:** *(round two)* It's closing up. Every hole I put in it, it's closing up. Baldwin's aren't.
 
-*That is the moment §5.5 asks for, and it arrives without prompting.*
+*That is the moment §6.5 asks for, and it arrives without prompting.*
 
 **DESMOND'S PLAYER:** What does the core roll to hit? How many of us can it hit each round? How far does it reach? **[Q27]**
 

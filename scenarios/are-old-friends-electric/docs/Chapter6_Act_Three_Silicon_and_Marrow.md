@@ -1,15 +1,15 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
-## Chapter 5: Act Three: Silicon and Marrow
+## Chapter 6: Act Three: Silicon and Marrow
 
 *Mongoose Traveller 2nd Edition · Ready-to-Play*
 
 ---
 
-> Act Three is not a bigger robot fight. It's the reason the robot fight happened at all. Play it slower than Chapter 4, and play it quiet; the horror here is closer to a containment breach than a battle. Full stats for everything in this chapter are in Appendix E.
+> Act Three is not a bigger robot fight. It's the reason the robot fight happened at all. Play it slower than Chapter 5, and play it quiet; the horror here is closer to a containment breach than a battle. Full stats for everything in this chapter are in Appendix E.
 
 ---
 
-## 5.1: PAST THE DOOR
+## 6.1: PAST THE DOOR
 
 The Shadow Security Robot (Appendix D, §D.3) is the last honest thing standing between the crew and the sub-level vault, a real, purpose-built threat that behaves exactly the way something built to guard a secret should. Once it's down, disabled, evaded, or talked past (it has an Advanced brain and a working comms link; a sufficiently strange transmission or a captured access code can, in principle, call it off, at the referee's discretion), the vault door itself is almost anticlimactic: a heavy manual seal, TL10, undisturbed for decades except for one thing. **The lock has been opened and resealed recently.** Dust everywhere else. None on the handle.
 
@@ -19,7 +19,7 @@ Nobody has come down here casually. Somebody comes down here on a schedule.
 
 ---
 
-## 5.2: THE LOCKER
+## 6.2: THE LOCKER
 
 Just inside, in a wall alcove that predates everything TMI has built since, is a **containment equipment locker**, original 1106-era stock, TL12, sealed but intact, exactly the kind of thing a facility installs when it's honest with itself about what it's actually storing. This is not a coincidence the crew should have to work for; let them find it early in Level 3, before the vault's interior opens up.
 
@@ -37,7 +37,7 @@ Three of each, TL11 to TL12, still charged, and worth Cr27,000 together (spare 5
 
 ---
 
-## 5.3: WHAT TMI HAS BEEN GROWING
+## 6.3: WHAT TMI HAS BEEN GROWING
 
 The vault interior doesn't look like a records room. It looks like something that used to be a records room, with cabling and pale, fibrous growth threaded through the shelving like root systems finding structure to climb. Old terminal screens, some still powered, loop fragments of decades-old research logs on repeat, a voice, worn thin by compression artifacts and time, reciting notes that stop making grammatical sense halfway through a sentence and simply continue anyway.
 
@@ -74,12 +74,12 @@ When the clock reaches zero, the volley fires. The crew has time for most of wha
 
 **Stopping it.** These are suggested checks, not printed rules.
 - **At the panel:** Electronics (computers) Average (8+) puts the volley on hold for 10 minutes; Difficult (10+) cancels it for good. While Subject 1106 is lucid and watching, both checks are one step harder, unless it is being talked to, is down, or has lost the network. Akio and Yatika (Electronics (computers) 2) are the natural hands.
-- **At the rack:** the launchers sit on the surface beside the cargo lock, which is why that lock is the only manned one (Chapter 4, Level 1 map). Wrecking them by Explosives or brute force stops the volley, but the crew would have to climb back up past the guards to do it.
+- **At the rack:** the launchers sit on the surface beside the cargo lock, which is why that lock is the only manned one (Chapter 5, Level 1 map). Wrecking them by Explosives or brute force stops the volley, but the crew would have to climb back up past the guards to do it.
 - **The destruct does not stop it.** Burning the core ends Subject 1106 (5.6) but the launch system runs on its own. Someone has to deal with the panel as well.
 
 ---
 
-## 5.4: SUBJECT 1106
+## 6.4: SUBJECT 1106
 
 *Full stats: Appendix E.*
 
@@ -97,11 +97,11 @@ It is rooted, not mobile, a spreading mass of fused tissue and cabling occupying
 
 Wei goes white. He learned it here, or from a recording, or through a door, in 1106, and he has been carrying a piece of Dr. Rushorin around for thirty-six years without knowing it. Don't explain it. If anybody asks him, he says, "I thought it was mine."
 
-**Referee note, the point of this scene:** Subject 1106 is dangerous and it should be played as dangerous, but the actual horror of this encounter is supposed to be the same shape as Chapter 3's Tavish Renner reveal, scaled up to something that can no longer be resolved with a conversation. There is no version of this fight that is purely a monster to be killed. Somewhere in the room is what's left of a man SolSec used, lost, and then let a corporation quietly torture for three and a half decades because nobody with the authority to stop it ever had to see it happen. Whatever the crew decides to do about that is theirs to decide, not the module's.
+**Referee note, the point of this scene:** Subject 1106 is dangerous and it should be played as dangerous, but the actual horror of this encounter is supposed to be the same shape as Chapter 4's Tavish Renner reveal, scaled up to something that can no longer be resolved with a conversation. There is no version of this fight that is purely a monster to be killed. Somewhere in the room is what's left of a man SolSec used, lost, and then let a corporation quietly torture for three and a half decades because nobody with the authority to stop it ever had to see it happen. Whatever the crew decides to do about that is theirs to decide, not the module's.
 
 ---
 
-## 5.5: THE FIGHT
+## 6.5: THE FIGHT
 
 **Puppeted proxies:** Subject 1106 can animate any Line Servitor within its facility network as an extension of itself, using the corrupted stats already built in Appendix D, §D.2b. Expect 1D such proxies active at any point during this encounter, reinforced (not replaced) as the fight goes on rather than all at once; this is a siege, not a wave-based grind.
 
@@ -130,7 +130,7 @@ Wei goes white. He learned it here, or from a recording, or through a door, in 1
 
 ---
 
-## 5.6: THE BURN PROTOCOL
+## 6.6: THE BURN PROTOCOL
 
 Bringing the core's Hits to 0 stops it, but doesn't end this cleanly, the same way "burned to silicon" didn't end it the first time. A genuine resolution requires physically triggering the vault's original 1106-era emergency destruct, a radiation purge system, original equipment, still wired into the chamber's core systems, requiring an Electronics (computers) or Engineer check (Difficult, 10+) to activate once someone reaches the control point, which is inside the chamber itself, past whatever's still fighting.
 
@@ -156,10 +156,10 @@ The purge is aimed inward, at the core and the substrate around it, and the cont
 
 **This is a choice, not a formality.** Triggering the burn protocol ends Subject 1106 completely, this time for good: no backup, no archive, nothing left for anyone to find or exploit again. It is also, unavoidably, the second time in this thing's existence that someone has decided, without asking it, that ending it is the correct call. Let the table sit with that. Nobody in this crew signed up to be the ones who finally get to decide, and Akio Komatsubara in particular, Medic 4, the one who's spent this whole mission checking whether everyone else is all right, is the obvious PC to have real feelings about pulling this particular trigger.
 
-**If the crew doesn't trigger it:** Subject 1106, badly damaged but not destroyed, remains down here, and TMI's "processing" schedule (Chapter 1, §1.4) proceeds on its own timeline regardless of what the crew does next. The chip designs already shipped out through the Jardin Syndicate and wherever else TMI's supply chain reaches (Chapter 3 gave the table a live look at how far that reach already goes) don't get recalled by anyone walking away. **More will suffer** was never a threat about this room specifically; it's a statement about what happens next if nobody closes this down.
+**If the crew doesn't trigger it:** Subject 1106, badly damaged but not destroyed, remains down here, and TMI's "processing" schedule (Chapter 3, §3.1) proceeds on its own timeline regardless of what the crew does next. The chip designs already shipped out through the Jardin Syndicate and wherever else TMI's supply chain reaches (Chapter 4 gave the table a live look at how far that reach already goes) don't get recalled by anyone walking away. **More will suffer** was never a threat about this room specifically; it's a statement about what happens next if nobody closes this down.
 
 **The volley:** if it launches, six crates of corrupt chips enter the Imperial mail stream under ordinary registered tracking. That also makes them findable. If the crew copied the tracking numbers from the panel and gives them to the right people (the Imperial postal inspectorate, the Navy, or anyone Wei still trusts), the crates can be intercepted before sorting, at the cost of the crew explaining where the numbers came from. If they didn't copy them, the volley is lost into a postal system that treats it as mail. Either way, the epilogue should show someone, somewhere, picking up a sealed crate at a mail counter.
 
 ---
 
-*Last updated: 2026-12-30*
+*Last updated: 2026-12-31*

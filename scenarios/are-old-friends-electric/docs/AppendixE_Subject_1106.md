@@ -58,20 +58,20 @@ The nearest official category is **Self-Aware** (TL15, Computer/10, Base INT 12,
 
 Subject 1106 recovers **1D Hits per round** from any damage that was not dealt by a weapon with the **Stun** or **Ion** trait. This is faster than the Robot Handbook's own bio-tech vehicle regeneration rule (10 Hits per *day*, VH:65) by design: that rule describes a vehicle quietly healing between adventures, not a combat-paced ability, and this scene needs the players to feel the difference between "the gunfire isn't working" and "the borrowed containment weapons are" within a few rounds, not a few sessions.
 
-**Stun and Ion damage is not regenerated.** This is the entire mechanical point of Chapter 5, §5.2's equipment locker. The Stun Rifle, Stun Shotgun, and Pulse Carbine found there are not a marginally-better weapon choice, they are the only weapon choice that actually ends this fight.
+**Stun and Ion damage is not regenerated.** This is the entire mechanical point of Chapter 6, §6.2's equipment locker. The Stun Rifle, Stun Shotgun, and Pulse Carbine found there are not a marginally-better weapon choice, they are the only weapon choice that actually ends this fight.
 
 ---
 
 ## E.5: PUPPETED PROXIES
 
-Any Line Servitor within the facility's network can be animated as an extension of Subject 1106, using the corrupted stats already built in Appendix D, §D.2b, without modification. Suggested pacing: **1D active proxies at any one time**, reinforced through the fight rather than delivered all at once. These are the same machines the crew may already have fought, hacked, or destroyed on Level 2. Chapter 4's fight and this one are not separate encounters, mechanically speaking. They're the same hand, seen twice.
+Any Line Servitor within the facility's network can be animated as an extension of Subject 1106, using the corrupted stats already built in Appendix D, §D.2b, without modification. Suggested pacing: **1D active proxies at any one time**, reinforced through the fight rather than delivered all at once. These are the same machines the crew may already have fought, hacked, or destroyed on Level 2. Chapter 5's fight and this one are not separate encounters, mechanically speaking. They're the same hand, seen twice.
 
 ---
 
 ## E.6: THE BURN PROTOCOL
 
-Not a weapon, not a check against Subject 1106 directly, a separate objective. Reaching and activating the vault's original 1106-era emergency destruct (Electronics (computers) or Engineer, Difficult 10+, at a control point inside the chamber itself) ends this permanently, bypassing Hits and Regeneration entirely. Narrated fully in Chapter 5, §5.6; no additional mechanics beyond the single activation check are needed. The weight of this scene was never meant to live in the dice.
+Not a weapon, not a check against Subject 1106 directly, a separate objective. Reaching and activating the vault's original 1106-era emergency destruct (Electronics (computers) or Engineer, Difficult 10+, at a control point inside the chamber itself) ends this permanently, bypassing Hits and Regeneration entirely. Narrated fully in Chapter 6, §6.6; no additional mechanics beyond the single activation check are needed. The weight of this scene was never meant to live in the dice.
 
 ---
 
-*Last updated: 2026-10-06*
+*Last updated: 2026-12-31*

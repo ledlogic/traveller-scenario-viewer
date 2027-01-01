@@ -68,7 +68,7 @@ Same chassis, same Slot cost (zero), same everything structural. **The only thin
 
 ## D.3: SHADOW SECURITY ROBOT (PRE-BUILT, PARKSIDE'S LEVEL 3 GUARDIAN)
 
-*Guards the sub-level vault (Chapter 4, §4.4), the one thing on this facility actually built to hurt people. Reused as-is from the Robot Handbook's own pre-generated design (RH:139); nothing homebrewed here.*
+*Guards the sub-level vault (Chapter 5, §5.4), the one thing on this facility actually built to hurt people. Reused as-is from the Robot Handbook's own pre-generated design (RH:139); nothing homebrewed here.*
 
 | Robot | Hits | Locomotion | Speed | TL | Cost |
 |---|---|---|---|---|---|
@@ -105,4 +105,4 @@ The Robot Handbook gives robots a **Size number**, not dimensions in metres. Siz
 
 ---
 
-*Last updated: 2026-10-07*
+*Last updated: 2026-12-31*

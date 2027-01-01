@@ -1,15 +1,15 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
-## Chapter 3: Act One: The Crossing
+## Chapter 4: Act One: The Crossing
 
 *Mongoose Traveller 2nd Edition · Ready-to-Play*
 
 ---
 
-> Act One is the border run: out of Alizarin, across the Rimward Gap by way of Krypton, and into Imperial Albadawi (Chapter 1, §1.5). It should take a real chunk of the table's four hours, but it isn't padding. It's where the players find out what *this specific crew* is actually like under pressure, before the facility on Halo asks the same question with worse stakes.
+> This is the border run: out of Alizarin, across the Rimward Gap by way of Krypton, and into Imperial Albadawi (Chapter 3, §3.2). It should take a real chunk of the table's four hours, but it isn't padding. It's where the players find out what *this specific crew* is actually like under pressure, before the facility on Halo asks the same question with worse stakes.
 
 ---
 
-## 3.1: THE ROUTE
+## 4.1: THE ROUTE
 
 *Terminal Leave* (Appendix B) has a Jump-3 drive, and she needs all of it. The Rimward Gap is a real void, measured on the sector grid from the world tables (SF:176, SF:206). The nearest Imperial worlds to Alizarin and Krypton are Bajavanang (0628) and Kidashi (0528): both are four parsecs from Alizarin and three from Krypton, and nothing in Jardin is closer than four. A Jump-2 ship cannot cross at all. A Jump-3 ship can cross only by jumping from Krypton.
 
@@ -19,7 +19,7 @@
 |---|---|---|---|---|
 | Alizarin to Krypton | 1 parsec | J1 | 20 tons | Class A starport and a Confederation naval base. Visit as a civilian trader, refuel, leave |
 | Krypton to Bajavanang | 3 parsecs | J3 | 60 of 63 tons | The crossing. No margin: the tanks are empty on arrival until she skims |
-| Bajavanang to Halo | 3 parsecs | J3 | 60 of 63 tons | Bajavanang is Imperium, Class A, gas giant, no base listed. Arriving there leaves only the plant fuel, so she must skim before this leg (§3.3). Halo has a gas giant too |
+| Bajavanang to Halo | 3 parsecs | J3 | 60 of 63 tons | Bajavanang is Imperium, Class A, gas giant, no base listed. Arriving there leaves only the plant fuel, so she must skim before this leg (§4.3). Halo has a gas giant too |
 
 Kidashi (also three parsecs from Krypton) has an Imperial naval base, so Bajavanang is the safer landing. It is not a new road. In 1117 the Imperial Admiralty reported the first Solomani fleet jumping from Krypton through Kidashi into Albadawi, the same three-parsec leg, as the opening move of the Rim War's renewal (C31). Three jumps, three weeks, each one a full week and a chance for something to go wrong.
 
@@ -51,26 +51,34 @@ Each jump takes 148 + 6D hours in jumpspace, roughly a week, and after an accura
 
 The referee doesn't need to run every jump in real time. Suggested structure for a 4-hour slot:
 
-1. **Departure and Krypton (§3.2).** Skip ahead, or play the packing and departure scene here if the table wants a slower opening (a good place for banter, last-minute doubts, and Wei seeing them off if he's travelling separately). Krypton is a Confederation naval base: they pass through as a civilian trader and leave with full tanks.
+1. **Departure and Krypton (§4.2).** Skip ahead, or play the packing and departure scene here if the table wants a slower opening (a good place for banter, last-minute doubts, and Wei seeing them off if he's travelling separately). Krypton is a Confederation naval base: they pass through as a civilian trader and leave with full tanks.
 2. **The crossing from Krypton.** Skip ahead unless the table wants a quieter scene. Yatika plotting a 3-parsec jump with 60 of 63 tons of fuel committed, and no way to refuel until the far side, is a good beat for anyone who wants a non-combat highlight.
-3. **The Bajavanang skim (§3.3).** The set-piece. Play this in full.
+3. **The Bajavanang skim (§4.3).** The set-piece. Play this in full.
 
 ---
 
-## 3.2: KRYPTON: THE LAST FRIENDLY PORT
+## 4.2: KRYPTON: THE LAST FRIENDLY PORT
 
-**Krypton** (Albadawi Subsector, hex 0330), UWP A9A49BC-D, Trade Codes *Fluid Oceans, High Population, High Technology*, Solomani Confederation allegiance, one gas giant, naval base (SF:176). Class A starport, Law Level C. It is a restrictive dictatorship run by a small ruling class of Party officials with strong social controls, and its Home Forces are large, well equipped and politically trusted: their soldiers wear "more like SolSec than SolSec" as a badge of honour (SF:209). The naval base keeps a modest patrol force of frigates and a couple of light carriers working the cluster and the worlds near it (SF:209). It is also where the Confederation's first fleet across the border in 1117 jumped from (C31).
+**Krypton** (Albadawi Subsector, hex 0330), UWP A9A49BC-D, Trade Codes *Fluid Oceans, High Population, High Technology*, Solomani Confederation allegiance, naval base (SF:176), with a military base beside it (Traveller Wiki). Class A starport, Law Level C, and a billion people or more. It is a restrictive dictatorship run by a small ruling class of Party officials with strong social controls, and its Home Forces are large, well equipped and politically trusted: their soldiers wear "more like SolSec than SolSec" as a badge of honour (SF:209). The naval base keeps a modest patrol force of frigates and a couple of light carriers working the cluster and the worlds near it (SF:209). It is also where the Confederation's first fleet across the border in 1117 jumped from (C31).
 
-It is also the last place on this run that is theirs. Akio was born here (Chapter 2, §2.7).
+**The system.** Krypton circles a lone F8 V star, hotter and whiter than Sol, with four gas giants, one planetoid belt and a large moon of its own (Traveller Wiki). The world sits outside the star's jump shadow, so only its own 100-diameter limit matters (§4.1).
+
+**The world itself.** Nobody breathes the air on Krypton. Atmosphere A is exotic, so anyone outdoors needs an air supply (CR22:250), and the seas are not water. Life goes on indoors, in sealed cities joined by sealed transit, and the downport is the same. Everyone in the crew owns a vacc suit, but they only need one if they step outside. Gravity is about 1.25G (CR22:249), more than twice what they live with on Alizarin. That is short of the 1.4G that counts as High Gravity (CR22:80), so there is no DM, only six old people looking for somewhere to sit down.
+
+**Who is listening.** SolSec keeps a close eye on this world, and almost anyone can be an informant: some are paid, some are pushed, and many think of it as their duty (Traveller Wiki). Assume that anything said aloud on the dock is heard.
+
+It is also the last place on this run that is theirs. Akio was born here (Chapter 2, §2.7), and grew up without ever feeling wind.
 
 **The fuel problem.** *Terminal Leave* leaves Alizarin with 63 tons and burns 20 on the one-parsec hop, so she reaches Krypton with 43. The crossing needs 60. She has to take on at least 17 tons.
 
 | Option | Cost | What it risks |
 |---|---|---|
-| Dock at the downport | Refined fuel, paid for | Starport logs, customs at Law Level C, and Home Forces and SolSec eyes on the dock |
-| Skim the gas giant | Free, plus about ten hours of processing for 17 tons at 40 tons a day (Appendix B) | No port record, but a lone ship skimming near the border is exactly what the patrols watch for |
+| Dock at the downport | Refined fuel at Cr500 a ton (CR22:258): Cr8,500 for 17 tons, Cr10,000 to top off with 20 | Starport logs, customs at Law Level C, and Home Forces and SolSec eyes on the dock |
+| Skim one of the four gas giants | Free, plus about ten hours of processing for 17 tons at 40 tons a day (Appendix B) | No port record, but a lone ship skimming near the border is exactly what the patrols watch for |
 
-**Skimming is the better answer, and the one the crew will want.** *Terminal Leave* is streamlined, so her scoops are built in, and the procedure and the Pilot check are the same as at Bajavanang (§3.3). Their paper cover (Appendix B) is a tramp hauling agricultural goods around the Rimward Gap, so a token cargo of Alizarin produce and a story about a trade run to Bajavanang is ordinary, and it keeps Halo out of every record.
+**Skimming is the better answer, and the one the crew will want.** *Terminal Leave* is streamlined, so her scoops are built in, and the procedure and the Pilot check are the same as at Bajavanang (§4.3). Their paper cover (Appendix B) is a tramp hauling agricultural goods around the Rimward Gap, so a token cargo of Alizarin produce and a story about a trade run to Bajavanang is ordinary, and it keeps Halo out of every record.
+
+**Papers, please.** If they dock, their papers are checked. On a first approach the referee rolls 2D, and the crew is checked on a result equal to or under the Law Level (CR22:256). At Law Level C, which is 12, that is every time. An Admin or Streetwise check settles it, Average (8+) as a ruling, and Antonella has the best Admin aboard. Failure means an investigation: the ship is searched, and questions are asked.
 
 **What they might encounter.** Roll 1D for whichever they chose.
 
@@ -92,9 +100,9 @@ If they **dock**:
 | 4 | Customs and the weapons seal |
 | 5-6 | Quiet |
 
-**A patrol hail.** A Home Forces frigate on its cluster patrol closes to ask what a Jump-3 tramp is doing alone at the gas giant. The officers are polite, thorough and untroubled, the manner of a force that believes itself beyond reproach. They want a flight plan, a manifest and a reason for skimming instead of buying fuel at the downport. A sound answer (an Alizarin tramp saving credits before a trade run to Bajavanang) is a Routine (6+) Deception, Persuade or Advocate check, and Antonella's Persuade is as good as the crew has. Failure means a boarding inspection of 1D hours. Rosa's three kits of plastic explosive are listed on the ship's manifest as agricultural stump-clearing charges, and the entry holds up as long as nobody asks where the stumps are. The Jump-3 drive, the crew's ages and their former callsigns invite questions, and most of a day is gone. These are not enemies. The crew simply cannot tell them the truth.
+**A patrol hail.** A Home Forces frigate on its cluster patrol closes to ask what a Jump-3 tramp is doing alone at a gas giant. The officers are polite, thorough and untroubled, the manner of a force that believes itself beyond reproach. They want a flight plan, a manifest and a reason for skimming instead of buying fuel at the downport. A sound answer (an Alizarin tramp saving credits before a trade run to Bajavanang) is a Routine (6+) Deception, Persuade or Advocate check, and Antonella's Persuade is as good as the crew has. Failure means a boarding inspection of 1D hours. Rosa's three kits of plastic explosive are listed on the ship's manifest as agricultural stump-clearing charges, and the entry holds up as long as nobody asks where the stumps are. The Jump-3 drive, the crew's ages and their former callsigns invite questions, and most of a day is gone. These are not enemies. The crew simply cannot tell them the truth.
 
-**The Syndicate's boat.** A battered free trader skims the same gas giant a few hundred thousand kilometres off, transponder dark. It is a people-mover from the Jardin Syndicate's pipeline, which sells persecuted non-Solomani humans low-berth passage to "freedom" and jobs across the border (SF:103; Appendix C, §C.5). An Average (8+) Streetwise or Investigate check identifies it. If the crew reports it, the patrol arrives and the crew is back under the frigate's attention. If they ignore it, nothing happens, but the other end of that pipeline is waiting at Bajavanang (§3.3), and the table should remember this boat when they get there.
+**The Syndicate's boat.** A battered free trader skims the same gas giant a few hundred thousand kilometres off, transponder dark. It is a people-mover from the Jardin Syndicate's pipeline, which sells persecuted non-Solomani humans low-berth passage to "freedom" and jobs across the border (SF:103; Appendix C, §C.5). An Average (8+) Streetwise or Investigate check identifies it. If the crew reports it, the patrol arrives and the crew is back under the frigate's attention. If they ignore it, nothing happens, but the other end of that pipeline is waiting at Bajavanang (§4.3), and the table should remember this boat when they get there.
 
 **The family on the dock.** A non-Solomani human family, four of them, has paid the Syndicate for a low berth to "freedom" and been left standing on the dock with nothing (SF:103; Appendix C, §C.5). They approach the crew because *Terminal Leave* is a tramp bound for the border with an old crew that looks kind. The ship has six staterooms for six crew and no low berths (Appendix B), and a mission this deniable cannot carry passengers or witnesses. The right answer is probably no, and the scene is about how that feels. What they say on the way out is the first real warning: the people who take you across take your last credit, and they wait for you on the other side.
 
@@ -102,17 +110,17 @@ If they **dock**:
 
 **A SolSec watcher.** SolSec has an office on any world this close to the border. A duty officer who worked under Antonella in her Administrator years (1110 to 1126) sees her name on the arrivals list: Captain Interlenghi, retired, aboard a civilian tramp. It may be friendly curiosity or professional suspicion, and she knows exactly how this officer thinks. Wei's job is deniable only if the Directorate never hears of it, so she needs an easy lie (Average 8+ Deception or Persuade), or a friend she can quietly use later.
 
-**Customs and the weapons seal.** At Law Level C, the downport will expect personal weapons declared and sealed aboard for the stay (a referee's ruling, not a printed rule). Hendrik's revolver and his Advanced Combat Rifle, Rosa's shotgun and explosives, Antonella's autopistol, and Akio's body pistol and spear-probe all draw attention, and the dorsal turret has to be locked down. It costs time and an uncomfortable inspection, and it leaves the crew a day behind.
+**Customs and the weapons seal.** At Law Level C, every weapon and all armour is banned, explosives included (CR22:256). The downport lets a visiting crew declare theirs and seal them aboard for the stay, which is a referee's ruling. Hendrik's revolver and his Advanced Combat Rifle, Rosa's shotgun and explosives, Antonella's autopistol, and Akio's body pistol and spear-probe all draw attention, and the dorsal turret has to be locked down. It costs time and an uncomfortable inspection, and it leaves the crew a day behind.
 
 **Quiet.** Nothing happens. The tanks fill, the processor hums, and the crew has a few hours to look at Krypton for the last time while Yatika checks her jump plot again: 60 of 63 tons, no margin. Let the table feel the border coming.
 
-**The Rival.** If a Rival wrecked the van (Chapter 1, §1.7), use them here instead of rolling. They got to Krypton first and they want a conversation, not a killing. They know the crew has left Alizarin in a hurry, and they can tell the Home Forces so. An Average (8+) Persuade or Diplomat check, or an honest apology from the right person, sends them away.
+**The Rival.** If a Rival wrecked the van (Chapter 3, §3.4), use them here instead of rolling. They got to Krypton first and they want a conversation, not a killing. They know the crew has left Alizarin in a hurry, and they can tell the Home Forces so. An Average (8+) Persuade or Diplomat check, or an honest apology from the right person, sends them away.
 
-**Referee note:** whichever way it goes, this is the last place the Confederation is at their backs. When they jump, nobody on the other side will vouch for them (§3.3).
+**Referee note:** whichever way it goes, this is the last place the Confederation is at their backs. When they jump, nobody on the other side will vouch for them (§4.3).
 
 ---
 
-## 3.3: THE BAJAVANANG SKIM
+## 4.3: THE BAJAVANANG SKIM
 
 **Bajavanang** (Albadawi Subsector, hex 0628), UWP A5898CA-D, Trade Codes *High Technology, Rich*, Imperium allegiance, one gas giant, no base listed (SF:176). It is a rich Class A world at Law Level A, which means busy traffic, thorough Imperial customs, and an outer system that is much more closely watched than anything on the Confederation side of the Gap.
 
@@ -124,7 +132,7 @@ That is also what the Jardin Syndicate has noticed. The sourcebook says the Synd
 
 ---
 
-## 3.4: "TOLL COLLECTOR": TAVISH RENNER
+## 4.4: "TOLL COLLECTOR": TAVISH RENNER
 
 While the tanks fill, a **Fighting Launch** (SCC:58, 20 tons, single fixed-mount pulse laser, Thrust 5) drops out from behind the gas giant's ring debris, using the clutter as sensor cover. It has no jump drive, so it has to be based in the system, tucked into a hidden berth in the outer belt. It's crewed by three people in a boat designed for one pilot; two of them are visibly riding in what used to be cargo space.
 
@@ -136,11 +144,11 @@ His two crew, Anton Vera and Darya Noor, are worse: Gun Combat 0, no specialisat
 
 ---
 
-## 3.5: HOW IT CAN GO
+## 4.5: HOW IT CAN GO
 
 Offer the table real choices; don't railroad toward one outcome.
 
-**Talk him down.** Persuade or Intimidate, Average (8+). If Syndicate scouts wrecked the van (Chapter 1, §1.7), he already knows the ship's name, and the first check is Difficult (10+). Antonella's the obvious lead (Persuade 3), but let any PC try. A clean success gets Tavish to back off with his dignity nominally intact and a story he'll tell for years about the old trader crew that didn't even blink. A failure doesn't have to mean combat; it can mean he digs in, postures harder, and forces the next beat.
+**Talk him down.** Persuade or Intimidate, Average (8+). If Syndicate scouts wrecked the van (Chapter 3, §3.4), he already knows the ship's name, and the first check is Difficult (10+). Antonella's the obvious lead (Persuade 3), but let any PC try. A clean success gets Tavish to back off with his dignity nominally intact and a story he'll tell for years about the old trader crew that didn't even blink. A failure doesn't have to mean combat; it can mean he digs in, postures harder, and forces the next beat.
 
 **Split the orbiter.** Farrow can detach the 10-ton orbiter (Appendix B, §B.2.2, 1D rounds) and put a second hull between Tavish and the rest of the crew. It is Thrust 4 against the Fighting Launch's Thrust 5 and has no weapon, so it works as a decoy and a shield, not a pursuit craft, a good use of it, and a good way to show the table that this old ship has tricks.
 
@@ -150,7 +158,7 @@ Offer the table real choices; don't railroad toward one outcome.
 
 ---
 
-## 3.6: AFTER
+## 4.6: AFTER
 
 There is no mechanically "correct" ending to this scene, and the referee shouldn't manufacture one. Some tables will let Tavish go with a warning and whatever spare credits are lying around. Some will have Antonella give him a name to call if he's ever actually in trouble, knowing perfectly well she has no institutional authority left to back that promise up. Some tables will fight first and only find out who he is afterward, which changes the taste of the fight retroactively rather than the outcome. All of these are the right answer for different tables; this scene exists to tell the players something true about the world Wei's operation is quietly a symptom of, not to hand them a problem with a clean solution.
 

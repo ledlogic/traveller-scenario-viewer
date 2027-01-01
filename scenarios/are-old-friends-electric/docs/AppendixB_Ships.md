@@ -25,7 +25,7 @@ Neither *High Guard* nor the *Small Craft Catalogue* states hull length or beam 
 **Berth:** a reinforced rooftop platform above a garage in Alizarin's commercial district, not the downport
 **Owner of record:** Antonella Interlenghi, jointly held with the rest of the crew
 
-Eleven years ago, once the last of them had retired, the six of them pooled Ship Shares and mustering-out cash from six very different careers and bought a tired secondhand Star Bird hull that nobody at the Krypton yard expected to see fly again. Yatika Lindqvist has kept her running ever since through real engineering skill and sheer stubbornness. They've made a modest, legal, entirely boring living hauling agricultural goods and the occasional passenger around the Rimward Gap and into Jardin, a cover story with the enormous advantage of being almost entirely true. Her Jump-3 drive is the one unusual thing about her: it is the only reason a tramp this size can cross the Rimward Gap at all (Chapter 3, §3.1).
+Eleven years ago, once the last of them had retired, the six of them pooled Ship Shares and mustering-out cash from six very different careers and bought a tired secondhand Star Bird hull that nobody at the Krypton yard expected to see fly again. Yatika Lindqvist has kept her running ever since through real engineering skill and sheer stubbornness. They've made a modest, legal, entirely boring living hauling agricultural goods and the occasional passenger around the Rimward Gap and into Jardin, a cover story with the enormous advantage of being almost entirely true. Her Jump-3 drive is the one unusual thing about her: it is the only reason a tramp this size can cross the Rimward Gap at all (Chapter 4, §4.1).
 
 ### B.2.1: Full Specification
 
@@ -89,7 +89,7 @@ The forward 10-ton section separates as an independent craft (HG:12, Breakaway H
 
 **Ruling used:** the orbiter's Computer/5 and the main hull's Computer/10bis are treated as belonging to two separate ships, not a primary/backup pair (the "second computer must be lower" rule applies to one ship's computers). Combined Thrust is rounded down from total drive tonnage, following the book's own 1,000-ton breakaway example.
 
-**At the table:** the orbiter is Farrow's toy and the crew's only real answer to a chase. He flies it while Akio takes the main hull's stick (Pilot (spacecraft) 3), and it is fast enough to be useful but too lightly armed to be tempting. It cannot outrun a Fighting Launch (Thrust 5), so its value in Chapter 3 is as a decoy and a way to put a hull between the crew and trouble, not a way to win a pursuit.
+**At the table:** the orbiter is Farrow's toy and the crew's only real answer to a chase. He flies it while Akio takes the main hull's stick (Pilot (spacecraft) 3), and it is fast enough to be useful but too lightly armed to be tempting. It cannot outrun a Fighting Launch (Thrust 5), so its value in Chapter 4 is as a decoy and a way to put a hull between the crew and trouble, not a way to win a pursuit.
 
 ### B.2.3: What Was Corrected From the Original Star Bird Write-Up
 
@@ -158,4 +158,4 @@ Bought secondhand, badly maintained, and crewed well past its design capacity, t
 
 ---
 
-*Last updated: 2026-10-07*
+*Last updated: 2026-12-31*
