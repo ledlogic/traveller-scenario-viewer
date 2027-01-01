@@ -94,7 +94,7 @@ Per CRB:48-49: ageing effects begin when a Traveller reaches 34 years of age, at
 | Prisoner career: special forced-entry career, Parole Threshold mechanic in place of normal Advancement for leaving it | CRB:56-57 |
 | Wei's pattern of acting alone on his own authority, unofficial information channels, personal exposure and risk | OA:App K §K.2-K.3 |
 | Baldwin Wei's mission to Terra, days 171 to 174 of IY1111, at age 31, and his move to the Solomani Rim Desk because of his report | TNG:§1.3, §6.6, §D.5 |
-| Baldwin Wei aged to 62 in IY1142 (born IY1080; 37 at Ashfall), "special consultant" status | Original to this project | Extrapolated from the Appendix K stat block; not drawn from any sourcebook |
+| Baldwin Wei aged to 62 in IY1142 (born IY1080; 37 at Ashfall), "special consultant" status, and the android who replaced him at 54 | Original to this project | Extrapolated from the Appendix K stat block; not drawn from any sourcebook |
 | Rosa Delacroix as native-born resident of Alizarin, explaining the crew's retirement location | Original to this project | Built to connect the real Rimward Gap/Alizarin setting data (above) to the scenario's premise |
 | The Halo facility, its TMI tenancy, and the "one last mission" plot | Original to this project | Not drawn from any sourcebook; built to give the Rushorin/Aristotle thread from *Operation Ashfall* a payoff |
 | Dr. Rushorin's survival past 1106, Subject 1106, TMI's exploitation of his consciousness-mapping research, and the Burn Protocol resolution | Original to this project | Not drawn from any sourcebook; built to close the Rushorin/Aristotle/Thinking Machines Incorporated thread first opened in OA:App K |
@@ -111,6 +111,8 @@ Per CRB:48-49: ageing effects begin when a Traveller reaches 34 years of age, at
 | Long Blade (TL1, 3D, Cr200; TL3, 3D+2, Cr300), Accelerator Rifle (TL9, 3D, Zero-G, Cr900), Weapon Implant with an Autopistol (TL10, Cr12,000; shielded from scanners of TL12 and lower), Natural-looking option (TL10, +25% of the augment, DM+2 to Deception to hide it) | CSC:135, CSC:145, CSC:57, CSC:49 |
 | Protec Suit: Protection +4, TL9, 1kg, Cr500; turns melee weapons and softens small arms fire | CSC:12 (Armour table) |
 | A Traveller can normally sell an undamaged item for half its purchase price | CRB:97 |
+| Body Double: Hits 20, Walker, 5m, TL15, MCr1.8, Armour +6, Very Advanced brain (INT 11), 864 hours, voder speaker, detection checks; used for the android Wei with his skills added and the self-destruct removed | RH:229 |
+| Android grades, Very Advanced brains, and ion damage to robots | RH:86-87, RH:65, RH:106 |
 | Shadow Security Robot: Hits 21, Walker, 9m, TL12, Cr300,000, Armour +13, Advanced brain (INT 9), reused as-is from the pre-generated design | RH:139 |
 | Autopistol, TL5, Range 10m, 3D−3, 15-round magazine | CSC:142 (Weapon table) |
 | Advanced Combat Rifle, TL10, Range 450m, 3D, 3kg, Cr1,000, 40-round magazine (Cr15), Auto 3, Scope | CR22:126 (Slug Throwers table) |
@@ -131,4 +133,4 @@ Per CRB:48-49: ageing effects begin when a Traveller reaches 34 years of age, at
 
 ---
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*

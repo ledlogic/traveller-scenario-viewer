@@ -83,7 +83,7 @@ Same chassis, same Slot cost (zero), same everything structural. **The only thin
 
 Designed to blend into any environment and open with a first shot from ambush before closing to melee with sharpened manipulators, intelligent enough to retreat and strike again later if the odds turn against it, and to alert the rest of the facility if it does. Camouflage and stealth grant DM–4 versus visual detection and DM–3 versus electronic, auditory, and olfactory detection (RH:139).
 
-**Referee note:** this is a genuinely dangerous single opponent, not a mook. Play it per its own programming: first shot from concealment, then melee, then a real tactical retreat rather than a fight to the death if it's losing. It should feel like a completely different category of threat from the Line Servitors upstairs, because on paper it is.
+**Referee note:** this is a genuinely dangerous single opponent, not a mook. It asks for its access code before it does anything else (Chapter 5, §5.4). If that goes wrong, play it per its own programming: first shot from concealment, then melee, then a real tactical retreat rather than a fight to the death if it's losing. It should feel like a completely different category of threat from the Line Servitors upstairs, because on paper it is.
 
 ---
 
@@ -105,4 +105,4 @@ The Robot Handbook gives robots a **Size number**, not dimensions in metres. Siz
 
 ---
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*

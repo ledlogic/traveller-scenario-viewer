@@ -7,14 +7,102 @@
 
 ## C.1: BALDWIN WEI (2026-10-06 UPDATE: AGE 62, IY1142)
 
-![Baldwin Wei](img/wei-03.webp)
+![The man at the door, IY1142](img/wei-03.webp)
+*The man at the door, IY1142. He looks exactly as Wei did at 54.*
+
 **Special Consultant, SolSec Directorate · Formerly Solomani Rim Desk**
 
 *"I told them, in 1106, that we don't allow anything to be lost. Nobody believed a twenty-six-year-old field agent then either."*
 
 *"I'm all right if this is my last mission. After Terra non gratis, I didn't know what to do any more. That was the peak. This is... something after that."*
 
-Wei's full career file, his 1106 field record, his authorization of Operation Ashfall at 37, and his complicated, half-official information channel to the High Council, is documented in *Operation Ashfall*, Appendix K, §K.2. Everything there still stands. What follows is 25 years further on: the same man, considerably greyer, still not entirely willing to let a case stay closed.
+**This is not Baldwin Wei.** The man at the door is an android, a custom body double. Wei had him made, programmed him as his replacement, and slipped away into hiding, or retirement, or both. That was eight years ago, when the Directorate moved "Wei" to the consultant's desk. Nobody there noticed the change. The android knows exactly what he is, because Wei trained him in person, face to face, for weeks. You can't mistake yourself for a man who is sitting across the table correcting your handshake. He will not say so unless he is caught or cornered. The crew knows him as Wei, and so does the rest of this document.
+
+**What he tells people.** His voice has a slight harmonic to it, two notes where there should be one, like a voice through a vocoder. He says that he had throat cancer, and that this is what the surgeons left him. He walks a little too evenly, and says that he had his pelvis replaced: "When both hips were coming due, I decided to do the full lower body." Both stories are sad, dull and hard to ask about, which is why he uses them.
+
+**What is exactly right.** Wei taught him the performance, and it is perfect.
+- **To intimidate,** he runs one hand slowly back through his gelled hair, and says nothing until it is done.
+- **To persuade,** he takes off his sunglasses, folds them, and drops his voice until people lean in.
+
+**What is off.** Wei never thought to teach him the small things. Let the table see one of these in each scene, and never point at it.
+
+| Where | What they might notice |
+|---|---|
+| **At the door** (Chapter 3, §3.1) | It is ten below. Everybody's breath hangs white in the doorway except his |
+| **Shaking hands, or a kiss on the cheek** | The grip is correct and lasts a second too long. He holds still for a kiss, like a man being measured for a suit |
+| **Rosa's noodles** | He lifts them, studies them, and moves them around the bowl. Chewing gum goes into his mouth and is never chewed |
+| **The cigarette** | He says that he quit. He holds it like a pen, and has never once asked for a light |
+| **On the ship** (Chapter 4) | His bunk is never slept in. Something in his cabin draws power every night, and Yatika can see it on her board |
+| **The gun** | He never angles it or leans into it. His arm comes up dead level and stops, and the recoil doesn't move him |
+| **In a vacc suit** (Chapter 5, §5.1) | The air gauge has not moved |
+
+**Working it out.** The book sets this at Very Difficult (12+) Investigate, 1D minutes, using INT, or Difficult (10+) for somebody who knew the original well (RH:229). That is anybody in this crew. As a ruling, give DM+1 for each thing in the table that the player has noticed, and if a player simply says it out loud, they are right, with no roll. A medical exam settles it at once (RH:229), so he never lets Akio finish one: "My doctors have done enough."
+
+**What he is.** A Body Double (RH:229), an Advanced android, which passes for human unless he is scanned (RH:87). His voice comes from a voder speaker, which is on the printed options list.
+
+| | What he shows | What he is |
+|---|---|---|
+| **Damage** | STR 7, DEX 11, END 8 | Hits 20, Armour +6. Use these whenever he is hurt. Anyone who treats the wound knows at once |
+| **Brain** | INT 10 | Very Advanced, INT 11. It is, "not conscious but appears to be so," and believes that it is (RH:65) |
+| **Skills** | As listed below | The same. A double doesn't come with its original's skills (RH:229), so Wei paid for more brain |
+| **Endurance** | Says he sleeps badly | 864 hours, which is 36 days. The round trip is longer than that, so he has to recharge on the ship |
+| **Self-destruct** | | Standard on this model (12D, Blast 5). He cut it out himself, badly. See below |
+
+**Who built him.** **Thinking Machines Incorporated.** Nobody else could do the work, so the real Wei went to the one company he had spent his life warning people about, and ordered it under another name. The android has never been sure that TMI didn't know who the customer was. He knows who made him, and it is the one thing about Halo that he has held back.
+
+**The hole in his side.** TMI's doubles are built with a charge inside them, and somebody at TMI held the trigger. So one night, with a mirror and a kitchen's worth of tools, he took it out. He isn't an engineer, and it shows. The skin healed over, but the cavity underneath didn't. Any medical or security scanner can find it: Akio's Medikit, the dock at Krypton, a sensor held close. A scan shows at once that he is an android (RH:87). These checks, which are rulings, show the rest.
+
+| Check | What it tells them | Who is good at it |
+|---|---|---|
+| **Average (8+) Electronics (sensors), INT, 1D minutes** | There is a fist-sized empty space under his ribs, with cut mountings and torn wiring | Akio, or Rosa |
+| **Routine (6+) Explosives, EDU** | The space is the shape of a shaped charge and its detonator. He was a bomb, and now he isn't | Rosa, at a glance |
+| **Average (8+) Mechanic, INT** | The cuts come from the front, at a bad angle, with the wrong tools. He did this to himself | Yatika, Hendrik, Rosa, Antonella or Desmond |
+| **Difficult (10+) Electronics (sensors), INT** | One bracket still has its part number, and under it, *TMI* | Akio, or Rosa |
+
+If the sensors check fails, they see that something is missing, and can't say what. That is worse.
+
+**Reasons not to trust him.** Once the crew knows what he is, let them be afraid of him for a while.
+
+| What they find | What it looks like | The truth |
+|---|---|---|
+| **TMI's mark inside him** | He belongs to the people they are going to rob | He does not, and he cut out the part that said so |
+| **The hole** | He carried a bomb, and it could be anywhere now. On the ship, for instance | He dropped it down a mine shaft years ago |
+| **He knew that TMI would "process" the Annex within the month** | How could he know their schedule? | The same signal told him. He can show them, and it takes Average (8+) Electronics (comms) to confirm it |
+| **The van** (Chapter 3, §3.4), if it was the TMI cleaners | TMI knew where he would be | They followed the signal, not him |
+| **He asked for a toolkit, a radiation counter and people who don't officially exist** | It is exactly what you would want if nobody was meant to come back | It is exactly what you would want if you were worried about them |
+
+Antonella can try to read him, with Difficult (10+) Investigate or Deception using INT. On a success he is telling the truth, and he is frightened. On a failure she gets nothing at all, no tells, no tension, only a face, and that is frightening too.
+
+**Ion weapons.** Ion damage shuts a robot's brain down for that many rounds, and armour doesn't help (RH:106). The Pulse Carbines in the vault locker will do this to him if he is caught within the blast (Chapter 6, §6.2).
+
+**Whose mission is this?** The old signal came to Wei's desk, and the android was sitting at it. He recognised the company that made him. He did not report it, and he did not try to find the real Wei. Nobody has ordered him to do any of this. There are three ways to read it, and the crew may argue for all of them.
+
+| Reading | What supports it |
+|---|---|
+| **It is Baldwin Wei's mission.** He built a replacement to finish what he couldn't | Aristotle is the case he never let go. He could have left instructions |
+| **It is the android's own.** He grew up on Wei's stories, and wants to be in one. He also wants to see where he came from, and put a stop to it | A Very Advanced brain can develop interests its maker never gave it (RH:65). Nobody told him to come |
+| **He can't tell the difference** | He has Wei's memories, and the wanting may have come with them |
+
+**Play the second unless the table finds something better.** Terra non gratis was the real Wei's peak, and the android only ever heard about it. "This is... something after that," is the first thing in his life that belongs to him.
+
+**If they ask him straight out.** He takes off the sunglasses, and this time he doesn't lower his voice. The harmonic is very clear.
+
+> "He told me all of it. Terra, the Rim Desk, the six of you. He told it so well that I missed you, and we had never met. Then the signal came in, and he wasn't there to answer it, and I was. Nobody sent me. I want that understood. Nobody sent me."
+
+- **If they ask where the real Wei is:** *"He slept in, one morning, somewhere else. I think he was tired. I didn't look for him, and I don't think he would like it if you did."*
+- **If they ask whether he lied to them:** *"About my throat. Not about Halo."*
+- **If they ask who built him:** he runs a hand back through his hair, and it doesn't intimidate anybody. *"Thinking Machines. I was going to tell you on the way home."*
+- **If they ask about the hole in his side:** *"They could have switched me off from a desk. I didn't care for that."*
+- **If they ask what they should call him:** he has to think about it. *"Baldwin is fine. He isn't using it."*
+
+He doesn't turn on them, and he has no hidden orders. Everything he told them about Halo is true. What he left out is who made him.
+
+---
+
+![Baldwin Wei at 37, IY1117](img/wei-1117.webp)
+*The real Baldwin Wei at 37, in the year of Operation Ashfall, IY1117.*
+
+**On paper: the real Baldwin Wei.** Wei's full career file, his 1106 field record, his authorization of Operation Ashfall at 37, and his complicated, half-official information channel to the High Council, is documented in *Operation Ashfall*, Appendix K, §K.2. Everything there still stands, and all of it happened to the real man. What follows is his record 25 years further on, which is the record the android was built to match.
 
 **Career-Prime Characteristics (age 30, IY1110, from the *Signal GK* record; unchanged through 1117 in *Operation Ashfall*, Appendix K):** STR 8 (+0) · DEX 11 (+1) · END 9 (+1) · INT 10 (+1) · EDU 9 (+1) · SOC 8 (+0)
 
@@ -24,7 +112,7 @@ Wei's full career file, his 1106 field record, his authorization of Operation As
 
 **Current Characteristics (age 62, IY1142):** STR 7 (+0) · DEX 11 (+1) · END 8 (+0) · INT 10 (+1) · EDU 9 (+1) · SOC 8 (+0)
 
-**Referee note, why this matters:** hold this stat block up next to Chapter 2's roster. Wei aged gently because he spent thirty-two years mostly not in the field. The six people he's asking for a favour aged the way they did *because* they didn't. He knows this. It is a large part of why this was such a hard ask for him to make, and it should colour every scene he's in. He has also made his peace with not coming back from this one (Chapter 3, §3.3). It makes him calm, not reckless: he will not throw himself away, and he will not let anyone else go in his place.
+**Referee note, why this matters:** hold this stat block up next to Chapter 2's roster. The last check that cost Wei anything was at age 54, eight years ago. Nothing has changed since, because that is when the android took his place. Anyone who last saw Wei at 54 will think that he looks exactly the same. The six people he's asking for a favour have aged, and he hasn't. He knows this, and it should colour every scene he's in. He has also made his peace with not coming back from this one (Chapter 3, §3.3). It makes him calm, not reckless: he will not throw himself away, and he will not let anyone else go in his place.
 
 **Skills (1142):** Admin 3 · Advocate 2 · Diplomat 1 *(new; three decades of persuasion instead of command has left its mark)* · Drive 0 · Drive (grav vehicle) 2 · Electronics 0 · Electronics (comms) 1 · Electronics (computers) 2 · Gun Combat 0 · Gun Combat (slug) 2 · Investigate 2 · Jack of all Trades 2 · Leadership 4 · Pilot 0 · Pilot (small craft) 2 · Tactics 0 · Tactics (military) 1
 
@@ -53,11 +141,11 @@ Wei's full career file, his 1106 field record, his authorization of Operation As
 
 *The first column is his original Signal GK record, taken verbatim: Agent Baldwin Wei, UPP 8B9A98, age 30, 4 terms, Cr100,000; Leader-2, Computer-2, Pilot-2, SMG-2, Electronics-2, Tactics-1, Grav Vehicle-2, Jack-of-all-Trades-2. The MgT2e specialties for Computer (computers), Pilot (small craft), SMG (Gun Combat, slug), Tactics (military) and Grav Vehicle (Drive, grav vehicle) follow OA:App K §K.2. The 1117 column is also from OA:App K §K.2. **Open item:** the record's separate Electronics-2 was dropped when OA converted it, so the specialty is unrecorded here and should carry through to the 1117 and 1142 columns once chosen. Four skills rose a level between 1117 and 1142 (Admin, Advocate, Investigate, Leadership), twenty-five years of coordinating from a desk. The desk skills (Admin, Advocate, Investigate) were all added after he left field work, and nothing on file dates them more precisely than that.*
 
-**Equipment:** A long dark coat and a grey hat he has worn on every job for forty years. A pack of cigarettes he quit twenty years ago and still carries, and holds unlit when he is nervous. A plain, unremarkable cane he genuinely needs now, not just for cover. A Snub Pistol (TL8, Range 5m, 3D–3, 6-round magazine, Zero-G trait; CSC:144) he is not currently licensed to carry and carries anyway. A secure comm unit, one generation newer than the one in *Operation Ashfall*. A Basic Vacc Suit borrowed from *Terminal Leave*'s spares (TL8, Protection +4, Rad 15, 28kg, requires Vacc Suit 1; CSC:28): he has no Vacc Suit skill, so he is at DM–1 on all checks while wearing it (DM–3, eased by Jack of all Trades 2). Reading glasses. A single hardcopy photograph, decades old, that he does not show anyone and does not need to be asked about twice.
+**Equipment:** A long dark coat and a grey hat he has worn on every job for forty years. A pack of cigarettes that he says he quit twenty years ago, and holds unlit when he thinks a nervous man would. A plain, unremarkable cane that he doesn't need, and carries because of the story about his hips. A Snub Pistol (TL8, Range 5m, 3D–3, 6-round magazine, Zero-G trait; CSC:144) he is not currently licensed to carry and carries anyway. A secure comm unit, one generation newer than the one in *Operation Ashfall*. A Basic Vacc Suit borrowed from *Terminal Leave*'s spares (TL8, Protection +4, Rad 15, 28kg, requires Vacc Suit 1; CSC:28): he has no Vacc Suit skill, so he is at DM–1 on all checks while wearing it (DM–3, eased by Jack of all Trades 2). Sunglasses, worn indoors as well. Hair gel. A single hardcopy photograph, decades old, that he does not show anyone and does not need to be asked about twice.
 
-**The tune.** Wei hums when he is reading or waiting: the opening of Satie's *Gymnopédie No. 1*, slow, under his breath, always stopping at the same place. He does not know he is doing it. If somebody asks what it is, he has to think, and then says that he doesn't know where he picked it up. He picked it up in 1106, on the Rushorin case. Subject 1106 knows the rest of it (Chapter 6, §6.4).
+**The tune.** Wei hums when he is reading or waiting: the opening of Satie's *Gymnopédie No. 1*, slow, under his breath, always stopping at the same place. He does not know he is doing it. If somebody asks what it is, he has to think, and then says that he doesn't know where he picked it up. The real Wei picked it up in 1106, on the Rushorin case, and always stopped at the same place. It went into the android with everything else, and nobody mentioned it to him. Subject 1106 knows the rest of it (Chapter 6, §6.4).
 
-**If somebody asks about Terra non gratis.** It was the summer of IY1111, days 171 to 174, and Wei was 31. He took six agents to Terra on his own authority, because every report said the homeworld was ready to come home. They went to look, and it wasn't. He sent the one word that stood everybody down, and wrote the first true report anybody had sent from Terra in eight years. It got him the Rim Desk, partly as a reward and partly to keep him indoors (*Terra non gratis*, §1.3, §6.6). This assumes that the mission ended in FALLOW.
+**If somebody asks about Terra non gratis.** He tells it as his own, and he has every detail, but it happened to the real Wei. It was the summer of IY1111, days 171 to 174, and Wei was 31. He took six agents to Terra on his own authority, because every report said the homeworld was ready to come home. They went to look, and it wasn't. He sent the one word that stood everybody down, and wrote the first true report anybody had sent from Terra in eight years. It got him the Rim Desk, partly as a reward and partly to keep him indoors (*Terra non gratis*, §1.3, §6.6). This assumes that the mission ended in FALLOW.
 
 That is why he calls it the peak. It wasn't a triumph. It was the one time he went and looked for himself, believed what he saw, and told the truth about it, and he has spent the thirty-one years since behind a desk.
 
@@ -68,7 +156,7 @@ That is why he calls it the peak. It wasn't a triumph. It was the one time he we
 
 He says no more than that. Some of the table may play *Terra non gratis* one day, and what the agents found, and what the words on the wall really mean, belong to them.
 
-**Neural.AI image prompt:** A lean, silver-haired man in his early 60s, deeply lined face, still sharp-eyed despite his age, wearing a long, plain, unmarked coat and a grey hat, an unlit cigarette between two fingers. Leaning on a cane that is clearly load-bearing rather than decorative, standing very upright anyway out of old habit. Seated or standing at the edge of a cluttered, dimly lit room, data terminals, paper files, the same "reads too many reports, trusts very few of them" alertness from his younger self, now tempered with visible fatigue. Photorealistic, science fiction character portrait, no text, no logos.
+**Neural.AI image prompt:** A lean man in his early 60s, greying hair gelled neatly back, deeply lined face, skin very slightly too even, sharp-eyed, dark sunglasses folded in one hand, wearing a long, plain, unmarked coat and a grey hat, an unlit cigarette between two fingers. Holding a plain cane that he isn't leaning on, standing very upright and perfectly still. Seated or standing at the edge of a cluttered, dimly lit room, data terminals, paper files, the same "reads too many reports, trusts very few of them" alertness from his younger self, now tempered with visible fatigue. Photorealistic, science fiction character portrait, no text, no logos.
 
 ---
 
@@ -244,4 +332,4 @@ TL10 is why Tavish's crew carries TL10 gear: it is the best a Sionnach workshop 
 
 ---
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*

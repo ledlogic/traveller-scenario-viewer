@@ -49,6 +49,8 @@ On a normal jump the Astrogation roll is the bottleneck, so Yatika should naviga
 
 Each jump takes 148 + 6D hours in jumpspace, roughly a week, and after an accurate jump she arrives close to the target world, on or just outside its 100-diameter limit (CRB:157). The processor refines 40 tons a day (Appendix B). The gas giant figure assumes a 100,000 km diameter, which the sourcebook does not give. Alizarin takes so long because she is a moon (Chapter 1, §1.3), and the jump point is 48.6 million km out.
 
+**Three weeks with Wei.** The crossing is where they have time to notice. He never complains about the food and never finishes it. His bunk is always made. Every night, something in his cabin draws power, and it shows on Yatika's board: he can run for 36 days, the round trip is longer, and he has to recharge (Appendix C, §C.1). Use one of these each week, in passing, while something else is going on.
+
 The referee doesn't need to run every jump in real time. Suggested structure for a 4-hour slot:
 
 1. **Departure and Krypton (§4.2).** Skip ahead, or play the packing and departure scene here if the table wants a slower opening (a good place for banter, last-minute doubts, and Wei seeing them off if he's travelling separately). Krypton is a Confederation naval base: they pass through as a civilian trader and leave with full tanks.
@@ -78,7 +80,7 @@ It is also the last place on this run that is theirs. Akio was born here (Chapte
 
 **Skimming is the better answer, and the one the crew will want.** *Terminal Leave* is streamlined, so her scoops are built in, and the procedure and the Pilot check are the same as at Bajavanang (§4.3). Their paper cover (Appendix B) is a tramp hauling agricultural goods around the Rimward Gap, so a token cargo of Alizarin produce and a story about a trade run to Bajavanang is ordinary, and it keeps Halo out of every record.
 
-**Papers, please.** If they dock, their papers are checked. On a first approach the referee rolls 2D, and the crew is checked on a result equal to or under the Law Level (CR22:256). At Law Level C, which is 12, that is every time. An Admin or Streetwise check settles it, Average (8+) as a ruling, and Antonella has the best Admin aboard. Failure means an investigation: the ship is searched, and questions are asked.
+**Papers, please.** If they dock, their papers are checked. On a first approach the referee rolls 2D, and the crew is checked on a result equal to or under the Law Level (CR22:256). At Law Level C, which is 12, that is every time. An Admin or Streetwise check settles it, Average (8+) as a ruling, and Antonella has the best Admin aboard. Failure means an investigation: the ship is searched, and questions are asked. If the crew is scanned, the scanner shows what Wei is, and that something was cut out of him (RH:87; Appendix C, §C.1), on a Solomani world, in front of the Home Forces. He will do a great deal to stay aboard the ship at Krypton, and he will say that it's his hips.
 
 **What they might encounter.** Roll 1D for whichever they chose.
 
@@ -166,4 +168,4 @@ Whatever happens, *Terminal Leave* finishes refueling and jumps on to Halo. They
 
 ---
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*

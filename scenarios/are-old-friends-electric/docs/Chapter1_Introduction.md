@@ -32,6 +32,8 @@ Baldwin Wei has not, quite. At 62, he no longer runs the Solomani Rim Desk. He w
 
 He is about to ask his last one for one more favour. It is a cold account, closed for so long that nobody now on his old desk was there when it was opened, and he does not have the time to explain it to every new face in SolSec. He needs people who already know why it matters, old friends who will see the urgency in his face and get it done.
 
+**The secret.** The man at the door is not Baldwin Wei. He is an android that Wei had made to replace him, and the real Wei walked away eight years ago. The company that built him is Thinking Machines Incorporated, the same TMI that runs the Annex on Halo. He knows that, and he hasn't mentioned it. The crew doesn't know, and nothing on their sheets says so. What he tells them about the mission is true. Whose mission it is, Wei's or the android's own, is the question under the whole scenario. What gives him away, what he says if he is caught, and his real statistics are in Appendix C, §C.1.
+
 ---
 
 ## 1.3: WHERE THEY LIVE: ALIZARIN
@@ -87,10 +89,10 @@ Hand out the characters in this order.
 | **4** | 2, or 3 for a hard fight | It can be called off | 2 |
 | **3** | 2 | It can be called off | 1 |
 
-**Calling it off.** With four players or fewer, a straight fight with the Shadow Security Robot is usually lost. Put its access code in Rushorin's personnel file on Level 1, or let Akio's old signals decoder do it with a Difficult (10+) Electronics (comms) check.
+**Calling it off.** With four players or fewer, a straight fight with the Shadow Security Robot is usually lost. The crew can give it the access code, which is in Rushorin's personnel file on Level 1, or ask it for a reminder and answer a physics question, which is Yatika's field (Chapter 5, §5.4). Or let Akio's old signals decoder do it with a Difficult (10+) Electronics (comms) check.
 
 ---
 
 *The scenario's title, and the mood of lonely people answering a door they'd rather not open, borrow from Tubeway Army's 1979 single "Are 'Friends' Electric?" No lyrics are reproduced here.*
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*
