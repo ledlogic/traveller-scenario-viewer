@@ -489,6 +489,7 @@ get '/' do
       </footer>
     </div>
     <script src="/app.js"></script>
+	<script src="/index-sort.js"></script>
     </body>
     </html>
   HTML
