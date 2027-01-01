@@ -3,7 +3,7 @@
 
 **Setting:** Alizarin, Albadawi Subsector, Solomani Rim: Confederation soil stranded inside Imperial territory
 **Era:** Imperial Year **1142**, twenty-five years after *Operation Ashfall*. The border has held for a generation. Not every old wound has.
-**Players:** 6 (fixed pregen roster) | **Duration:** 4 hours | **Structure:** Three Acts
+**Players:** 6 (fixed pregen roster; 3 to 5 also works, §1.8) | **Duration:** 4 hours | **Structure:** Three Acts
 **Player Roles:** Six retired Solomani Confederation veterans, called back for one deniable job
 **Classification:** *If this goes wrong, Baldwin Wei retires again, quietly and permanently. None of the other six were ever un-retired to begin with.*
 
@@ -43,15 +43,38 @@ He is about to ask his last one for one more favour. It is a cold account, close
 
 In practice: a pocket of home soil, tucked in behind Imperial lines, that nobody on either side particularly patrols. It's exactly the kind of place an old intelligence hand retires to, not because it's glamorous (it isn't; Alizarin's a pleasant, unremarkable garden world doing pleasant, unremarkable garden-world things), but because nobody looking for Confederation veterans thinks to look inside what is, on every strategic map, "Imperial territory." Rosa Delacroix (Chapter 2, §2.6) was born there, came home in 1126 after thirty-two years of service, and the other five followed her one at a time over the next five years. *Terminal Leave* does not sit at the downport: she is berthed on a reinforced rooftop platform above a garage in the commercial district, a short and awkward drive from the Cottages.
 
+**The Pilgham Cluster.** Alizarin and Krypton are the coreward end of the **Pilgham Cluster**, a small chain of Confederation worlds that runs down into Jardin. Everything the crew thinks of as the neighbourhood is in it. Everything on the far side of the Rimward Gap is not.
+
+**The world itself.** Alizarin is a moon. It circles its planet every 20 hours and always keeps the same face towards it, so a day here is 20 hours long, and from the near side the planet never rises or sets. It hangs in one place in the sky, night and day, waxing and waning. Gravity is 0.58G, which is kind to old knees.
+
+![The Cottages' hex on the world map of Alizarin, beside the city](img/alizarin-cottages-hex.png)
+*Hexes are about 1,000 km across. The Cottages are on the western edge of hex (9, +3), against the city in (7, +3). The main starport is on the northern ice cap, at (12, +6).*
+
+**Where they are.** The Cottages are the last suburb of a mountain city, on the near side, with farmland beyond them and then the ocean. The main starport is about 3,000 km away on the ice, where it is -33°C all winter, so most people come and go through the city's own modest downport.
+
+| Season | Day | Night |
+|---|---|---|
+| **Winter** | 2°C | -13°C |
+| **Spring and autumn** | 14°C | -1°C |
+| **Summer** | 21°C | 6°C |
+
 **The Cottages.** The crew lives in a cluster of space-age cottages, all smooth pale curves and round windows, joined to one another by a series of smooth stone trails. Around them there is very little: a few hardy shrubs, some raked gravel, and a great deal of bare ground where a brochure once promised gardens. It is either a retirement community for people without much status, or one where profit decides how much beauty the residents are allowed. Nobody living there is sure which, and management does not answer the question. Hendrik says it amounts to the same thing. The handful of fenced garden plots are the only real green in the place, which is why they are given out by lottery and why nobody ever gives one up.
 
 ---
 
 ## 1.4: ARE FRIENDS AT THE DOOR?
 
-Wei doesn't call ahead. He arrives at Alizarin's modest downport on a scheduled liner, travelling on a civilian identity that hasn't been used in a decade, and walks the last two kilometres to the Cottages because he no longer entirely trusts hired transport with what he's carrying. He is, by his own admission, not the man he was at 37 (OA:App K §K.2); full updated characteristics and skills for the man he is now are in Appendix C, §C.1. What hasn't changed is the instinct: he found something, he didn't take it up the chain, and now he needs people he trusts more than he trusts procedure.
+**When it is.** Late winter at the Cottages, just above freezing by day and -13°C at night, with nothing growing yet. By the Imperial calendar:
 
-**Read-aloud, if the table wants a cold open.** It is evening at the Cottages, all six of you are in Rosa's front room because hers is the one that is usually warm, and the heating has failed again. Somebody is arguing about the thermostat when there are footsteps on the stone trail outside, and then the knock comes: three slow raps, the kind nobody on Alizarin uses. Through the frosted glass of the front door there is a tall shape in a long dark coat and a hat the colour of old ash, an unlit cigarette held between two fingers. For one second, whoever reaches the door is sure they know that silhouette from another life. Then the door opens, and it is only an old man, tired and a little embarrassed, who says, "I wouldn't ask if I had anyone else."
+| Event | Date |
+|---|---|
+| Wei knocks | 040-1142 |
+| The crew reaches the vault, if nothing goes wrong | 064-1142 |
+| TMI's deadline | 068-1142 |
+
+Wei doesn't call ahead. He arrives at the main starport on a scheduled liner and takes a local flight down to the city's modest downport, travelling on a civilian identity that hasn't been used in a decade, and walks the last two kilometres to the Cottages because he no longer entirely trusts hired transport with what he's carrying. He is, by his own admission, not the man he was at 37 (OA:App K §K.2); full updated characteristics and skills for the man he is now are in Appendix C, §C.1. What hasn't changed is the instinct: he found something, he didn't take it up the chain, and now he needs people he trusts more than he trusts procedure.
+
+**Read-aloud, if the table wants a cold open.** It is a late-winter evening at the Cottages. It is ten below outside, and the planet hangs where it always hangs, above the rooftops. All six of you are in Rosa's front room because hers is the one that is usually warm, and the heating has failed again. Somebody is arguing about the thermostat when there are footsteps on the stone trail outside, and then the knock comes: three slow raps, the kind nobody on Alizarin uses. Through the frosted glass of the front door there is a tall shape in a long dark coat and a hat the colour of old ash, an unlit cigarette held between two fingers. For one second, whoever reaches the door is sure they know that silhouette from another life. Then the door opens, and it is only an old man, tired and a little embarrassed, who says, "I wouldn't ask if I had anyone else."
 
 **What he found:** a fragment of a decades-dormant SolSec dead-drop protocol, the kind that predates most currently-serving officers' careers, activating out of a mothballed research annex on **Halo** (Chapter 1, §1.5), deep in Imperial Albadawi. TMI's own paperwork calls the place the **Parkside Annex**, a name chosen decades ago for the same reason "Parkside" always gets chosen: it sounds like nothing at all. The protocol traces back to Rushorin. To Aristotle. To Thinking Machines Incorporated, the same corporation Wei flagged in 1106 as quietly absorbing Rushorin's cybernetics research for the Third Imperium's benefit.
 
@@ -73,7 +96,7 @@ He needs six people who officially don't exist anymore. He knows exactly six.
 
 ## 1.6: ARE FRIENDS ON BOARD?
 
-Wei doesn't get a hero's welcome. He gets six people who are annoyed he tracked down their address, more annoyed that he's clearly not sleeping, and *most* annoyed that he's right about needing them. Play the recruitment scene for what it actually is: not excitement, but a group of old friends recognising, all at once, that the alternative to going is watching Wei go alone and die of it. Rosa is the one who says yes first, mostly to shut everyone else up, and then asks quietly who is going to water her plot, and tells them to keep the fence locked. Akio Komatsubara makes Wei sit down and takes his pulse before agreeing to anything. Nobody asks whether they're too old for this. They ask whether the ship still starts on the first try.
+Wei doesn't get a hero's welcome. He gets six people who are annoyed he tracked down their address, more annoyed that he's clearly not sleeping, and *most* annoyed that he's right about needing them. Play the recruitment scene for what it actually is: not excitement, but a group of old friends recognising, all at once, that the alternative to going is watching Wei go alone and die of it. Rosa is the one who says yes first, mostly to shut everyone else up, and then asks quietly who is going to water her plot, because planting time is only weeks away, and tells them to keep the fence locked. Akio Komatsubara makes Wei sit down and takes his pulse before agreeing to anything. Nobody asks whether they're too old for this. They ask whether the ship still starts on the first try.
 
 **Wei's last one.** At some point somebody asks Wei what he will do afterwards. He takes longer over it than he should. "I'm all right if this is my last mission," he says. "After Terra non gratis, I didn't know what to do any more. That was the peak. This is... something after that." Play it quietly, and as a plain fact rather than a plea. He isn't asking to be talked out of it, and these six are the only people he would say it to. Somebody will ask what Terra non gratis was: his answer is in Appendix C, §C.1.
 
@@ -128,6 +151,35 @@ If the table wants a prologue before Act One, it opens on a failed plan. Wei, wh
 | Structure / Hull | Structure 4 | Hull 14 |
 | Cost | MCr2.43, Directorate property | Collector's price, about Cr20,000 (a ruling) |
 | Notes | VTOL, can reach orbit; Camouflage (Recon DM−4) lets it blend into a neighbourhood | Speed, range and hull changes are rulings, not printed rules |
+
+---
+
+## 1.8: FEWER THAN SIX PLAYERS
+
+Hand out the characters in this order.
+
+| Priority | Character | What the story loses without them |
+|---|---|---|
+| 1 | **Antonella** | Tavish Renner is her courier's grandson. Without her that scene is only a toll booth. She also does the talking |
+| 2 | **Akio** | The best hand at the launch panel and the destruct control, the medic, and a good pilot |
+| 3 | **Hendrik** | The ship's gunner, the best shot, and the one who recognises Tavish's face |
+| 4 | **Yatika** | The astrogator and engineer, and the backup at the destruct control |
+| 5 | **Rosa** | A strong fighter and the explosives, but no scene depends on her |
+| 6 | **Desmond** | The best pilot, with little to do once the ship lands |
+
+**The others still come along.** Whoever is not being played is a non-player character. They stay with the ship and hold the airlock, so the crew always has a way out. Give Desmond's Geiger Counter and Yatika's Electronic Tool Set to somebody who is going inside.
+
+**Flying with three.** Akio takes the helm with Pilot (spacecraft) 3. Hendrik can plot the jumps: Astrogation 1 and EDU DM+1 give him the same total as Yatika. If Desmond and Yatika are aboard as non-player characters, let them do it.
+
+**Scale the opposition.** Wei fights beside the crew in all of these.
+
+| Players | Line Servitors converted on Level 2 | Shadow Security Robot | Proxies in the vault |
+|---|---|---|---|
+| **5 or 6** | 3 or 4 | As written | 3 |
+| **4** | 2, or 3 for a hard fight | It can be called off | 2 |
+| **3** | 2 | It can be called off | 1 |
+
+**Calling it off.** With four players or fewer, a straight fight with the Shadow Security Robot is usually lost. Put its access code in Rushorin's personnel file on Level 1, or let Akio's old signals decoder do it with a Difficult (10+) Electronics (comms) check.
 
 ---
 

@@ -44,10 +44,10 @@ On a normal jump the Astrogation roll is the bottleneck, so Yatika should naviga
 |---|---|---|---|
 | Fuel burned on the next jump | 20 tons | 60 tons | 60 tons |
 | Fuel to take on first | none (bought refined) | 20 tons to top off, 17 at minimum: 10 to 12 hours of processing | 60 tons: 36 hours of processing |
-| Clear the mainworld's 100 diameters at Thrust 3 from rest | 2.05 hours | 2.75 hours | 2.05 hours |
+| Clear the mainworld's 100 diameters at Thrust 3 from rest | 15 hours 50 minutes | 2.75 hours | 2.05 hours |
 | Clear a gas giant's 100 diameters | n/a | about 7.25 hours | about 7.25 hours |
 
-Each jump takes 148 + 6D hours in jumpspace, roughly a week, and after an accurate jump she arrives close to the target world, on or just outside its 100-diameter limit (CRB:157). The processor refines 40 tons a day (Appendix B). The gas giant figure assumes a 100,000 km diameter, which the sourcebook does not give.
+Each jump takes 148 + 6D hours in jumpspace, roughly a week, and after an accurate jump she arrives close to the target world, on or just outside its 100-diameter limit (CRB:157). The processor refines 40 tons a day (Appendix B). The gas giant figure assumes a 100,000 km diameter, which the sourcebook does not give. Alizarin takes so long because she is a moon (Chapter 1, §1.3), and the jump point is 48.6 million km out.
 
 The referee doesn't need to run every jump in real time. Suggested structure for a 4-hour slot:
 

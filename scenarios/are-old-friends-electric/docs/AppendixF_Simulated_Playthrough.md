@@ -19,7 +19,7 @@ Rolls read as: dice, modifier, total, against the target.
 
 ## F.2: PROLOGUE: THE COTTAGES
 
-**REFEREE:** It is evening at the Cottages. Smooth pale domes, round windows, a stone trail running from each door to the next, and not much growing in between. All six of you are in Rosa's front room because hers is usually the warm one, and the heating has failed again.
+**REFEREE:** It is 040-1142, a late-winter evening at the Cottages. Smooth pale domes, round windows, a stone trail running from each door to the next, and not much growing in between. All six of you are in Rosa's front room because hers is usually the warm one, and the heating has failed again.
 
 **YATIKA:** We pay for landscaping. I have seen the invoice. It is gravel.
 
@@ -131,7 +131,7 @@ Rolls read as: dice, modifier, total, against the target.
 
 - **Streetwise, Desmond, Average (8+):** 6, 2, +2 = 10. Success.
 
-**DESMOND:** Thieves would have taken the van. Somebody was paid to make this look like thieves. *(holds up the blade)* This is Sionnach work. I used to buy from people who bought from people who made these. That's the Jardin Syndicate.
+**DESMOND:** Thieves would have taken the van. Somebody was paid to make this look like thieves. *(holds up the blade)* This is Sionnach work, from the far end of our own cluster. I used to buy from people who bought from people who made these. That's the Jardin Syndicate.
 
 **HENDRIK:** Do we need to worry about them?
 
@@ -142,6 +142,8 @@ Rolls read as: dice, modifier, total, against the target.
 ## F.4: ALIZARIN TO KRYPTON
 
 **DESMOND:** She'll start. She always starts. Give her a second.
+
+*She starts. It is nearly sixteen hours to the jump point, with the planet sliding past the window for the first time in years. Nobody has seen it move since they retired.*
 
 | Check | Modifiers | Roll | Result |
 |---|---|---|---|
@@ -502,7 +504,7 @@ Rolls read as: dice, modifier, total, against the target.
 
 *The text ends in the vault. The referee rolls one skim at Halo's gas giant, Desmond flying: 4, 2, +4 = 10 against 10+, made it exactly. The rest is told, not played.*
 
-**Epilogue, as told at the table.** Six sealed crates sit in tubes that will never fire. At the Cottages, a ship's medic's front door stays shut, and somebody has swept the stretch of stone trail that leads to it. Rosa gives up a third of her plot, which nobody has ever done, and plants something there that flowers. In the evenings there is a man in a grey hat sitting next to it, with an unlit cigarette. He came to return a borrowed vacc suit. Nobody has asked him when he is leaving. He still hums. He knows he does it now, and he goes all the way to the end.
+**Epilogue, as told at the table.** Six sealed crates sit in tubes that will never fire. At the Cottages it is spring. A ship's medic's front door stays shut, and somebody has swept the stretch of stone trail that leads to it. Rosa gives up a third of her plot, which nobody has ever done, and plants something there that flowers. In the evenings there is a man in a grey hat sitting next to it, with an unlit cigarette. He came to return a borrowed vacc suit. Nobody has asked him when he is leaving. He still hums. He knows he does it now, and he goes all the way to the end.
 
 ---
 

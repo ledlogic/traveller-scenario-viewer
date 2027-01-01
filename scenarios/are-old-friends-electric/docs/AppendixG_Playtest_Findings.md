@@ -27,7 +27,7 @@ Fixes are suggestions. The five that need a decision before anything else can be
 | **Q8:** who wrecked the van, and does it matter later? | A 1D table with clues, and each answer changes a later scene (§1.7, §3.2, §3.5, §4.2) |
 | **F14:** the owners cannot drive their own cars, and Wei's Drive 0 was missed | They used to get by on DEX, and age took it. Antonella and Wei drive (§1.7) |
 
-**Still tight:** 24 days assumes each jump is aimed at the gas giant itself. If the ship comes out at the mainworld instead, a close gas giant is about 79 hours away (CR22:163), and doing that twice uses up the whole margin.
+**Still tight:** the run now comes to about 24 and a half days, with the longer climb out from Alizarin. That assumes each jump is aimed at the gas giant itself. If the ship comes out at the mainworld instead, a close gas giant is about 79 hours away (CR22:163), and doing that twice uses up the whole margin.
 
 ---
 
@@ -192,7 +192,7 @@ In a straight fight the crew now wins 40% of the time, up from 7%, nearly all of
 
 - The jump odds table in §3.1, every cell, and the misjump percentages.
 - All hex distances on the route, and Bajavanang against Kidashi.
-- The 100-diameter times, fuel burn and processing times.
+- The 100-diameter times, fuel burn and processing times. Alizarin's has since been replaced by the figure for a moon.
 - The ship's tonnage (200.0), cost (MCr84.47), discount and maintenance.
 - Darya Noor's spending (Cr44,140) and the locker's value (Cr27,000).
 - The number of ageing checks for Desmond, Yatika, Hendrik, Rosa and Akio.

@@ -221,7 +221,7 @@ She also paid Cr200 for Anton Vera's Long Blade and Cr960 for a second Accelerat
 
 **What the sourcebook does not give you:** leaders, ships, bases or stat blocks.
 
-**Sionnach, the recruiting ground** (Jardin Subsector, hex 0632), **UWP C533369-A**, Trade Codes *Low Population, Poor*, Solomani Confederation allegiance, one gas giant (SF:206). It sits in the neglected Jardin-Cluster, "of little importance" and starved of investment (SF:208). Reading the UWP with the standard world codes:
+**Sionnach, the recruiting ground** (Jardin Subsector, hex 0632), **UWP C533369-A**, Trade Codes *Low Population, Poor*, Solomani Confederation allegiance, one gas giant (SF:206). It sits in the neglected Jardin-Cluster, "of little importance" and starved of investment (SF:208). It is also the far end of the Pilgham Cluster, the same small chain of worlds as Alizarin and Krypton (Chapter 1, §1.3), so to the crew it is practically a neighbour. Reading the UWP with the standard world codes:
 
 | Digit | Value | Meaning |
 |---|---|---|

@@ -51,6 +51,9 @@ Per CRB:48-49: ageing effects begin when a Traveller reaches 34 years of age, at
 |---|---|
 | Alizarin: UWP A566987-C, Garden/High Population/High Tech, Solomani Confederation allegiance | SF:176 (Albadawi Subsector world table) |
 | "The Rimward Gap isolates two worlds, Alizarin and Krypton, from the rest of the subsector. They are part of the Solomani Confederation and politically aligned with the worlds in Jardin." | SF:178 |
+| Pilgham Cluster: a group of systems in the Solomani Rim stretching through the Albadawi and Jardin subsectors | Traveller Wiki, "Pilgham Cluster" |
+| Its worlds: Alizarin 0230, Krypton 0330, Luzon 0231, Liberte 0331, Pilgham 0332, Kraken 0432, Cadmus 0532, Skyron 0533, Sionnach 0632. Listed there as the "Alizarin Arc", and taken here to be the same group | Traveller Wiki, *Bare Bones Atlas* (2019) |
+| Alizarin as a tidally locked moon: 20.16-hour day, 0.58G, jump point 48,633,031 km out (15 hours 50 minutes at 3G), axial tilt 47 degrees, world map and seasonal temperatures. The hex for the Cottages, its city and its downport were chosen for this scenario, with the +3 latitude line read as row 2 of the temperature table | Traveller Worlds v1.1.1 (Traveller5), seed 41793970 |
 | Krypton: UWP A9A49BC-D, Fluid/High Population/High Tech, Naval Base, Solomani Confederation allegiance | SF:176 (Albadawi Subsector world table) |
 | Krypton: extremely restrictive dictatorship under a small Party ruling class; large, well-equipped Home Forces with a reputation for "professionalism and political reliability"; naval base with a modest patrol force of frigates and light carriers | SF:209 |
 | Halo: UWP C000679-B, Asteroid Belt/Non-Agricultural/Non-Industrial/Vacuum, Imperium allegiance | SF:176 (Albadawi Subsector world table) |
