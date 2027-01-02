@@ -1,8 +1,6 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
 ## Appendix A: Sources & Ageing Rules Reference
 
-*Referee Reference Document*
-
 **Source key:** citations throughout this document set use the short form `CODE:page`:
 
 | Code | Source |
@@ -54,6 +52,9 @@ Per CRB:48-49: ageing effects begin when a Traveller reaches 34 years of age, at
 | Pilgham Cluster: a group of systems in the Solomani Rim stretching through the Albadawi and Jardin subsectors | Traveller Wiki, "Pilgham Cluster" |
 | Its worlds: Alizarin 0230, Krypton 0330, Luzon 0231, Liberte 0331, Pilgham 0332, Kraken 0432, Cadmus 0532, Skyron 0533, Sionnach 0632. Listed there as the "Alizarin Arc", and taken here to be the same group | Traveller Wiki, *Bare Bones Atlas* (2019) |
 | Alizarin as a tidally locked moon: 20.16-hour day, 0.58G, jump point 48,633,031 km out (15 hours 50 minutes at 3G), axial tilt 47 degrees, world map and seasonal temperatures. The hex for the Cottages, its city and its downport were chosen for this scenario, with the +3 latitude line read as row 2 of the temperature table | Traveller Worlds v1.1.1 (Traveller5), seed 41793970 |
+| Alizarin's planet: Size 9, UWP Y998110-2, 44,463 km away, around an M1 V star. Its apparent width is calculated from a 14,400 km diameter | Traveller Worlds v1.1.1, seed 41793970 |
+| Bajavanang: a tidally locked moon of a large gas giant, 400,890 km out, at 0.16 AU from an M0 V star; 20.16-hour day, 0.84G, average 25°C, 400 million people, jump point 52,452,201 km out (16 hours 27 minutes at 3G); gas giants at 0.16, 0.91 and 4.3 AU, ringed at 0.16 and 4.3. SF:176 marks only that a gas giant is present. The moon's orbit is about 13% of its planet's Hill sphere, so it is stable | Traveller Worlds v1.1.1, seed 2166217558; stability and patrol times calculated for this project |
+| Halo: a belt 0.1 AU wide at 13 AU from an F0 II star, bodies up to 300 m, 3 million people, Government 7, Law Level 9, average 76°C, nearest gas giant at 63 AU. The belt is taken to be outside the star's jump shadow, as a ruling. If it were inside, the approach would take days longer and TMI's deadline would not hold | Traveller Worlds v1.1.1, seed 2 |
 | Krypton: UWP A9A49BC-D, Fluid/High Population/High Tech, Naval Base, Solomani Confederation allegiance | SF:176 (Albadawi Subsector world table) |
 | Krypton: F8 V primary, four gas giants, one planetoid belt, one large moon, military base as well as the naval base, star's jump shadow 1.14 AU against a habitable zone of 1.24 to 2.17 AU, and SolSec informants | Traveller Wiki, "Krypton (world)", Classic Era data (1116) |
 | Krypton: exotic atmosphere needs an air supply, Size 9 is 1.25G, and High Gravity starts at 1.4G. The sealed cities and transit are this scenario's reading of the UWP | CR22:250, CR22:249, CR22:80 |
@@ -107,6 +108,9 @@ Per CRB:48-49: ageing effects begin when a Traveller reaches 34 years of age, at
 |---|---|
 | Cloth armour, Protection +5 | CSC:12 (Armour table) |
 | Vacc Suit, Improved: Protection +8, TL10, Rad 60, 12kg, Cr10,000, requires Vacc Suit 0. Armour with a required skill gives DM−1 per missing level, or DM−3 if unskilled | CSC:12 (rule), CSC:28 (table) |
+| Metabolic Accelerator: TL10, Cr500, DM+8 initiative, two free Reactions, kicks in after 45 seconds, lasts about 10 minutes, then 2D damage and Fatigued | CR22:115 |
+| Dodging and parrying; Evasive Action in a spacecraft | CR22:76; CR22:171 |
+| Spacecraft range bands, Thrust to change range, and docking with a ship that resists | CR22:166 |
 | Combat Drug (TL10, Cr1,000), Improved Medikit (TL10, Cr1,500), Truth Serum (TL5, Cr500), Rope, Basic (TL5, Cr20), Iris Valve Opener (TL10, Cr200), Radio Transceiver, TL9 Continental (5,000km, Cr5,000), Ballistic Tracking Lenses (TL11 augment, DM+1 to unassisted ranged attacks, Cr8,000) | CSC:93, CSC:90, CSC:96, CSC:109, CSC:120, CSC:64, CSC:58 |
 | Long Blade (TL1, 3D, Cr200; TL3, 3D+2, Cr300), Accelerator Rifle (TL9, 3D, Zero-G, Cr900), Weapon Implant with an Autopistol (TL10, Cr12,000; shielded from scanners of TL12 and lower), Natural-looking option (TL10, +25% of the augment, DM+2 to Deception to hide it) | CSC:135, CSC:145, CSC:57, CSC:49 |
 | Protec Suit: Protection +4, TL9, 1kg, Cr500; turns melee weapons and softens small arms fire | CSC:12 (Armour table) |
@@ -133,4 +137,4 @@ Per CRB:48-49: ageing effects begin when a Traveller reaches 34 years of age, at
 
 ---
 
-*Last updated: 2027-01-01*
+*Last updated: 2027-01-02*

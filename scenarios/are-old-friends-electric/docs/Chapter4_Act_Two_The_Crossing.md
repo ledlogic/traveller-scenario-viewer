@@ -1,11 +1,7 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
-## Chapter 4: Act One: The Crossing
+## Chapter 4: Act Two: The Crossing
 
-*Mongoose Traveller 2nd Edition · Ready-to-Play*
-
----
-
-> This is the border run: out of Alizarin, across the Rimward Gap by way of Krypton, and into Imperial Albadawi (Chapter 3, §3.2). It should take a real chunk of the table's four hours, but it isn't padding. It's where the players find out what *this specific crew* is actually like under pressure, before the facility on Halo asks the same question with worse stakes.
+> Act Two is the border run: out of Alizarin, across the Rimward Gap by way of Krypton, and into Imperial Albadawi (Chapter 3, §3.2). It should take a real chunk of the table's four hours, but it isn't padding. It's where the players find out what *this specific crew* is actually like under pressure, before the facility on Halo asks the same question with worse stakes.
 
 ---
 
@@ -19,7 +15,7 @@
 |---|---|---|---|---|
 | Alizarin to Krypton | 1 parsec | J1 | 20 tons | Class A starport and a Confederation naval base. Visit as a civilian trader, refuel, leave |
 | Krypton to Bajavanang | 3 parsecs | J3 | 60 of 63 tons | The crossing. No margin: the tanks are empty on arrival until she skims |
-| Bajavanang to Halo | 3 parsecs | J3 | 60 of 63 tons | Bajavanang is Imperium, Class A, gas giant, no base listed. Arriving there leaves only the plant fuel, so she must skim before this leg (§4.3). Halo has a gas giant too |
+| Bajavanang to Halo | 3 parsecs | J3 | 60 of 63 tons | Bajavanang is Imperium, Class A, three gas giants, no base listed. Arriving there leaves only the plant fuel, so she must skim before this leg (§4.3). Halo's nearest gas giant is twelve days from the belt, so fuel for the way home has to be bought at the Class C port: unrefined, Cr6,000 for 60 tons, and 36 hours in her own processor |
 
 Kidashi (also three parsecs from Krypton) has an Imperial naval base, so Bajavanang is the safer landing. It is not a new road. In 1117 the Imperial Admiralty reported the first Solomani fleet jumping from Krypton through Kidashi into Albadawi, the same three-parsec leg, as the opening move of the Rim War's renewal (C31). Three jumps, three weeks, each one a full week and a chance for something to go wrong.
 
@@ -44,10 +40,10 @@ On a normal jump the Astrogation roll is the bottleneck, so Yatika should naviga
 |---|---|---|---|
 | Fuel burned on the next jump | 20 tons | 60 tons | 60 tons |
 | Fuel to take on first | none (bought refined) | 20 tons to top off, 17 at minimum: 10 to 12 hours of processing | 60 tons: 36 hours of processing |
-| Clear the mainworld's 100 diameters at Thrust 3 from rest | 15 hours 50 minutes | 2.75 hours | 2.05 hours |
+| Clear the mainworld's 100 diameters at Thrust 3 from rest | 15 hours 50 minutes | 2.75 hours | 16 hours 27 minutes |
 | Clear a gas giant's 100 diameters | n/a | about 7.25 hours | about 7.25 hours |
 
-Each jump takes 148 + 6D hours in jumpspace, roughly a week, and after an accurate jump she arrives close to the target world, on or just outside its 100-diameter limit (CRB:157). The processor refines 40 tons a day (Appendix B). The gas giant figure assumes a 100,000 km diameter, which the sourcebook does not give. Alizarin takes so long because she is a moon (Chapter 1, §1.3), and the jump point is 48.6 million km out.
+Each jump takes 148 + 6D hours in jumpspace, roughly a week, and after an accurate jump she arrives close to the target world, on or just outside its 100-diameter limit (CRB:157). The processor refines 40 tons a day (Appendix B). The gas giant figure assumes a 100,000 km diameter, which the sourcebook does not give. Alizarin and Bajavanang both take so long because they are moons, close in to small red stars. Their jump points are 48.6 million km and 52.5 million km out.
 
 **Three weeks with Wei.** The crossing is where they have time to notice. He never complains about the food and never finishes it. His bunk is always made. Every night, something in his cabin draws power, and it shows on Yatika's board: he can run for 36 days, the round trip is longer, and he has to recharge (Appendix C, §C.1). Use one of these each week, in passing, while something else is going on.
 
@@ -116,7 +112,7 @@ If they **dock**:
 
 **Quiet.** Nothing happens. The tanks fill, the processor hums, and the crew has a few hours to look at Krypton for the last time while Yatika checks her jump plot again: 60 of 63 tons, no margin. Let the table feel the border coming.
 
-**The Rival.** If a Rival wrecked the van (Chapter 3, §3.4), use them here instead of rolling. They got to Krypton first and they want a conversation, not a killing. They know the crew has left Alizarin in a hurry, and they can tell the Home Forces so. An Average (8+) Persuade or Diplomat check, or an honest apology from the right person, sends them away.
+**The Rival.** If a Rival wrecked the van (Chapter 3, §3.3), use them here instead of rolling. They got to Krypton first and they want a conversation, not a killing. They know the crew has left Alizarin in a hurry, and they can tell the Home Forces so. An Average (8+) Persuade or Diplomat check, or an honest apology from the right person, sends them away.
 
 **Referee note:** whichever way it goes, this is the last place the Confederation is at their backs. When they jump, nobody on the other side will vouch for them (§4.3).
 
@@ -124,9 +120,24 @@ If they **dock**:
 
 ## 4.3: THE BAJAVANANG SKIM
 
-**Bajavanang** (Albadawi Subsector, hex 0628), UWP A5898CA-D, Trade Codes *High Technology, Rich*, Imperium allegiance, one gas giant, no base listed (SF:176). It is a rich Class A world at Law Level A, which means busy traffic, thorough Imperial customs, and an outer system that is much more closely watched than anything on the Confederation side of the Gap.
+**Bajavanang** (Albadawi Subsector, hex 0628), UWP A5898CA-D, Trade Codes *High Technology, Rich*, Imperium allegiance, no base listed (SF:176). It is a warm ocean moon of 400 million people, circling a ringed gas giant every 20 hours, close in to a red dwarf star. A single popular party runs it. Law Level A means that every weapon is prohibited, and around the mainworld that means busy traffic and thorough Imperial customs. The outer system is another matter.
 
-The crossing from Krypton burns 60 of *Terminal Leave*'s 63 tons of fuel. She arrives with only her plant fuel, cannot jump anywhere, and has to skim the gas giant before the last leg to Halo. The crew does not dock: a Confederation-registered tramp filing for refined fuel at an Imperial Class A starport, a week after leaving a Confederation naval base, is exactly the kind of thing customs remembers.
+> **Read-aloud.** The jump ends, and the light through the forward ports is the wrong colour. Ahead of you is a huge banded world with a thin, dusty ring. Far off to one side is a small red star, about as bright as a lamp across a field. For a few seconds the only sound is the fuel gauges complaining. Then the comm wakes up by itself. A pleasant recorded voice welcomes you to the Bajavanang system, on behalf of the Imperium, and asks you to state your registry. Nobody on the bridge says anything. It asks again.
+
+![The Bajavanang system](img/bajavanang-system.png)
+*The Bajavanang system. The mainworld is a moon of the innermost gas giant. Tavish works the rings of the outermost one.*
+
+**Which gas giant?** There are three, and an accurate jump can bring the ship out near any of them. The crew can see all of this on the chart before they leave Krypton. A skim and 36 hours of processing have to fit inside the last column.
+
+| Gas giant | What is there | Light reaches the mainworld in | A Thrust 6 patrol boat needs |
+|---|---|---|---|
+| **Innermost, 0.16 AU** | Bajavanang itself, 400,000 km away, and all of its customs traffic | 1 second | 1.5 hours |
+| **Middle, 0.91 AU** | One dead moon, and no ring to hide in | 6 to 9 minutes | 24 to 29 hours |
+| **Outermost, 4.3 AU** | A dusty ring, no moons, and nobody official | 36 minutes | About 58 hours |
+
+**The outermost is the right answer,** and the only one where the tanks can be filled and processed before anybody arrives. Tavish has worked that out too. If the crew picks another one, move him to it, and let customs be the bigger problem.
+
+The crossing from Krypton burns 60 of *Terminal Leave*'s 63 tons of fuel. She arrives with only her plant fuel, cannot jump anywhere, and has to skim a gas giant before the last leg to Halo. The crew does not dock: a Confederation-registered tramp filing for refined fuel at an Imperial Class A starport, a week after leaving a Confederation naval base, is exactly the kind of thing customs remembers.
 
 That is also what the Jardin Syndicate has noticed. The sourcebook says the Syndicate has spread "on both sides of the Solomani border" (SF:103; Appendix C, §C.5), and every Confederation hull that crosses the Gap from Krypton arrives here nearly dry, in a hurry, and unable to call on Imperial police. A cell has set itself up in the outer system to charge them. Nobody on this side of the border will take the crew's part.
 
@@ -136,9 +147,30 @@ That is also what the Jardin Syndicate has noticed. The sourcebook says the Synd
 
 ## 4.4: "TOLL COLLECTOR": TAVISH RENNER
 
-While the tanks fill, a **Fighting Launch** (SCC:58, 20 tons, single fixed-mount pulse laser, Thrust 5) drops out from behind the gas giant's ring debris, using the clutter as sensor cover. It has no jump drive, so it has to be based in the system, tucked into a hidden berth in the outer belt. It's crewed by three people in a boat designed for one pilot; two of them are visibly riding in what used to be cargo space.
+While the tanks fill, a **Fighting Launch** (SCC:58, 20 tons, single fixed-mount pulse laser, Thrust 5) drops out from behind the gas giant's ring debris, using the clutter as sensor cover. It has no jump drive, so it has to be based in the system, tucked into a hidden berth among the larger pieces of the ring. It's crewed by three people in a boat designed for one pilot; two of them are visibly riding in what used to be cargo space.
+
+**He hails them from about 5,000 km, which is Medium range** (1,251 to 10,000 km; CR22:166). Both ships can fire everything they have at that distance, with no range DM. If *Terminal Leave* holds still while her tanks fill, he needs two space combat rounds, about 12 minutes, to reach her airlock.
+
+| Round | Range | Thrust |
+|---|---|---|
+| **1** (six minutes) | Medium to Short | All 5 points, so he can't dodge |
+| **2** (six minutes) | Short to Adjacent | 3 points, which leaves 2 for dodging |
+| **Then** | Docking, if he wants to board | Opposed Pilot checks if the crew resists, and he has DM-2 (CR22:166) |
 
 **Tavish Renner**, 23, hails them: cocky, a little too loud, clearly rehearsed. He wants a "toll" for "protection while you refuel." He has watched Confederation hulls limp in from the Gap for months, and he has now looked at an unarmoured-looking old tramp trader crewed, as far as his sensors can tell, by a handful of pensioners, and concluded this is the easiest work he's done all month. Full stats, equipment, and background for Tavish and his two crew: **Appendix C, §C.2 to §C.4**.
+
+**The toll is Cr10,000.** It is a round number, and he has practised saying it. The 60 tons they are skimming would cost Cr30,000 refined at a port, or Cr6,000 unrefined (CR22:258), so it is a bargain or a robbery depending on how he is asked. Everyone in the crew except Antonella could pay it alone. The question is whether they are willing to.
+
+| What happens | Toll |
+|---|---|
+| **He names his price** | Cr10,000 |
+| **They haggle:** Average (8+) Broker or Persuade | Cr5,000 |
+| **They haggle with Effect 4 or more** | Cr2,000, and he acts as if it was his idea |
+| **They talk him down** (§4.5) | Nothing |
+
+If anybody asks what the protection is from, he hasn't thought about that.
+
+**He is holding a dose of Metabolic Accelerator,** and he takes it the moment he thinks there will be a fight (Appendix C, §C.2). If that is when he starts his run, the dose wears off just before he reaches their airlock, and he boards them in the middle of the crash. An older hand would wait until he was alongside. After 45 seconds he talks too fast, answers questions before they are finished, and can't keep still. A Routine (6+) Medic check tells Akio what it is, and that it will hurt the boy badly when it stops.
 
 His two crew, Anton Vera and Darya Noor, are worse: Gun Combat 0, no specialisation, along for the intimidation factor and nothing else (Appendix C, §C.3 and §C.4). This is mostly a **loud** crew, though the younger of the two, Darya Noor, is better armed than she looks.
 
@@ -150,11 +182,17 @@ His two crew, Anton Vera and Darya Noor, are worse: Gun Combat 0, no specialisat
 
 Offer the table real choices; don't railroad toward one outcome.
 
-**Talk him down.** Persuade or Intimidate, Average (8+). If Syndicate scouts wrecked the van (Chapter 3, §3.4), he already knows the ship's name, and the first check is Difficult (10+). Antonella's the obvious lead (Persuade 3), but let any PC try. A clean success gets Tavish to back off with his dignity nominally intact and a story he'll tell for years about the old trader crew that didn't even blink. A failure doesn't have to mean combat; it can mean he digs in, postures harder, and forces the next beat.
+**Talk him down.** Persuade or Intimidate, Average (8+). If Syndicate scouts wrecked the van (Chapter 3, §3.3), he already knows the ship's name, and the first check is Difficult (10+). Antonella's the obvious lead (Persuade 3), but let any PC try. A clean success gets Tavish to back off with his dignity nominally intact and a story he'll tell for years about the old trader crew that didn't even blink. A failure doesn't have to mean combat; it can mean he digs in, postures harder, and forces the next beat.
+
+**Pay him.** It works. He takes the credits, wishes them a safe trip, and leaves happy, and the tanks go on filling. It still costs them something. He tells the Syndicate that an old ship paid up without a fight, so somebody tougher may be waiting on the way home. Antonella also loses her best chance to learn who he is, unless she asks his name before he goes.
 
 **Split the orbiter.** Farrow can detach the 10-ton orbiter (Appendix B, §B.2.2, 1D rounds) and put a second hull between Tavish and the rest of the crew. It is Thrust 4 against the Fighting Launch's Thrust 5 and has no weapon, so it works as a decoy and a shield, not a pursuit craft, a good use of it, and a good way to show the table that this old ship has tricks.
 
-**Fight.** If Tavish opens fire or tries to force a boarding, resolve it fast; this should take one or two exchanges, not a grinding space battle. Keep it quiet as well: Bajavanang is an Imperial Class A world at Law Level A, a firefight in its outer system will draw patrol boats, and with the jump tanks near empty the crew cannot run. *Terminal Leave*'s dorsal double turret (Vosloo, Gunner (turret) 3, beam lasers at DM+4 to hit) and her nose pulse lasers (Farrow, forward only, 2D+2) against one fixed pulse laser crewed by Gun Combat 1 is not a fair fight, and it shouldn't feel like one. If he tries to physically board instead, Delacroix and Vosloo are both more than capable of handling three overconfident young people in a cargo hold: Delacroix's Melee (unarmed) 2, Vosloo's Athletics (strength) 1 and Melee (blade) 1, and decades of not being where an attacker expects them to be will do the rest. Nobody on this crew needs to be reminded they're old. Play the fight as *efficient*, not effortless; the aged characteristics matter on the dice, but so does forty years of knowing exactly where to stand.
+**Fight.** If Tavish opens fire or tries to force a boarding, resolve it fast; this should take one or two exchanges, not a grinding space battle. Keep it quiet as well: Bajavanang is an Imperial Class A world at Law Level A, a firefight out here will be seen. The light reaches the mainworld in 36 minutes, and a patrol boat at Thrust 6 arrives about 58 hours after that. The crew needs 36 hours to process the fuel and can't run until it is done, so they have most of a day to spare, as long as nothing hits the fuel processor. *Terminal Leave*'s dorsal double turret (Vosloo, Gunner (turret) 3, beam lasers at DM+4 to hit) and her nose pulse lasers (Farrow, forward only, 2D+2) against one fixed pulse laser crewed by Gun Combat 1 is not a fair fight, and it shouldn't feel like one. If he tries to physically board instead, Delacroix and Vosloo are both more than capable of handling three overconfident young people in a cargo hold: Delacroix's Melee (unarmed) 2, Vosloo's Athletics (strength) 1 and Melee (blade) 1, and decades of not being where an attacker expects them to be will do the rest. Nobody on this crew needs to be reminded they're old. Play the fight as *efficient*, not effortless; the aged characteristics matter on the dice, but so does forty years of knowing exactly where to stand.
+
+**He dodges.** Face to face, the accelerator lets Tavish move first and gives him two free Reactions a round, each worth DM-1 to one attack against him, for about 10 minutes (Appendix C, §C.2). He can't shoot any better. In the launch it gives him no extra dodges, because Evasive Action runs on unspent Thrust (CR22:171), so the drug only matters if somebody boards somebody.
+
+**Or outlast him.** If the crew keeps him talking, or keeps out of his way, the drug runs out. He takes 2D damage and is Fatigued, in front of everybody. If Akio treats him, the next Persuade check gets DM+2, as a ruling. Nobody has looked after him in a while.
 
 **Recognise him.** At any point, before, during, or after, a PC who asks Tavish his family name, or simply looks hard at him during the standoff, may make an Average (8+) Recon or Investigate check (or the referee can simply hand this to Antonella as a freebie the moment his surname comes up over comms). Success: **Renner**. Antonella ran an asset named Absalom Renner on this stretch of border more than forty years ago, a courier, reliable, useful, quietly protected for years, and then simply *not*, when the border stabilized and the Directorate's attention moved somewhere that mattered more. Tavish is Absalom's grandson. Nobody ever came back for this family. This corner of Jardin is what's left when the Confederation stops needing a place.
 
@@ -168,4 +206,4 @@ Whatever happens, *Terminal Leave* finishes refueling and jumps on to Halo. They
 
 ---
 
-*Last updated: 2027-01-01*
+*Last updated: 2027-01-02*

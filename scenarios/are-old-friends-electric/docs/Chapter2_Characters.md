@@ -1,10 +1,6 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
 ## Chapter 2: Characters
 
-*Mongoose Traveller 2nd Edition · Ready-to-Play*
-
----
-
 ## 2.1: ROSTER OVERVIEW
 
 | # | Name | Callsign | Role | Homeworld | Age | Key Skills |
@@ -329,7 +325,7 @@ Born on **Thassor** (Oriah Subsector), UWP C6A2A9A-D, Trade Codes *Fluid Oceans,
 
 A burst with the rifle adds +3 damage. No firearm is legal on Alizarin at Law Level 7 (CR22:256), so the rifle travels in a golf bag.
 
-Also carries: a heavy coat that fit better twenty years ago, a photo of his old unit tucked in his breast pocket, a hearing aid (a lifetime of gunnery fire took its toll), a knee brace he'll deny needing right up until he needs it. Owns one of the two wrapped muscle cars in the Cottages' lot (Chapter 3, §3.4). He never learned to drive it properly. He used to have the reflexes to get away with it.
+Also carries: a heavy coat that fit better twenty years ago, a photo of his old unit tucked in his breast pocket, a hearing aid (a lifetime of gunnery fire took its toll), a knee brace he'll deny needing right up until he needs it. Owns one of the two wrapped muscle cars in the Cottages' lot (Chapter 3, §3.3). He never learned to drive it properly. He used to have the reflexes to get away with it.
 
 **Personality:** Gruff, sentimental about people he served with, first to volunteer for anything and last to admit anything hurts. Genuinely gentle with anyone weaker than him, which, these days, is most people, and he still hasn't noticed the irony.
 
@@ -404,7 +400,7 @@ Born and still living on **Alizarin** (Albadawi Subsector), UWP A566987-C, Trade
 | Cloth Jacket, her mustering-out Armour, worn under a work coat | 10 | — | — | | **Protection +5**, 2kg, Cr500 (CSC:12) |
 | Vacc Suit, Improved, bought for this trip | 10 | — | — | | **Protection +8**, Rad 60, 12kg, Cr10,000, requires Vacc Suit 0 (CSC:28). Replaces the cloth jacket while worn |
 
-Explosives is her trade, and her hands do the rest. Also carries: a genuinely excellent pair of boots, reading glasses she will not wear in front of anyone she hasn't known for at least a decade, and, staying home for this one, a small, opinionated dog. Owns one of the two wrapped muscle cars in the Cottages' lot (Chapter 3, §3.4). She never took lessons, because for years her hands were quick enough that she didn't need them.
+Explosives is her trade, and her hands do the rest. Also carries: a genuinely excellent pair of boots, reading glasses she will not wear in front of anyone she hasn't known for at least a decade, and, staying home for this one, a small, opinionated dog. Owns one of the two wrapped muscle cars in the Cottages' lot (Chapter 3, §3.3). She never took lessons, because for years her hands were quick enough that she didn't need them.
 
 **Personality:** Direct, dryly funny, never really stopped working; her garden shed holds considerably more "surplus ordnance" than SolSec's decommissioning paperwork would suggest. Quietly proud that the whole crew ended up living on *her* world, and not shy about reminding them whose kitchen table this all got planned at. The first thing she does after saying yes is arrange for someone to water the plot, and her last words to them are to keep the fence locked.
 
@@ -490,4 +486,4 @@ Also carries: a well-stocked portable Medikit, an old signals decoder he's held 
 
 ---
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*

@@ -1,10 +1,6 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
 ## Appendix B: Ships
 
-*Referee Reference Document*
-
----
-
 ## B.1: DIMENSIONS
 
 Neither *High Guard* nor the *Small Craft Catalogue* states hull length or beam in its text; ship size is defined by displacement tonnage only (1 ton ≈ 14 m³; CRB:149). Deck plan grids are scaled "1 square = 0.5 Ton"; at a typical ~3m deck height that works out to roughly 1.5m per square, the convention used here.
@@ -133,7 +129,7 @@ The forward 10-ton section separates as an independent craft (HG:12, Breakaway H
 **Class:** Fighting Launch, unnamed / unregistered (SCC:58)
 **Registry:** None on record, flying on a cannibalized transponder that reads back to a scrapped survey ship
 
-Bought secondhand, badly maintained, and crewed well past its design capacity, this is exactly the kind of "budget fighter" the sourcebook describes finding better sales with private operators than with the militaries it was built for. Tavish talks about it like it's the fastest thing in the Bajavanang belt. It isn't. It's just louder than everything else out here. She is a TL12 hull (SCC:58) dressed with custom paint and bolted-on extra panels so that she passes for a clunkier TL11 boat.
+Bought secondhand, badly maintained, and crewed well past its design capacity, this is exactly the kind of "budget fighter" the sourcebook describes finding better sales with private operators than with the militaries it was built for. Tavish talks about it like it's the fastest thing in the Bajavanang system. It isn't. It's just louder than everything else out here. She is a TL12 hull (SCC:58) dressed with custom paint and bolted-on extra panels so that she passes for a clunkier TL11 boat.
 
 **Full Specification** (TL12, 20 tons, Streamlined; SCC:58):
 
@@ -158,4 +154,4 @@ Bought secondhand, badly maintained, and crewed well past its design capacity, t
 
 ---
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-02*

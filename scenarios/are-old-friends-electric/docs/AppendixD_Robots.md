@@ -1,10 +1,6 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
 ## Appendix D: Robots
 
-*Referee Reference Document*
-
----
-
 ## D.1: WHY THIS EXISTS
 
 Built from the actual Robot Handbook design system: Chassis Size, Locomotion, Armour-by-Slot, Robot Brains, the same way *Operation Ashfall*'s Appendix N rebuilt its Sentry Walker once that book became available. All math shown, not just results, so it can be audited or rescaled at the table.

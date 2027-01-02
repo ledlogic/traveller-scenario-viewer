@@ -3,7 +3,7 @@
 
 **Setting:** Alizarin, Albadawi Subsector, Solomani Rim: Confederation soil stranded inside Imperial territory
 **Era:** Imperial Year **1142**, twenty-five years after *Operation Ashfall*. The border has held for a generation. Not every old wound has.
-**Players:** 6 (fixed pregen roster; 3 to 5 also works, §1.4) | **Duration:** 4 hours | **Structure:** Three Acts
+**Players:** 6 (fixed pregen roster; 3 to 5 also works, §1.4) | **Duration:** 4 hours | **Structure:** Four Acts
 **Player Roles:** Six retired Solomani Confederation veterans, called back for one deniable job
 **Classification:** *If this goes wrong, Baldwin Wei retires again, quietly and permanently. None of the other six were ever un-retired to begin with.*
 
@@ -47,7 +47,7 @@ In practice: a pocket of home soil, tucked in behind Imperial lines, that nobody
 
 **The Pilgham Cluster.** Alizarin and Krypton are the coreward end of the **Pilgham Cluster**, a small chain of Confederation worlds that runs down into Jardin. Everything the crew thinks of as the neighbourhood is in it. Everything on the far side of the Rimward Gap is not.
 
-**The world itself.** Alizarin is a moon. It circles its planet every 20 hours and always keeps the same face towards it, so a day here is 20 hours long, and from the near side the planet never rises or sets. It hangs in one place in the sky, night and day, waxing and waning. Gravity is 0.58G, which is kind to old knees.
+**The world itself.** Alizarin is a moon. It circles its planet every 20 hours and always keeps the same face towards it, so a day here is 20 hours long, and from the near side the planet never rises or sets. It hangs in one place in the sky, night and day, waxing and waning, about thirty-five times as wide as the Moon looks from Terra. It is a big, cloudy, rocky world with a few dozen people on it, not a gas giant, and nobody has ever given it a proper name. The sun is a small red dwarf, and it is close. Gravity is 0.58G, which is kind to old knees.
 
 ![The Cottages' hex on the world map of Alizarin, beside the city](img/alizarin-cottages-hex.png)
 *Hexes are about 1,000 km across. The Cottages are on the western edge of hex (9, +3), against the city in (7, +3). The main starport is on the northern ice cap, at (12, +6).*
@@ -93,6 +93,6 @@ Hand out the characters in this order.
 
 ---
 
-*The scenario's title, and the mood of lonely people answering a door they'd rather not open, borrow from Tubeway Army's 1979 single "Are 'Friends' Electric?" No lyrics are reproduced here.*
+*The scenario's title, and the mood of lonely people answering a door they'd rather not open, borrow from Tubeway Army's 1979 single "Are 'Friends' Electric?"*
 
-*Last updated: 2027-01-01*
+*Last updated: 2027-01-02*

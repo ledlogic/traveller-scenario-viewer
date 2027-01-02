@@ -1,10 +1,6 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
 ## Appendix C: Non-Player Characters
 
-*Referee Reference Document*
-
----
-
 ## C.1: BALDWIN WEI (2026-10-06 UPDATE: AGE 62, IY1142)
 
 ![The man at the door, IY1142](img/wei-03.webp)
@@ -68,7 +64,7 @@ If the sensors check fails, they see that something is missing, and can't say wh
 | **TMI's mark inside him** | He belongs to the people they are going to rob | He does not, and he cut out the part that said so |
 | **The hole** | He carried a bomb, and it could be anywhere now. On the ship, for instance | He dropped it down a mine shaft years ago |
 | **He knew that TMI would "process" the Annex within the month** | How could he know their schedule? | The same signal told him. He can show them, and it takes Average (8+) Electronics (comms) to confirm it |
-| **The van** (Chapter 3, §3.4), if it was the TMI cleaners | TMI knew where he would be | They followed the signal, not him |
+| **The van** (Chapter 3, §3.3), if it was the TMI cleaners | TMI knew where he would be | They followed the signal, not him |
 | **He asked for a toolkit, a radiation counter and people who don't officially exist** | It is exactly what you would want if nobody was meant to come back | It is exactly what you would want if you were worried about them |
 
 Antonella can try to read him, with Difficult (10+) Investigate or Deception using INT. On a success he is telling the truth, and he is frightened. On a failure she gets nothing at all, no tells, no tension, only a face, and that is frightening too.
@@ -112,7 +108,7 @@ He doesn't turn on them, and he has no hidden orders. Everything he told them ab
 
 **Current Characteristics (age 62, IY1142):** STR 7 (+0) · DEX 11 (+1) · END 8 (+0) · INT 10 (+1) · EDU 9 (+1) · SOC 8 (+0)
 
-**Referee note, why this matters:** hold this stat block up next to Chapter 2's roster. The last check that cost Wei anything was at age 54, eight years ago. Nothing has changed since, because that is when the android took his place. Anyone who last saw Wei at 54 will think that he looks exactly the same. The six people he's asking for a favour have aged, and he hasn't. He knows this, and it should colour every scene he's in. He has also made his peace with not coming back from this one (Chapter 3, §3.3). It makes him calm, not reckless: he will not throw himself away, and he will not let anyone else go in his place.
+**Referee note, why this matters:** hold this stat block up next to Chapter 2's roster. The last check that cost Wei anything was at age 54, eight years ago. Nothing has changed since, because that is when the android took his place. Anyone who last saw Wei at 54 will think that he looks exactly the same. The six people he's asking for a favour have aged, and he hasn't. He knows this, and it should colour every scene he's in. He has also made his peace with not coming back from this one (Chapter 3, §3.2). It makes him calm, not reckless: he will not throw himself away, and he will not let anyone else go in his place.
 
 **Skills (1142):** Admin 3 · Advocate 2 · Diplomat 1 *(new; three decades of persuasion instead of command has left its mark)* · Drive 0 · Drive (grav vehicle) 2 · Electronics 0 · Electronics (comms) 1 · Electronics (computers) 2 · Gun Combat 0 · Gun Combat (slug) 2 · Investigate 2 · Jack of all Trades 2 · Leadership 4 · Pilot 0 · Pilot (small craft) 2 · Tactics 0 · Tactics (military) 1
 
@@ -171,9 +167,22 @@ Born on Sionnach (Jardin Subsector, hex 0632), UWP C533369-A, one of the neglect
 
 **Characteristics:** STR 7 (+0) · DEX 7 (+0) · END 6 (+0) · INT 7 (+0) · EDU 5 (–1) · SOC 5 (–1)
 
-**Skills:** Pilot 0 · Pilot (small craft) 1 · Gun Combat 0 · Gun Combat (energy) 1 · Melee 0 · Melee (blade) 1 · Streetwise 1 · Persuade 0
+**Skills:** Pilot 0 · Pilot (small craft) 1 · Gun Combat 0 · Gun Combat (energy) 1 · Melee 0 · Melee (blade) 1 · Athletics 0 · Athletics (dexterity) 1 · Streetwise 1 · Persuade 0
 
-**Equipment:** Laser Pistol (TL9, Range 20m, 3D, 100-charge magazine, Zero-G trait; CSC:149), an Accelerator Rifle (TL9, Range 250m, 3D, 2kg, 15-round magazine (Cr30/mag), Zero-G, with two spares; CSC:145) bought for him by Darya Noor (§C.4), a Cutlass (TL2, Melee, 3D; CSC:134) worn more for the look of the thing than any real intent to use it, a scavenged transponder unit rigged to read back to a decommissioned survey vessel, a cheap flight jacket two sizes too big that used to belong to somebody else.
+**Equipment:** Laser Pistol (TL9, Range 20m, 3D, 100-charge magazine, Zero-G trait; CSC:149), an Accelerator Rifle (TL9, Range 250m, 3D, 2kg, 15-round magazine (Cr30/mag), Zero-G, with two spares; CSC:145) bought for him by Darya Noor (§C.4), a Cutlass (TL2, Melee, 3D; CSC:134) worn more for the look of the thing than any real intent to use it, a scavenged transponder unit rigged to read back to a decommissioned survey vessel, a cheap flight jacket two sizes too big that used to belong to somebody else, and three doses of Metabolic Accelerator (TL10, Cr500 each; CR22:115).
+
+**On the accelerator.** It kicks in 45 seconds after he takes it, lasts about 10 minutes, and does nothing for his aim. What it does is let him move before anybody else, and get out of the way.
+
+| | What he gets |
+|---|---|
+| **Initiative** | DM+8 |
+| **Free Reactions, in person only** | Two each round, with no penalty to his next actions. Any after that cost the usual DM-1 each (CR22:76) |
+| **Dodging** | DM-1 to the attack he dodges, from Athletics (dexterity) 1 |
+| **Parrying with the cutlass** | DM-1 to a melee attack, from Melee (blade) 1 |
+| **In the launch** | No extra dodges. A ship dodges with Thrust, not reflexes: each point left after moving and manoeuvring dodges one attack, at DM-1 from his Pilot (small craft) 1 (CR22:171). The launch has Thrust 5, so that is five at most, with or without the drug |
+| **When it wears off** | 2D damage, and he is Fatigued |
+
+With END 6 and STR 7, the crash can put him on the floor without anybody touching him.
 
 **Personality:** Loud, rehearsed, badly overconfident, right up until he isn't. Everything about his opening approach is performance, learned from older Syndicate hands he's trying to impress. Underneath it is a young man from a world nobody remembers who has genuinely never had anyone explain to him what he's worth, in either direction. Play the bravado as real and the crack underneath it as real too: he is not a joke, and the scene works best when the table realises that at roughly the same moment he does.
 
@@ -325,11 +334,11 @@ She also paid Cr200 for Anton Vera's Long Blade and Cr960 for a second Accelerat
 TL10 is why Tavish's crew carries TL10 gear: it is the best a Sionnach workshop can make. A world with this few people, this little money and this much law is exactly where a recruiter with cash and promises finds teenagers who see no future at home.
 
 **How this scenario uses it** (scenario):
-- **The Bajavanang cell.** Tavish Renner, Anton Vera and Darya Noor work out of a hidden berth in Bajavanang's outer belt and prey on Confederation ships arriving nearly dry from the Rimward Gap. The victims cannot call Imperial police (Chapter 4, §4.3, §C.2 to §C.4).
+- **The Bajavanang cell.** Tavish Renner, Anton Vera and Darya Noor work out of a hidden berth in the ring of Bajavanang's outermost gas giant and prey on Confederation ships arriving nearly dry from the Rimward Gap. The victims cannot call Imperial police (Chapter 4, §4.3, §C.2 to §C.4).
 - **The Krypton end of the pipeline.** The Syndicate's low-berth boat at one of Krypton's gas giants and the family left on the dock are the other end of the same trade (Chapter 4, §4.2).
 - **Recruitment.** It takes poor young people from neglected Jardin-Cluster worlds like Sionnach (SF:206, SF:208) and gives them work as Enforcers at 18.
 - **Tone.** Play the Syndicate as a symptom of the Confederation's persecution, not as a cartoon. Tavish and his crew are small links in a trade whose victims are real.
 
 ---
 
-*Last updated: 2027-01-01*
+*Last updated: 2027-01-02*

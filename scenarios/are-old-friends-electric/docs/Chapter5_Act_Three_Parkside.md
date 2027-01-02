@@ -1,11 +1,7 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
-## Chapter 5: Act Two: The Parkside Annex
+## Chapter 5: Act Three: The Parkside Annex
 
-*Mongoose Traveller 2nd Edition · Ready-to-Play*
-
----
-
-> Act Two is the infiltration: three levels, one skeleton crew, and a working robot line that most of the facility's own paperwork still describes as a mothballed asteroid research annex. It isn't. Full robot stat blocks for everything in this chapter are in Appendix D.
+> Act Three is the infiltration: three levels, one skeleton crew, and a working robot line that most of the facility's own paperwork still describes as a mothballed asteroid research annex. It isn't. Full robot stat blocks for everything in this chapter are in Appendix D.
 
 ---
 
@@ -21,7 +17,7 @@ That contrast is the whole facility in one sentence, and it should be visible in
 | **2: The Floor** | Gutted and rebuilt inside the old pilot-plant bay | An active robot assembly and refit line, the "Tokyo-style" factory floor |
 | **3: Sub-level** | Original vault, sealed since the facility's first closure | The archive that was supposed to have been destroyed, and one very good reason nobody's gotten back in since |
 
-There is no "front door" in the usual sense; Halo has no atmosphere, and the Annex's only entrances are airlocks. Rosa Delacroix and Yatika Lindqvist both have a real shot at getting *Terminal Leave*'s crew in through a disused personnel airlock on the surface rather than the manned cargo lock TMI actually uses (Electronics (sensors) or Mechanic, Average 8+, to confirm it's genuinely unmonitored before committing to it). This is the infiltration's first real choice: quiet and slow through the old lock, or fast and loud through the working one. Either way, Level 1 is where they land.
+There is no "front door" in the usual sense. The rock is less than 300 metres across, lit by a hard white star on one side and black on the other, where the sunlit stone averages 76°C and there is nothing to carry the heat away. Halo has no atmosphere, and the Annex's only entrances are airlocks. Rosa Delacroix and Yatika Lindqvist both have a real shot at getting *Terminal Leave*'s crew in through a disused personnel airlock on the surface rather than the manned cargo lock TMI actually uses (Electronics (sensors) or Mechanic, Average 8+, to confirm it's genuinely unmonitored before committing to it). This is the infiltration's first real choice: quiet and slow through the old lock, or fast and loud through the working one. Either way, Level 1 is where they land.
 
 ---
 
@@ -29,7 +25,7 @@ There is no "front door" in the usual sense; Halo has no atmosphere, and the Ann
 
 Empty corridors, TL10 environmental systems still humming along on original hardware, a reception desk nobody's staffed in years, records rooms nobody's cleared out because nobody's been told to. This level is genuinely, boringly old; the referee should let a search here pay off with texture rather than danger: personnel files with Rushorin's name still in them (his own has, "1/4," pencilled in the margin, which is the guardian's access code, §5.4), a framed dedication plaque from the facility's original opening, general institutional evidence that this place used to be exactly the kind of legitimate research station it still claims to be on paper.
 
-**Skeleton security:** two to three TMI contract guards, human, doing rounds out of boredom rather than real vigilance; this is a budget posting, not an elite one. Basic gear (Autopistol, Cloth armour), no Gun Combat above level 1, easily avoided with a Stealth check (Average 8+) or talked past with a plausible cover story (Deception or Persuade, Average 8+, Antonella's specialty). If TMI cleaners wrecked the van (Chapter 3, §3.4), the guards have been told to watch for an old man in a grey hat, and both checks are Difficult (10+). A loud entrance here is recoverable, not fatal, but it does mean Level 2 is expecting company by the time the crew reaches it.
+**Skeleton security:** two to three TMI contract guards, human, doing rounds out of boredom rather than real vigilance; this is a budget posting, not an elite one. Basic gear (Autopistol, Cloth armour), no Gun Combat above level 1, easily avoided with a Stealth check (Average 8+) or talked past with a plausible cover story (Deception or Persuade, Average 8+, Antonella's specialty). If TMI cleaners wrecked the van (Chapter 3, §3.3), the guards have been told to watch for an old man in a grey hat, and both checks are Difficult (10+). A loud entrance here is recoverable, not fatal, but it does mean Level 2 is expecting company by the time the crew reaches it.
 
 **What Level 1 is for, structurally:** a controlled, low-stakes space for the crew to get their bearings, split up if the table wants to, and find the one or two pieces of documentation that confirm what they're walking into before the noise starts. Don't rush it, but don't let it run long; the real scene is one floor down.
 
@@ -53,7 +49,7 @@ He means it kindly, and he is wrong: the cards are the one thing in the building
 
 | What they show him | Check |
 |---|---|
-| **Anything with TMI's name on it:** a guard's badge from Level 1, or the *TMI, Facilities* seal from the van (Chapter 3, §3.4) | Routine (6+) |
+| **Anything with TMI's name on it:** a guard's badge from Level 1, or the *TMI, Facilities* seal from the van (Chapter 3, §3.3) | Routine (6+) |
 | **Any other official-looking card:** an old service ID, a starport pass, a library card | Average (8+) |
 
 On a success he hands it back, says, "That's a good card," and returns to his bench. The alarm is never hit, the robots keep working, and he will answer whatever he can. On a failure, or if anyone draws a weapon, he hits the alarm. Talking without a card gets them nowhere. Anybody can say anything.
@@ -98,4 +94,4 @@ What's actually inside the vault, data, a person, or both, per Wei's own uncerta
 
 ---
 
-*Last updated: 2027-01-01*
+*Last updated: 2027-01-02*

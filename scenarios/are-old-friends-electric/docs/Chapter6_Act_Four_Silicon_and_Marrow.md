@@ -1,11 +1,7 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
-## Chapter 6: Act Three: Silicon and Marrow
+## Chapter 6: Act Four: Silicon and Marrow
 
-*Mongoose Traveller 2nd Edition · Ready-to-Play*
-
----
-
-> Act Three is not a bigger robot fight. It's the reason the robot fight happened at all. Play it slower than Chapter 5, and play it quiet; the horror here is closer to a containment breach than a battle. Full stats for everything in this chapter are in Appendix E.
+> Act Four is not a bigger robot fight. It's the reason the robot fight happened at all. Play it slower than Chapter 5, and play it quiet; the horror here is closer to a containment breach than a battle. Full stats for everything in this chapter are in Appendix E.
 
 ---
 

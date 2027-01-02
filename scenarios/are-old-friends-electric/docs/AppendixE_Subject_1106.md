@@ -1,10 +1,6 @@
 # TRAVELLER: ARE OLD FRIENDS ELECTRIC
 ## Appendix E: Subject 1106
 
-*Referee Reference Document*
-
----
-
 ## E.1: WHY THIS IS BUILT THE WAY IT IS
 
 Subject 1106 is not a robot in any clean sense the Robot Handbook's own design system was written for, and this build says so rather than pretending otherwise. It's built using the real Chassis/Locomotion/Armour/Resiliency rules as a scaffold, the same honest, math-shown approach as Appendix D, because a referee needs actual numbers at the table. But the fiction should always outrun the stat block here: this is a once-human mind that grew a body out of whatever was nearby, not a product anyone designed on purpose. Where the numbers and the horror pull in different directions, run the horror.
@@ -74,4 +70,4 @@ Not a weapon, not a check against Subject 1106 directly, a separate objective. R
 
 ---
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*
